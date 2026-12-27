@@ -1,0 +1,61 @@
+{
+ "tail": {
+  "all freight ships": {
+   "before the 2% point (should be 2%)": [
+    2.2,
+    1.8,
+    2.6
+   ],
+   "after the 98% point (should be 2%)": [
+    1.9,
+    1.5,
+    2.2
+   ],
+   "after the 99.8% point (should be 0.2%)": [
+    0.2,
+    0.1,
+    0.4
+   ]
+  },
+  "container ships": {
+   "before the 2% point (should be 2%)": [
+    2.9,
+    1.8,
+    4.0
+   ],
+   "after the 98% point (should be 2%)": [
+    1.9,
+    1.1,
+    2.9
+   ],
+   "after the 99.8% point (should be 0.2%)": [
+    0.2,
+    0.0,
+    0.6
+   ]
+  }
+ },
+ "booking": {
+  "today": {
+   "cost": 427.3,
+   "late_pct": 2.12,
+   "value": 0.0,
+   "low": 0.0,
+   "high": 0.0
+  },
+  "measured tail": {
+   "cost": 428.4,
+   "late_pct": 2.81,
+   "value": 0.26,
+   "low": 0.04,
+   "high": 0.48
+  },
+  "knows arrival": {
+   "cost": 423.6,
+   "late_pct": 1.24,
+   "value": -0.86,
+   "low": -1.23,
+   "high": -0.55
+  }
+ }
+}

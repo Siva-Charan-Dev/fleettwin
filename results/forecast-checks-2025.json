@@ -1,0 +1,651 @@
+{
+ "all freight ships": {
+  "calls": 12482,
+  "before": [
+   9.7,
+   8.8,
+   10.6
+  ],
+  "after": [
+   9.8,
+   9.1,
+   10.4
+  ],
+  "groups": {
+   "kind: bulk": {
+    "calls": 685,
+    "before": [
+     9.9,
+     6.9,
+     13.3
+    ],
+    "after": [
+     11.2,
+     8.7,
+     13.6
+    ],
+    "flagged": []
+   },
+   "kind: container": {
+    "calls": 1349,
+    "before": [
+     9.6,
+     7.8,
+     11.6
+    ],
+    "after": [
+     10.1,
+     8.2,
+     11.9
+    ],
+    "flagged": []
+   },
+   "kind: dry cargo": {
+    "calls": 4941,
+    "before": [
+     9.7,
+     8.6,
+     10.7
+    ],
+    "after": [
+     10.6,
+     9.3,
+     11.8
+    ],
+    "flagged": []
+   },
+   "kind: ro-ro": {
+    "calls": 3156,
+    "before": [
+     8.9,
+     6.6,
+     12.0
+    ],
+    "after": [
+     7.3,
+     5.9,
+     8.8
+    ],
+    "flagged": []
+   },
+   "kind: tanker": {
+    "calls": 2351,
+    "before": [
+     10.8,
+     8.9,
+     12.8
+    ],
+    "after": [
+     10.8,
+     9.1,
+     12.4
+    ],
+    "flagged": []
+   },
+   "port: FIANK": {
+    "calls": 376,
+    "before": [
+     11.7,
+     7.7,
+     16.5
+    ],
+    "after": [
+     7.7,
+     4.9,
+     10.9
+    ],
+    "flagged": []
+   },
+   "port: FIHEL": {
+    "calls": 1623,
+    "before": [
+     9.2,
+     5.4,
+     13.8
+    ],
+    "after": [
+     8.9,
+     6.6,
+     12.2
+    ],
+    "flagged": []
+   },
+   "port: FIHKO": {
+    "calls": 1236,
+    "before": [
+     12.9,
+     10.1,
+     16.0
+    ],
+    "after": [
+     7.8,
+     5.8,
+     9.9
+    ],
+    "flagged": []
+   },
+   "port: FIINK": {
+    "calls": 339,
+    "before": [
+     9.1,
+     5.1,
+     14.0
+    ],
+    "after": [
+     8.3,
+     4.8,
+     11.8
+    ],
+    "flagged": []
+   },
+   "port: FIKOK": {
+    "calls": 387,
+    "before": [
+     5.9,
+     3.1,
+     9.0
+    ],
+    "after": [
+     16.0,
+     11.4,
+     20.6
+    ],
+    "flagged": [
+     "early",
+     "late"
+    ]
+   },
+   "port: FIKTK": {
+    "calls": 2029,
+    "before": [
+     9.7,
+     7.9,
+     11.4
+    ],
+    "after": [
+     8.7,
+     7.0,
+     10.6
+    ],
+    "flagged": []
+   },
+   "port: FINLI": {
+    "calls": 548,
+    "before": [
+     9.3,
+     5.7,
+     14.4
+    ],
+    "after": [
+     8.0,
+     4.9,
+     11.8
+    ],
+    "flagged": []
+   },
+   "port: FIOUL": {
+    "calls": 312,
+    "before": [
+     11.9,
+     7.7,
+     16.3
+    ],
+    "after": [
+     9.6,
+     4.6,
+     15.5
+    ],
+    "flagged": []
+   },
+   "port: FIPOR": {
+    "calls": 398,
+    "before": [
+     9.0,
+     5.7,
+     12.6
+    ],
+    "after": [
+     9.5,
+     5.9,
+     13.3
+    ],
+    "flagged": []
+   },
+   "port: FIRAA": {
+    "calls": 334,
+    "before": [
+     5.7,
+     2.5,
+     9.8
+    ],
+    "after": [
+     8.7,
+     5.2,
+     12.2
+    ],
+    "flagged": [
+     "early"
+    ]
+   },
+   "port: FIRAU": {
+    "calls": 853,
+    "before": [
+     7.2,
+     4.7,
+     9.8
+    ],
+    "after": [
+     12.1,
+     9.3,
+     15.0
+    ],
+    "flagged": []
+   },
+   "port: FISKV": {
+    "calls": 1117,
+    "before": [
+     11.7,
+     9.3,
+     14.5
+    ],
+    "after": [
+     12.8,
+     10.1,
+     15.7
+    ],
+    "flagged": []
+   },
+   "port: FITOR": {
+    "calls": 364,
+    "before": [
+     9.3,
+     5.6,
+     13.8
+    ],
+    "after": [
+     8.2,
+     3.9,
+     13.2
+    ],
+    "flagged": []
+   },
+   "port: FIUKI": {
+    "calls": 378,
+    "before": [
+     13.0,
+     8.3,
+     18.6
+    ],
+    "after": [
+     9.5,
+     5.8,
+     13.5
+    ],
+    "flagged": []
+   },
+   "notice: under 3 h": {
+    "calls": 925,
+    "before": [
+     7.7,
+     5.4,
+     10.1
+    ],
+    "after": [
+     10.8,
+     8.4,
+     13.4
+    ],
+    "flagged": []
+   },
+   "notice: 3-6 h": {
+    "calls": 1030,
+    "before": [
+     8.8,
+     6.7,
+     11.2
+    ],
+    "after": [
+     9.3,
+     6.9,
+     11.8
+    ],
+    "flagged": []
+   },
+   "notice: 6-12 h": {
+    "calls": 1573,
+    "before": [
+     9.3,
+     7.6,
+     11.0
+    ],
+    "after": [
+     11.0,
+     8.9,
+     13.0
+    ],
+    "flagged": []
+   },
+   "notice: 12-24 h": {
+    "calls": 2217,
+    "before": [
+     10.3,
+     8.7,
+     11.9
+    ],
+    "after": [
+     10.3,
+     8.7,
+     12.1
+    ],
+    "flagged": []
+   },
+   "notice: 24-48 h": {
+    "calls": 2547,
+    "before": [
+     9.5,
+     8.1,
+     10.8
+    ],
+    "after": [
+     11.3,
+     9.7,
+     12.9
+    ],
+    "flagged": []
+   },
+   "notice: 48-96 h": {
+    "calls": 1532,
+    "before": [
+     10.8,
+     8.8,
+     12.7
+    ],
+    "after": [
+     10.6,
+     8.9,
+     12.7
+    ],
+    "flagged": []
+   },
+   "notice: over 96 h": {
+    "calls": 2658,
+    "before": [
+     10.2,
+     7.1,
+     14.1
+    ],
+    "after": [
+     6.5,
+     5.0,
+     8.1
+    ],
+    "flagged": [
+     "late"
+    ]
+   },
+   "quarter: Q1": {
+    "calls": 3283,
+    "before": [
+     8.3,
+     6.7,
+     10.2
+    ],
+    "after": [
+     10.1,
+     8.4,
+     11.7
+    ],
+    "flagged": []
+   },
+   "quarter: Q2": {
+    "calls": 3242,
+    "before": [
+     11.5,
+     9.8,
+     13.1
+    ],
+    "after": [
+     10.2,
+     9.1,
+     11.4
+    ],
+    "flagged": []
+   },
+   "quarter: Q3": {
+    "calls": 3058,
+    "before": [
+     9.8,
+     8.7,
+     10.7
+    ],
+    "after": [
+     8.9,
+     7.7,
+     10.1
+    ],
+    "flagged": []
+   },
+   "quarter: Q4": {
+    "calls": 2899,
+    "before": [
+     9.2,
+     7.9,
+     11.1
+    ],
+    "after": [
+     9.8,
+     8.9,
+     10.7
+    ],
+    "flagged": []
+   }
+  },
+  "extremes": {
+   "before the earliest (should be 0%)": [
+    3.9,
+    3.4,
+    4.4
+   ],
+   "after the 98% point (should be 2%)": [
+    3.8,
+    3.3,
+    4.3
+   ],
+   "after the latest (should be 0%)": [
+    1.1,
+    0.9,
+    1.4
+   ],
+   "hours late, 95% / 98% / 99% / most": [
+    2.7,
+    4.8,
+    7.0,
+    46.8
+   ]
+  }
+ },
+ "container ships": {
+  "calls": 1349,
+  "before": [
+   9.6,
+   7.8,
+   11.6
+  ],
+  "after": [
+   10.1,
+   8.2,
+   11.9
+  ],
+  "groups": {
+   "kind: container": {
+    "calls": 1349,
+    "before": [
+     9.6,
+     7.8,
+     11.6
+    ],
+    "after": [
+     10.1,
+     8.2,
+     11.9
+    ],
+    "flagged": []
+   },
+   "port: FIHEL": {
+    "calls": 544,
+    "before": [
+     10.1,
+     7.1,
+     13.1
+    ],
+    "after": [
+     12.7,
+     9.2,
+     16.2
+    ],
+    "flagged": []
+   },
+   "port: FIKTK": {
+    "calls": 465,
+    "before": [
+     7.3,
+     4.2,
+     10.4
+    ],
+    "after": [
+     9.5,
+     6.9,
+     12.2
+    ],
+    "flagged": []
+   },
+   "notice: 24-48 h": {
+    "calls": 362,
+    "before": [
+     10.5,
+     6.1,
+     14.9
+    ],
+    "after": [
+     11.3,
+     6.6,
+     16.5
+    ],
+    "flagged": []
+   },
+   "quarter: Q1": {
+    "calls": 331,
+    "before": [
+     7.6,
+     5.0,
+     10.2
+    ],
+    "after": [
+     13.0,
+     10.3,
+     16.1
+    ],
+    "flagged": [
+     "late"
+    ]
+   },
+   "quarter: Q2": {
+    "calls": 355,
+    "before": [
+     11.5,
+     7.0,
+     16.1
+    ],
+    "after": [
+     10.7,
+     7.9,
+     13.9
+    ],
+    "flagged": []
+   },
+   "quarter: Q3": {
+    "calls": 329,
+    "before": [
+     10.6,
+     7.2,
+     14.1
+    ],
+    "after": [
+     7.9,
+     4.2,
+     12.8
+    ],
+    "flagged": []
+   },
+   "quarter: Q4": {
+    "calls": 334,
+    "before": [
+     8.7,
+     5.7,
+     11.5
+    ],
+    "after": [
+     8.7,
+     6.1,
+     11.5
+    ],
+    "flagged": []
+   }
+  },
+  "extremes": {
+   "before the earliest (should be 0%)": [
+    4.9,
+    3.6,
+    6.3
+   ],
+   "after the 98% point (should be 2%)": [
+    3.8,
+    2.5,
+    5.1
+   ],
+   "after the latest (should be 0%)": [
+    1.2,
+    0.5,
+    2.1
+   ],
+   "hours late, 95% / 98% / 99% / most": [
+    3.4,
+    5.3,
+    8.7,
+    15.4
+   ]
+  }
+ },
+ "cost by delay": {
+  "over 1 h early": {
+   "tanks": 364,
+   "engine": 413.9,
+   "knows_arrival": 410.7,
+   "share_of_gap": 0.089
+  },
+  "within 1 h": {
+   "tanks": 2472,
+   "engine": 427.7,
+   "knows_arrival": 426.5,
+   "share_of_gap": 0.238
+  },
+  "1-3 h late": {
+   "tanks": 729,
+   "engine": 431.0,
+   "knows_arrival": 427.8,
+   "share_of_gap": 0.181
+  },
+  "3-6 h late": {
+   "tanks": 136,
+   "engine": 444.8,
+   "knows_arrival": 432.3,
+   "share_of_gap": 0.129
+  },
+  "over 6 h late": {
+   "tanks": 52,
+   "engine": 557.0,
+   "knows_arrival": 465.1,
+   "share_of_gap": 0.362
+  }
+ }
+}

@@ -19,7 +19,8 @@ sales was 1.6% (page 4), so small costs per trip matter. This project is not con
 | Three hours from arrival until a tank can be collected | **assumed** |
 
 Left out: passenger and other non-freight ships, calls without an announced or actual arrival, 1,779 announcements written after the ship was in, and 25
-calls more than 48 hours off, which look like broken records.
+calls more than 48 hours off. Of the 16 from 2024 and 2025, two have a date months away; most others look like real calls, only four of them late (48 to
+52 hours) and one a container ship.
 
 ## Haulier terms
 
@@ -99,3 +100,24 @@ The last row was added after seeing the first four. It makes the forecast a litt
 What is missing is information, not a better algorithm: how often an ETA has already slipped, and where the ship is now. The hourly job
 saves both on the `ship-times` branch (`eta-revisions.csv`, `positions/<month>.csv`). Positions cover only ships within reach of the
 Finnish receivers.
+
+## Is the forecast honest? Tested on 2025
+
+`python scripts/check_forecast.py` forecasts each quarter of 2025 from earlier arrivals only. About 10% of ships should come before the 80% range and
+10% after it. The rules for a flag were set before the first run and are in the script.
+
+| | Calls | Before the range | After it |
+| --- | --- | --- | --- |
+| All freight ships | 12,482 | 9.7% | 9.8% |
+| Container ships | 1,349 | 9.6% | 10.1% |
+
+Of 30 groups by ship type, port, notice and quarter, three were flagged: Kokkola (5.9% before, 16.0% after), Raahe (5.7% before) and ETAs announced more
+than 96 hours ahead (6.5% after). Container ships were also late too often in the first quarter (13.0% after). None of the three booking ports was flagged.
+
+**The worst delays were the weak spot.** The model stops at its 90% point, and beyond it the engine assumes a tail. Among container ships 3.8%, not 2%,
+came after the assumed 98% point, and 1.2% after the latest arrival it thought possible. The 1.4% of tanks on ships more than six hours late made up 36%
+of the gap to perfect knowledge. That is a handful of ships, so the share is rough.
+
+**A better tail did not book better.** `python scripts/try_tail.py` measures the tail on the newest training calls. The shares then fit (1.9% beyond the
+98% point), but booking cost in the second half of 2025 rose by 0.26% (0.04 to 0.48) and late deliveries from 2.1% to 2.8%. The very late ships got
+cheaper, but the others got dearer: trucks waited less and more tanks came late. By the rule set beforehand the change was dropped, and 2026 was not run.

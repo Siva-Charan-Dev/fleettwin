@@ -66,6 +66,8 @@ It started on 27 December 2026. [How it handles missed hours, late reports and c
 - **The archive keeps only the last announced time of each ship.** Earlier times that were corrected are lost, so real uncertainty
   days ahead is larger than this data shows. An hourly GitHub job now collects the missing
   revisions and the positions of all freight ships on their way on the `ship-times` branch (data: Fintraffic / digitraffic.fi, CC BY 4.0).
+- **Very late ships are the weak spot.** The forecast is honest for most groups of ships, but the engine expects the worst delays too rarely. A better tail
+  did not book better, so it was left out: [the checks](docs/BOOKING.md#is-the-forecast-honest-tested-on-2025).
 - Costs depend on made-up haulier terms. The comparison between plans means more than the level.
 - Handling is a fixed three hours from arrival to a tank that can be collected.
 
