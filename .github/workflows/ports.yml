@@ -1,0 +1,37 @@
+name: forecast ships in other ports
+on:
+  workflow_run: {workflows: ["record ships and book trucks"], types: [completed], branches: [main]}      # follows the hourly job
+  push: {branches: [main], paths: [".github/workflows/ports.yml", "src/fleettwin/ports.py", "site/freight.json"]}
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: ports}
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - name: Forecast new announcements, score arrivals, and save both on the port-times branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code origin refs/heads/port-times; then
+            git fetch --depth=1 origin port-times:port-times
+            git worktree add log port-times
+          elif [ $? -eq 2 ]; then
+            git worktree add --orphan -b port-times log
+          else
+            exit 1
+          fi
+          pip install -q numpy==2.5.5
+          # Exit code 2: one port or some tracks failed, the rest is saved and the run is marked as failed. A crash saves nothing.
+          failed=0; PYTHONPATH=src python -m fleettwin.ports log || failed=$?
+          if [ $failed != 0 ] && [ $failed != 2 ]; then exit $failed; fi
+          cd log
+          git add .
+          git diff --cached --quiet && exit $failed
+          git commit -qm "Port forecasts $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push origin port-times
+          exit $failed
