@@ -1,1 +1,3 @@
 finished_at,tank,planner,ship,port,city,first_announced,arrival,arrival_from,due,haulier,pickup,price,waiting,wasted,changes,late,late_h,bookings,cost,code
+2026-12-27T23:01Z,3423954-1,engine,Elbinsel,Rauma,Imatra,2026-12-27T16:30Z,2026-12-27T16:44Z,position,2026-12-29T03:36Z,Own truck,2026-12-27T23:00Z,620.0,0.0,0.0,0.0,0.0,0.0,1,620.0,50fa44de
+2026-12-27T23:01Z,3423954-1,rule,Elbinsel,Rauma,Imatra,2026-12-27T16:30Z,2026-12-27T16:44Z,position,2026-12-29T03:36Z,Own truck,2026-12-27T23:00Z,620.0,0.0,0.0,0.0,0.0,0.0,2,620.0,50fa44de
