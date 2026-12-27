@@ -1,12 +1,12 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-27T21:02Z",
- "runs": 3,
+ "updated": "2026-12-27T22:01Z",
+ "runs": 4,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-27T21:02Z",
+   "last": "2026-12-27T22:01Z",
    "arrivals": 0,
    "in_range": null,
    "loss_announced": null,
@@ -26,32 +26,8 @@
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 39,
+   "on_the_way": 40,
    "next": [
-    {
-     "ship": "ATLANTIS ALMERIA",
-     "announced": "2026-12-27T21:30Z",
-     "low": "2026-12-27T21:04Z",
-     "high": "2026-12-27T22:45Z"
-    },
-    {
-     "ship": "NORDIC TELLUS",
-     "announced": "2026-12-27T22:00Z",
-     "low": "2026-12-27T21:34Z",
-     "high": "2026-12-27T23:15Z"
-    },
-    {
-     "ship": "WILSON PALMA",
-     "announced": "2026-12-27T22:00Z",
-     "low": "2026-12-27T21:34Z",
-     "high": "2026-12-27T23:15Z"
-    },
-    {
-     "ship": "MSC ANITA",
-     "announced": "2026-12-27T22:00Z",
-     "low": "2026-12-27T21:34Z",
-     "high": "2026-12-27T23:15Z"
-    },
     {
      "ship": "MSC SORAYA",
      "announced": "2026-12-27T23:00Z",
@@ -75,12 +51,36 @@
      "announced": "2026-12-28T02:30Z",
      "low": "2026-12-28T01:40Z",
      "high": "2026-12-28T04:20Z"
+    },
+    {
+     "ship": "STENA FORETELLER",
+     "announced": "2026-12-28T03:15Z",
+     "low": "2026-12-28T02:25Z",
+     "high": "2026-12-28T05:06Z"
+    },
+    {
+     "ship": "TRANS HAV",
+     "announced": "2026-12-28T03:15Z",
+     "low": "2026-12-28T02:25Z",
+     "high": "2026-12-28T05:06Z"
+    },
+    {
+     "ship": "KEY MARMARA",
+     "announced": "2026-12-28T04:00Z",
+     "low": "2026-12-28T03:10Z",
+     "high": "2026-12-28T05:50Z"
+    },
+    {
+     "ship": "ISABELLA B",
+     "announced": "2026-12-28T04:00Z",
+     "low": "2026-12-28T03:10Z",
+     "high": "2026-12-28T05:50Z"
     }
    ],
    "latest": []
   },
   "Singapore": {
-   "last": "2026-12-27T21:02Z",
+   "last": "2026-12-27T22:01Z",
    "arrivals": 0,
    "in_range": null,
    "loss_announced": null,
@@ -100,55 +100,55 @@
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 42,
+   "on_the_way": 51,
    "next": [
     {
-     "ship": "MAERSK SOFIA",
-     "announced": "2026-12-27T21:15Z",
-     "low": "2026-12-27T20:49Z",
-     "high": "2026-12-27T22:30Z"
+     "ship": "STI MARVEL",
+     "announced": "2026-12-27T22:15Z",
+     "low": "2026-12-27T21:40Z",
+     "high": "2026-12-27T23:42Z"
     },
     {
-     "ship": "GLOVIS SIGMA",
-     "announced": "2026-12-27T21:15Z",
-     "low": "2026-12-27T20:49Z",
-     "high": "2026-12-27T22:30Z"
+     "ship": "VIKING SYDNEY",
+     "announced": "2026-12-27T22:30Z",
+     "low": "2026-12-27T22:04Z",
+     "high": "2026-12-27T23:45Z"
     },
     {
-     "ship": "LORD BYRON 21",
-     "announced": "2026-12-27T21:30Z",
-     "low": "2026-12-27T21:04Z",
-     "high": "2026-12-27T22:45Z"
+     "ship": "SUNNY RAINBOW",
+     "announced": "2026-12-27T23:00Z",
+     "low": "2026-12-27T22:25Z",
+     "high": "2026-12-28T00:27Z"
     },
     {
-     "ship": "SHOREA",
-     "announced": "2026-12-27T21:30Z",
-     "low": "2026-12-27T21:04Z",
-     "high": "2026-12-27T22:45Z"
+     "ship": "ST. NIKOLAS",
+     "announced": "2026-12-27T23:00Z",
+     "low": "2026-12-27T22:25Z",
+     "high": "2026-12-28T00:27Z"
     },
     {
-     "ship": "HYUNDAI VOYAGER",
-     "announced": "2026-12-27T22:00Z",
-     "low": "2026-12-27T21:34Z",
-     "high": "2026-12-27T23:15Z"
+     "ship": "SINAR PENIDA",
+     "announced": "2026-12-27T23:00Z",
+     "low": "2026-12-27T22:25Z",
+     "high": "2026-12-28T00:27Z"
     },
     {
-     "ship": "ORKIM EXPRESS",
-     "announced": "2026-12-27T22:00Z",
-     "low": "2026-12-27T21:34Z",
-     "high": "2026-12-27T23:15Z"
+     "ship": "ATLANTICA",
+     "announced": "2026-12-27T23:00Z",
+     "low": "2026-12-27T22:34Z",
+     "high": "2026-12-28T00:15Z"
     },
     {
-     "ship": "BAO HE HAI",
-     "announced": "2026-12-27T22:00Z",
-     "low": "2026-12-27T21:34Z",
-     "high": "2026-12-27T23:15Z"
+     "ship": "HUDSONGRACHT",
+     "announced": "2026-12-28T00:00Z",
+     "low": "2026-12-27T23:34Z",
+     "high": "2026-12-28T01:15Z"
     },
     {
-     "ship": "BUALA",
-     "announced": "2026-12-27T22:00Z",
-     "low": "2026-12-27T21:34Z",
-     "high": "2026-12-27T23:15Z"
+     "ship": "WEN JING KOU",
+     "announced": "2026-12-28T00:00Z",
+     "low": "2026-12-27T23:34Z",
+     "high": "2026-12-28T01:15Z"
     }
    ],
    "latest": []
