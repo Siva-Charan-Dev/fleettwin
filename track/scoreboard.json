@@ -1,8 +1,8 @@
 {
  "started": "2026-12-27T13:36Z",
- "updated": "2026-12-27T13:36Z",
- "runs": 1,
- "missed_hours": 0,
+ "updated": "2026-12-27T16:46Z",
+ "runs": 2,
+ "missed_hours": 2,
  "cancelled": 0,
  "versions": 1,
  "tanks": 0,
@@ -23,12 +23,15 @@
    "port": "Rauma",
    "city": "Imatra",
    "announced": "2026-12-27T16:30Z",
-   "arrived": "",
+   "arrived": "2026-12-27T16:44Z",
    "due": "2026-12-29T03:36Z",
-   "engine": null,
+   "engine": {
+    "haulier": "Own truck",
+    "time": "2026-12-27T23:00Z"
+   },
    "rule": {
     "haulier": "Own truck",
-    "time": "2026-12-28T02:00Z"
+    "time": "2026-12-27T23:00Z"
    }
   },
   {
@@ -37,15 +40,15 @@
    "port": "Rauma",
    "city": "Jyväskylä",
    "announced": "2026-12-27T16:30Z",
-   "arrived": "",
+   "arrived": "2026-12-27T16:44Z",
    "due": "2026-12-29T03:26Z",
    "engine": {
     "haulier": "Own truck",
     "time": "2026-12-28T00:00Z"
    },
    "rule": {
-    "haulier": "Regional",
-    "time": "2026-12-28T02:00Z"
+    "haulier": "Own truck",
+    "time": "2026-12-28T00:00Z"
    }
   },
   {

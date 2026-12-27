@@ -1,9 +1,9 @@
 {
  "meta": {
   "started": 1571856.0,
-  "last": 1571856.0,
-  "runs": 1,
-  "missed_hours": 0,
+  "last": 1572046.0,
+  "runs": 2,
+  "missed_hours": 2,
   "cancelled": 0,
   "codes": [
    "50fa44de"
@@ -40,12 +40,12 @@
     160.0
    ],
    "start": 1571856.0,
-   "arrival": null,
+   "arrival": 1572044.2666666666,
    "real_drive": 515.5151638829831,
    "due": 1574136.461080311,
    "first_eta": 1572030.0,
    "at_sea": 1571855.1666666667,
-   "arrival_from": ""
+   "arrival_from": "position"
   },
   {
    "id": "3423954-2",
@@ -64,12 +64,12 @@
     160.0
    ],
    "start": 1571856.0,
-   "arrival": null,
+   "arrival": 1572044.2666666666,
    "real_drive": 367.3886056291071,
    "due": 1574126.4798438572,
    "first_eta": 1572030.0,
    "at_sea": 1571855.1666666667,
-   "arrival_from": ""
+   "arrival_from": "position"
   },
   {
    "id": "3424810-1",
@@ -212,7 +212,7 @@
    "real_drive": 140.07746126962283,
    "due": 1577254.0757409357,
    "first_eta": 1575600.0,
-   "at_sea": 1571854.8,
+   "at_sea": 1572043.8333333333,
    "arrival_from": ""
   },
   {
@@ -509,7 +509,7 @@
      "waiting": 0.0,
      "wasted": 0.0,
      "changes": 0.0,
-     "bookings": 0
+     "bookings": 1
     },
     "3423954-2": {
      "price": 0.0,
@@ -710,6 +710,10 @@
     "3425381-3": [
      "Contract",
      1574520.0
+    ],
+    "3423954-1": [
+     "Own truck",
+     1572420.0
     ]
    },
    "used": []
@@ -742,14 +746,14 @@
      "waiting": 0.0,
      "wasted": 0.0,
      "changes": 0.0,
-     "bookings": 1
+     "bookings": 2
     },
     "3423954-2": {
      "price": 0.0,
      "waiting": 0.0,
      "wasted": 0.0,
      "changes": 0.0,
-     "bookings": 1
+     "bookings": 2
     },
     "3424810-1": {
      "price": 0.0,
@@ -872,14 +876,6 @@
     }
    },
    "booked": {
-    "3423954-1": [
-     "Own truck",
-     1572600.0
-    ],
-    "3423954-2": [
-     "Regional",
-     1572600.0
-    ],
     "3424810-1": [
      "Contract",
      1576140.0
@@ -947,6 +943,14 @@
     "3425381-3": [
      "Contract",
      1574700.0
+    ],
+    "3423954-1": [
+     "Own truck",
+     1572420.0
+    ],
+    "3423954-2": [
+     "Own truck",
+     1572480.0
     ]
    },
    "used": []
