@@ -1,8 +1,13 @@
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
+import pytest
+
 sys.path.insert(0, str(Path(__file__).parents[1] / "scripts"))
-from record_etas import POS, add, position_rows  # noqa: E402
+from record_etas import DAYS, FREIGHT, POS, add, freight_calls, position_rows  # noqa: E402
+
+from fleettwin.ships import KINDS  # noqa: E402
 
 
 def call(i, mmsi, eta, ata=None):
@@ -11,6 +16,16 @@ def call(i, mmsi, eta, ata=None):
 
 def seen_at(mmsi, ms=1798372845304):
     return dict(mmsi=mmsi, geometry=dict(coordinates=[25.0, 59.5]), properties=dict(timestampExternal=ms, sog=12.1, cog=80.0, navStat=0))
+
+
+def test_all_freight_types_once_and_never_a_cut_off_answer():
+    assert FREIGHT == set(KINDS)
+    now, one = datetime(2026, 12, 27, tzinfo=timezone.utc), [dict(portCallId=i, vesselTypeCode=t) for i, t in enumerate((20, 50, 70, 80))]
+    asked = []
+    assert [p["portCallId"] for p in freight_calls(now, lambda url: asked.append(url) or dict(portCalls=one))] == [1, 2, 3]
+    assert len(asked) == len(DAYS) - 1
+    with pytest.raises(RuntimeError):
+        freight_calls(now, lambda url: dict(portCalls=one * 250))
 
 
 def test_only_ships_on_their_way_with_their_next_call():

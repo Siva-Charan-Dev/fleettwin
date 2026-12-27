@@ -1,4 +1,4 @@
-"""Saves every announced arrival time of container ships, and where the ships still on their way are.
+"""Saves every announced arrival time of freight ships, and where the ships still on their way are.
 
     python scripts/record_etas.py [folder]
 
@@ -15,6 +15,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from fetch_ships import AIS, API, get  # noqa: E402
 
+FREIGHT = {40, 44, 50, 60, 70, 80, 81, 82, 83}       # the ship types the forecast learns from (fleettwin.ships.KINDS)
+DAYS = (-3, 0, 2, 5, 10)                             # ETAs from three days ago to ten days ahead, in parts
 COLS = ["portCallId", "vesselName", "imoLloyds", "portToVisit", "portAreaCode", "eta", "etaTimestamp", "ata"]
 POS = ["time", "mmsi", "portCallId", "lat", "lon", "speed_knots", "course", "nav_status"]
 
@@ -34,6 +36,17 @@ def add(path: Path, cols, rows, key=None) -> int:
                 w.writerow(cols)
             w.writerows(fresh)
     return len(fresh)
+
+
+def freight_calls(now, fetch=get) -> list[dict]:
+    """Every freight call with an ETA in the period. In parts, because one answer holds at most 1,000 calls."""
+    day, found = (lambda d: (now + timedelta(days=d)).strftime("%Y-%m-%dT%H:%M:%SZ")), {}
+    for a, b in zip(DAYS, DAYS[1:]):
+        calls = fetch(f"{API}/v1/port-calls?etaFrom={day(a)}&etaTo={day(b)}&from={day(-120)}")["portCalls"]
+        if len(calls) >= 1000:
+            raise RuntimeError(f"days {a} to {b}: too many calls for one request, use shorter parts")
+        found |= {p["portCallId"]: p for p in calls if p["vesselTypeCode"] in FREIGHT}
+    return list(found.values())
 
 
 def eta_rows(calls) -> list[list[str]]:
@@ -61,9 +74,8 @@ def position_rows(calls, features, vessels=()) -> list[list[str]]:
 
 def main():
     out = Path(sys.argv[1] if len(sys.argv) > 1 else "results/ship-times")
-    now, iso = datetime.now(timezone.utc), "%Y-%m-%dT%H:%M:%SZ"
-    span = [(now + timedelta(days=d)).strftime(iso) for d in (-3, 10, -120)]
-    calls = get(f"{API}/v1/port-calls?vesselTypeCode=50&etaFrom={span[0]}&etaTo={span[1]}&from={span[2]}")["portCalls"]
+    now = datetime.now(timezone.utc)
+    calls = freight_calls(now)
     print(add(out / "eta-revisions.csv", COLS, eta_rows(calls)), "new announcements or arrivals")
     rows = position_rows(calls, get(f"{AIS}/v1/locations")["features"], get(f"{AIS}/v1/vessels"))
     print(add(out / "positions" / f"{now:%Y-%m}.csv", POS, rows, key=2), "new positions of", len(rows), "ships on their way")
