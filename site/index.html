@@ -3,254 +3,68 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>fleettwin control tower</title>
+<title>When should the truck come?</title>
+<meta name="description" content="Live container ships heading for Finland, when they will really arrive, and which haulier to book.">
 <style>
-:root{--page:#f9f9f9;--surface:#fff;--ink:#191919;--soft:#666;--line:#e7e7e7;--axis:#c2c2c2;--loaded:#257de0;--empty:#f47230;--bad:#dc3c3d;--good:#006c10;color-scheme:light}
-@media(prefers-color-scheme:dark){:root{--page:#0b0b0b;--surface:#191919;--ink:#efefef;--soft:#9c9c9c;--line:#303030;--axis:#474747;--loaded:#338ced;--empty:#e76624;--good:#53c556;color-scheme:dark}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--page);color:var(--ink);font:14px/1.45 system-ui,"Segoe UI",sans-serif;height:100vh;display:flex;flex-direction:column}
-header{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:10px 16px;background:var(--surface);border-bottom:1px solid var(--line)}
-h1{font-size:16px;margin:0}h2{font-size:13px;margin:0 0 8px}
-#clock{font-size:22px;font-weight:600;font-variant-numeric:tabular-nums;min-width:7.5em}
-#where{color:var(--soft)}
-.grow{flex:1}
-button,select{font:inherit;color:inherit;background:var(--surface);border:1px solid var(--axis);border-radius:6px;padding:6px 11px;min-height:34px;cursor:pointer}
-button:hover{border-color:var(--ink)}button:disabled{opacity:.5;cursor:default}
-button[aria-pressed=true]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
-:focus-visible{outline:2px solid var(--loaded);outline-offset:2px}
-.set{display:flex;gap:4px}
-main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 370px;min-height:0}
-#map{position:relative;min-height:420px;overflow:hidden}
-canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
-canvas.place{cursor:crosshair}
-.legend{position:absolute;left:12px;bottom:12px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 12px;display:grid;gap:3px;font-size:12px;color:var(--soft)}
-.legend svg{vertical-align:-2px;margin-right:6px}
-#hint{position:absolute;left:50%;top:12px;transform:translateX(-50%);background:var(--ink);color:var(--surface);border-radius:6px;padding:7px 12px;max-width:90%}
-#card{position:absolute;background:var(--surface);border:1px solid var(--axis);border-radius:8px;padding:10px 12px;width:220px;box-shadow:0 4px 16px #0003}
-#card p{margin:2px 0 8px;color:var(--soft)}
-[hidden]{display:none!important}
-aside{background:var(--surface);border-left:1px solid var(--line);padding:14px 16px;overflow:auto;display:flex;flex-direction:column;gap:18px}
-table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
-th{font-weight:400;color:var(--soft);text-align:right;padding:3px 0 5px 8px;font-size:12px}
-td{text-align:right;padding:4px 0 4px 8px;border-top:1px solid var(--line)}
-th:first-child,td:first-child{text-align:left;padding-left:0}
-.bar{height:8px;border-radius:0 4px 4px 0;background:var(--axis)}.bar.win{background:var(--loaded)}
-.scores{display:grid;grid-template-columns:auto 1fr auto;gap:5px 10px;align-items:center;font-variant-numeric:tabular-nums}
-a{color:inherit}.note{color:var(--soft);font-size:12px;margin:8px 0 0}
-#log{list-style:none;margin:0;padding:0;display:grid;gap:7px}
-#log li{display:grid;grid-template-columns:62px 1fr;gap:6px}#log time{color:var(--soft);font-variant-numeric:tabular-nums}
-#log .trouble{color:var(--bad);font-weight:600}#log .order{font-weight:600}
-#seek{width:100%}
-#seekbar{padding:6px 16px;background:var(--surface);border-bottom:1px solid var(--line)}
-@media(max-width:860px){body{height:auto}.legend{position:static;border-width:1px 0 0;border-radius:0;display:flex;flex-wrap:wrap;gap:2px 14px;width:100%}#map{display:flex;flex-direction:column}canvas{position:relative;flex:1;min-height:0}main{grid-template-columns:1fr}#map{height:58vh}aside{border-left:0;border-top:1px solid var(--line);}}
+:root{--page:#f9f9f9;--surface:#fff;--ink:#191919;--soft:#5f5f5f;--line:#e4e4e4;--axis:#bdbdbd;--sea:#c9d3dc;--main:#1f6fcf;--band:#1f6fcf33;--bad:#c93233;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--page:#0e0f10;--surface:#191a1b;--ink:#efefef;--soft:#a3a3a3;--line:#303234;--axis:#55585b;--sea:#3a444d;--main:#4a9bf5;--band:#4a9bf540;--bad:#ff7a75;color-scheme:dark}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--page);color:var(--ink);font:15px/1.5 system-ui,"Segoe UI",sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 20px 56px}
+h1{font-size:30px;line-height:1.15;margin:0 0 8px;letter-spacing:-.01em}h2{font-size:18px;margin:0 0 4px}
+.lead{max-width:68ch;margin:0 0 24px;color:var(--soft)}
+a{color:inherit;text-underline-offset:3px}
+.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px;align-items:stretch}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px;min-width:0}
+#map{position:relative;padding:0;overflow:hidden;min-height:420px}#map canvas{position:absolute;inset:0;width:100%;height:100%}
+#maplabel{position:absolute;left:14px;top:12px;font-size:13px;color:var(--soft)}
+.note{color:var(--soft);font-size:13px;margin:8px 0 0}
+.ships{list-style:none;margin:12px 0 0;padding:0;max-height:430px;overflow:auto}
+.ships button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;width:100%;padding:9px 10px;border-top:1px solid var(--line);cursor:pointer;font-variant-numeric:tabular-nums}
+.ships button:hover{background:var(--page)}.ships button[aria-pressed=true]{background:var(--ink);color:var(--surface);border-radius:6px}
+.ships button[aria-pressed=true] small{color:inherit}
+.ships b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ships small{color:var(--soft);font-size:13px}.ships .r{text-align:right}
+:focus-visible{outline:2px solid var(--main)!important;outline-offset:2px}
+#plan{margin-top:20px}
+.controls{display:flex;flex-wrap:wrap;gap:12px 28px;margin:14px 0 6px;align-items:end}
+label{display:grid;gap:4px;font-size:13px;color:var(--soft)}select,input{font:inherit;color:var(--ink)}
+select{background:var(--surface);border:1px solid var(--axis);border-radius:6px;padding:7px 10px;font-size:15px}.check{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--ink);padding-bottom:6px}.check input{width:18px;height:18px;accent-color:var(--main)}input[type=range]{width:210px;accent-color:var(--main)}
+#answer{font-size:24px;line-height:1.3;font-weight:600;margin:16px 0 2px;letter-spacing:-.005em}
+#chart{position:relative;margin-top:14px}#chart svg{display:block;width:100%;height:auto;font-size:12px}
+#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--surface);border-radius:6px;padding:7px 10px;font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:14px}th{font-weight:400;color:var(--soft);font-size:13px}
+th,td{padding:6px 0 6px 14px;text-align:right;border-top:1px solid var(--line)}thead th{border-top:0}th:first-child,td:first-child{text-align:left;padding-left:0}
+.scroll{overflow-x:auto}#grade{margin-top:20px}#score{font-size:24px;font-weight:600;margin:4px 0 8px}
+details{margin-top:12px}summary{cursor:pointer}
+@media(max-width:860px){.two{grid-template-columns:1fr}#map{min-height:320px}h1{font-size:25px}#answer,#score{font-size:20px}.wrap{padding:20px 14px 40px}}
 </style>
 </head>
-<body>
-<header>
-  <div><h1>fleettwin control tower</h1><span id="where">Loading</span></div>
-  <div id="clock" aria-label="Simulated time"></div>
-  <div class="grow"></div>
-  <button id="play">Pause</button>
-  <div class="set" id="speeds" role="group" aria-label="Speed"></div>
-  <button id="add">Add order</button>
-  <button id="restart">Restart</button>
-</header>
-<div id="seekbar" hidden><input id="seek" type="range" min="0" value="0" aria-label="Position in the recording"></div>
-<main>
-  <div id="map">
-    <canvas id="c" aria-label="Map of trucks and orders. The truck table in the side panel holds the same information."></canvas>
-    <div id="hint" role="status" hidden></div>
-    <div id="card" hidden><b id="ct"></b><p id="cs"></p><button id="cb">Break down for 2 h</button></div>
-    <div class="legend">
-      <span><svg width="14" height="14"><circle cx="7" cy="7" r="5" fill="var(--loaded)"/></svg>Loaded</span>
-      <span><svg width="14" height="14"><circle cx="7" cy="7" r="4" fill="none" stroke="var(--empty)" stroke-width="2.5"/></svg>Driving empty</span>
-      <span><svg width="14" height="14"><circle cx="7" cy="7" r="3" fill="var(--soft)"/></svg>Parked or waiting</span>
-      <span><svg width="14" height="14"><path d="M3 3l8 8M11 3l-8 8" stroke="var(--bad)" stroke-width="2.5"/></svg>Broken down</span>
-      <span><svg width="14" height="14"><path d="M7 2l5 5-5 5-5-5z" fill="none" stroke="var(--ink)" stroke-width="1.3"/></svg>Order to collect</span>
-      <span><svg width="14" height="14"><path d="M0 7h14" stroke="var(--soft)" stroke-dasharray="3 2"/></svg>Planned next trips</span>
-    </div>
+<body><div class="wrap">
+<h1>The ship says 14:00. When should the truck come?</h1>
+<p class="lead">Book early and the truck may wait for a late ship. Book late and only the expensive haulier can still come. These are real container ships heading for Finland right now. Pick one to see when it will probably arrive and which truck to book.</p>
+<div class="two">
+  <div class="box" id="map"><canvas id="c" role="img" aria-label="Map of ships in the northern Baltic. The list beside it holds the container ships."></canvas><div id="maplabel">Loading live positions</div></div>
+  <div class="box"><h2>Container ships on their way</h2><p class="note" id="when" style="margin:0">Loading</p><ul class="ships" id="ships"></ul></div>
+</div>
+<section class="box" id="plan" hidden>
+  <h2 id="pt"></h2><p class="note" id="ps" style="margin:0"></p>
+  <div class="controls">
+    <label>Customer in<select id="city"></select></label>
+    <label><span>Spare time before the delivery is late: <b id="sv"></b></span><input id="slack" type="range" min="1" max="36" value="6"></label>
+    <label class="check"><input id="own" type="checkbox"> Our own truck is still free</label>
   </div>
-  <aside>
-    <section><h2>Same day, two ways of planning</h2>
-      <table><thead><tr><th>So far</th><th>This engine</th><th>Nearest truck</th></tr></thead><tbody id="kpi"></tbody></table>
-      <p class="note"><span id="src"></span> Both sides get the same trouble. Cost counts empty km, late minutes and late orders. Lateness counts once an order is delivered, so compare the two when the day is done. Lines are straight, not roads.</p></section>
-    <section><h2 id="dt">Latest decision</h2><div class="scores" id="scores"></div>
-      <p class="note" id="dn">No decision yet.</p></section>
-    <section><h2>What happened</h2><ul id="log"></ul></section>
-    <section><h2>Event stream</h2><p class="note" id="stream" style="margin:0"></p></section>
-    <details><summary>All trucks</summary><table><thead><tr><th>Truck</th><th>Status</th><th>Orders waiting</th><th></th></tr></thead><tbody id="trucks"></tbody></table></details>
-  </aside>
-</main>
-<script>
-const $ = id => document.getElementById(id), css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
-const NAMES = ['Parked', 'Driving empty', 'At the customer', 'Loaded', 'In repair', 'Broken down', 'Broken down, loaded'];
-const CITIES = [['Hamburg',53.55,9.99],['Berlin',52.52,13.4],['Hannover',52.37,9.73],['Köln',50.94,6.96],['Frankfurt',50.11,8.68],['Leipzig',51.34,12.37],['Stuttgart',48.78,9.18],['München',48.14,11.58],['Nürnberg',49.45,11.08],['Bremen',53.08,8.8],['Dortmund',51.51,7.47],['Dresden',51.05,13.74],['Kassel',51.31,9.48],['Freiburg',48.0,7.85]];
-const cv = $('c'), g = cv.getContext('2d');
-let meta, frame, shown = [], logs = [], sel = null, hover = null, adding = null, live = false, view = {z: 1, x: 0, y: 0}, box, dpr = 1;
-let rec = null, pos = 0, playing = true, speed = 600;
-
-function fit() {
-  const q = (a, p) => a.sort((x, y) => x - y)[Math.floor(p * (a.length - 1))];
-  const la = meta.orders.flatMap(o => [o[0], o[2]]), lo = meta.orders.flatMap(o => [o[1], o[3]]);
-  box = [q([...la], 0), q([...la], 1), q([...lo], 0), q([...lo], 1)];
-}
-function geo() {
-  const w = cv.clientWidth, h = cv.clientHeight, k = Math.cos((box[0] + box[1]) / 2 * Math.PI / 180);
-  const s = Math.min((w - 80) / Math.max(1, (box[3] - box[2]) * k), (h - 80) / Math.max(1, box[1] - box[0])) * view.z;
-  return {w, h, k, s, cx: (box[2] + box[3]) / 2, cy: (box[0] + box[1]) / 2};
-}
-const xy = (la, lo, m) => [m.w / 2 + view.x + (lo - m.cx) * m.k * m.s, m.h / 2 + view.y - (la - m.cy) * m.s];
-const back = (x, y, m) => [m.cy - (y - m.h / 2 - view.y) / m.s, m.cx + (x - m.w / 2 - view.x) / (m.k * m.s)];
-
-function line(a, b, color, width, dash = [], alpha = 1) {
-  g.globalAlpha = alpha; g.strokeStyle = color; g.lineWidth = width; g.setLineDash(dash);
-  g.beginPath(); g.moveTo(...a); g.lineTo(...b); g.stroke(); g.setLineDash([]); g.globalAlpha = 1;
-}
-const rank = i => { const s = frame.trucks[i][2]; return s >= 4 ? 2 : s ? 1 : 0; };   // trouble is drawn on top
-function draw() {
-  requestAnimationFrame(draw);
-  if (!frame) return;
-  const m = geo(), W = Math.round(m.w * dpr), H = Math.round(m.h * dpr);
-  if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; }
-  g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, m.w, m.h);
-  const C = {ink: css('--ink'), soft: css('--soft'), line: css('--line'), axis: css('--axis'), loaded: css('--loaded'), empty: css('--empty'), bad: css('--bad'), surface: css('--page')};
-  const [lat1, lon0] = back(0, 0, m), [lat0, lon1] = back(m.w, m.h, m), st = lat1 - lat0 > 12 ? 5 : lat1 - lat0 > 3 ? 1 : .25;
-  for (let a = Math.ceil(lat0 / st) * st; a < lat1; a += st) { const y = xy(a, 0, m)[1]; line([0, y], [m.w, y], C.line, 1); }
-  for (let a = Math.ceil(lon0 / st) * st; a < lon1; a += st) { const x = xy(0, a, m)[0]; line([x, 0], [x, m.h], C.line, 1); }
-  g.fillStyle = C.axis;
-  for (const o of meta.orders) for (const i of [0, 2]) { const p = xy(o[i], o[i + 1], m); g.beginPath(); g.arc(...p, 1.8, 0, 7); g.fill(); }
-  g.font = '12px system-ui,sans-serif'; g.textAlign = 'left';
-  for (const [n, a, b] of CITIES) { const p = xy(a, b, m); g.fillStyle = C.soft; g.fillText(n, p[0] + 6, p[1] - 6); }
-  shown.forEach((s, i) => { const t = frame.trucks[i]; s[0] += (t[0] - s[0]) * .2; s[1] += (t[1] - s[1]) * .2; });
-  const focus = hover ?? sel;
-  frame.trucks.forEach((t, i) => {
-    const on = i === focus, a = focus === null ? .55 : on ? 1 : .12;
-    let at = xy(...shown[i], m);
-    if (t[3] >= 0 && meta.orders[t[3]]) {
-      const o = meta.orders[t[3]], p = xy(o[0], o[1], m), d = xy(o[2], o[3], m);
-      if (t[2] === 1 || t[2] === 5) { line(at, p, C.empty, on ? 2.5 : 1.5, [], a); line(p, d, C.loaded, on ? 2.5 : 1.5, [2, 4], a); }
-      else line(at, d, C.loaded, on ? 2.5 : 1.5, [], a);
-      at = d;
-    }
-    for (const q of t[4]) {
-      const o = meta.orders[q]; if (!o) continue;
-      const p = xy(o[0], o[1], m), d = xy(o[2], o[3], m);
-      line(at, p, C.soft, 1, [4, 4], on ? 1 : a * .45); line(p, d, C.soft, on ? 2 : 1, [4, 4], on ? 1 : a * .45); at = d;
-    }
-  });
-  for (let i = 0; i < frame.orders.length; i++) if (frame.orders[i] === 'o' && meta.orders[i]) {
-    const [x, y] = xy(meta.orders[i][0], meta.orders[i][1], m);
-    g.beginPath(); g.moveTo(x, y - 5); g.lineTo(x + 5, y); g.lineTo(x, y + 5); g.lineTo(x - 5, y); g.closePath();
-    g.fillStyle = C.surface; g.fill(); g.strokeStyle = C.ink; g.lineWidth = 1.3; g.stroke();
-  }
-  [...frame.trucks.keys()].sort((a, b) => rank(a) - rank(b)).forEach(i => {
-    const s = frame.trucks[i][2], [x, y] = xy(...shown[i], m);
-    g.beginPath(); g.arc(x, y, s === 0 || s === 2 ? 5 : 8, 0, 7); g.fillStyle = C.surface; g.fill();
-    if (s >= 4) { g.beginPath(); g.moveTo(x - 5, y - 5); g.lineTo(x + 5, y + 5); g.moveTo(x + 5, y - 5); g.lineTo(x - 5, y + 5); g.strokeStyle = C.bad; g.lineWidth = 3; g.stroke(); }
-    else if (s === 1) { g.beginPath(); g.arc(x, y, 5, 0, 7); g.strokeStyle = C.empty; g.lineWidth = 3; g.stroke(); }
-    else { g.beginPath(); g.arc(x, y, s === 3 ? 6 : 3.5, 0, 7); g.fillStyle = s === 3 ? C.loaded : C.soft; g.fill(); }
-    if (i === focus) { g.beginPath(); g.arc(x, y, 12, 0, 7); g.strokeStyle = C.ink; g.lineWidth = 1.5; g.stroke(); }
-  });
-  if (adding && adding.length) { const [x, y] = xy(...adding[0], m); g.fillStyle = C.ink; g.beginPath(); g.arc(x, y, 6, 0, 7); g.fill(); }
-  if (sel !== null) { const [x, y] = xy(...shown[sel], m); $('card').style.left = Math.max(8, Math.min(m.w - 228, x + 14)) + 'px'; $('card').style.top = Math.max(8, Math.min(m.h - 130, y + 14)) + 'px'; }
-}
-const fmtT = t => (t >= 1440 ? `Day ${Math.floor(t / 1440) + 1}, ` : '') + String(Math.floor(t % 1440 / 60)).padStart(2, '0') + ':' + String(Math.floor(t % 60)).padStart(2, '0');
-const el = (tag, text, cls) => { const e = document.createElement(tag); if (text !== undefined) e.textContent = text; if (cls) e.className = cls; return e; };
-const planName = s => ({keep: 'Keep the current plan', hedged: 'Hedged', solver_p50: 'Typical travel times', solver_p75: 'Cautious travel times', solver_p90: 'Very cautious'}[s] || s.replace(/_/g, ' '));
-
-function show(f) {
-  if (f.added && meta.base !== undefined) meta.orders = meta.orders.slice(0, meta.base).concat(f.added);
-  frame = f;
-  if (shown.length !== f.trucks.length) shown = f.trucks.map(t => [t[0], t[1]]);
-  $('clock').textContent = fmtT(f.t) + (f.done ? ' · done' : '');
-  const k = f.kpi, rows = [['Empty km', 0], ['Delivered', 1], ['Late deliveries', 2], ['Cost score', 3]];
-  $('kpi').replaceChildren(...rows.map(([n, i]) => { const r = el('tr'); r.append(el('td', n), el('td', k[0][i].toLocaleString('en')), el('td', k[1][i].toLocaleString('en'))); return r; }));
-  const d = f.decision;
-  if (d) {
-    const s = Object.entries(d.scores).filter(x => x[1] !== null).sort((a, b) => a[1] - b[1]), top = Math.max(...s.map(x => x[1]), 1);
-    $('dt').textContent = `Latest decision, ${fmtT(d.t)}`;
-    $('scores').replaceChildren(...s.flatMap(([n, v]) => { const w = el('div'), b = el('div', undefined, 'bar' + (n === d.chosen ? ' win' : '')); b.style.width = Math.max(1, 100 * v / top) + '%'; w.append(b); return [el('span', planName(n)), w, el('span', v.toLocaleString('en'))]; }));
-    $('dn').textContent = `Each plan was tested on the same simulated futures; the lowest risk-adjusted cost wins. Took ${d.latency.toFixed(1)} s. Decision ${d.n} today.`;
-  }
-  const [a, b, c, e] = f.stream;
-  $('stream').textContent = `${a.toLocaleString('en')} messages used. Handled safely: ${b} duplicates, ${c} out of order, ${e} too late to matter.`;
-  $('log').replaceChildren(...logs.slice(-9).reverse().map(l => { const li = el('li'); li.append(el('time', l[1]), el('span', l[3], l[2])); return li; }));
-  if (sel !== null) card();
-  if (document.querySelector('details').open) table();
-}
-function card() {
-  const t = frame.trucks[sel];
-  $('ct').textContent = `Truck ${sel + 1}`;
-  $('cs').textContent = `${NAMES[t[2]]}${t[3] >= 0 ? `, order ${t[3] + 1}` : ''}. ${t[4].length} more planned.`;
-  $('cb').hidden = !live; $('cb').disabled = ![0, 1, 3].includes(t[2]);
-}
-function table() {
-  const body = $('trucks');
-  if (body.children.length !== frame.trucks.length) body.replaceChildren(...frame.trucks.map((_, i) => {
-    const r = el('tr'), b = el('button', 'Show'); b.onclick = () => pick(i); const l = el('td'); l.append(b); r.append(el('td', i + 1), el('td'), el('td'), l); return r;
-  }));
-  frame.trucks.forEach((t, i) => { body.children[i].children[1].textContent = NAMES[t[2]]; body.children[i].children[2].textContent = t[4].length; });
-}
-function pick(i) { sel = i; $('card').hidden = i === null; if (i !== null) card(); }
-function hint(t, ms) { $('hint').textContent = t || ''; $('hint').hidden = !t; clearTimeout(hint.t); if (ms) hint.t = setTimeout(() => hint(), ms); }
-async function post(path, body) {
-  try {
-    const r = await fetch(path, {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify(body)});
-    if (!r.ok) throw Error((await r.json()).detail); return true;
-  } catch (e) { hint(typeof e.message === 'string' ? `Not done: ${e.message}` : 'Not done', 5000); return false; }
-}
-const near = (x, y) => { const m = geo(); let best = null, bd = 18; shown.forEach((s, i) => { const p = xy(...s, m), d = Math.hypot(p[0] - x, p[1] - y) + (frame.trucks[i][2] === 0 ? 3 : 0); if (d < bd) { bd = d; best = i; } }); return best; };
-let drag = null;
-cv.onpointerdown = e => { drag = [e.offsetX, e.offsetY, view.x, view.y, false]; cv.setPointerCapture(e.pointerId); };
-cv.onpointermove = e => {
-  if (drag) { const dx = e.offsetX - drag[0], dy = e.offsetY - drag[1]; if (Math.hypot(dx, dy) > 4) drag[4] = true; if (drag[4]) { view.x = drag[2] + dx; view.y = drag[3] + dy; } }
-  else if (frame) hover = near(e.offsetX, e.offsetY);
-};
-cv.onpointerleave = () => hover = null;
-cv.onpointerup = async e => {
-  const moved = drag && drag[4]; drag = null; if (moved || !frame) return;
-  if (adding) {
-    adding.push(back(e.offsetX, e.offsetY, geo()));
-    if (adding.length === 1) hint('Now click where the load should go.');
-    else { const [p, d] = adding; stopAdding(); if (await post('api/orders', {pickup: p, drop: d, hours: 10})) hint('Order added. The engine replans now.', 4000); }
-  } else pick(near(e.offsetX, e.offsetY));
-};
-cv.addEventListener('wheel', e => { e.preventDefault(); const f = Math.exp(-e.deltaY / 500), z = Math.max(.5, Math.min(20, view.z * f)), r = z / view.z, x = e.offsetX - cv.clientWidth / 2, y = e.offsetY - cv.clientHeight / 2; view = {z, x: x - (x - view.x) * r, y: y - (y - view.y) * r}; }, {passive: false});
-function stopAdding() { adding = null; cv.classList.remove('place'); $('add').textContent = 'Add order'; hint(); }
-$('add').onclick = () => { if (adding) return stopAdding(); pick(null); adding = []; cv.classList.add('place'); $('add').textContent = 'Cancel'; hint('Click where the load is collected.'); };
-$('cb').onclick = async () => { const i = sel; if (await post('api/breakdown', {truck: i, minutes: 120})) hint(`Truck ${i + 1} is broken down for two hours.`, 4000); };
-document.onkeydown = e => { if (e.key === 'Escape') { if (adding) stopAdding(); pick(null); } };
-function state() { $('play').textContent = playing ? 'Pause' : 'Play'; for (const b of $('speeds').children) b.setAttribute('aria-pressed', +b.dataset.s === speed); }
-$('play').onclick = async () => { const p = !playing; if (live && !await post('api/control', {playing: p})) return; if (!live && p && pos >= rec.frames.length - 1) seek(0); playing = p; state(); };
-for (const [s, n] of [[60, '1 min/s'], [120, '2 min/s'], [600, '10 min/s'], [1200, '20 min/s']]) { const b = el('button', n); b.dataset.s = s; b.onclick = async () => { if (live && !await post('api/control', {speed: s})) return; speed = s; state(); }; $('speeds').append(b); }
-$('restart').onclick = async () => { pick(null); if (live) { if (await post('api/control', {restart: true, playing: true})) shown = []; } else seek(0); playing = true; state(); };
-document.querySelector('details').ontoggle = () => frame && table();
-
-function seek(i) { pos = i; const n = Math.floor(i); logs = rec.frames.slice(0, n + 1).flatMap(f => f.log); show(rec.frames[n]); $('seek').value = n; }
-$('seek').oninput = e => { shown = []; seek(+e.target.value); };
-function tickReplay() {
-  if (!playing) return;
-  const was = Math.floor(pos); pos = Math.min(rec.frames.length - 1, pos + speed / 60 / rec.step / 20);
-  if (Math.floor(pos) !== was) seek(pos);
-  if (pos >= rec.frames.length - 1) { playing = false; state(); }
-}
-async function start() {
-  dpr = Math.min(devicePixelRatio || 1, 2);
-  let r = null; try { r = await fetch('api/meta'); } catch {}
-  if (r && r.ok && (r.headers.get('content-type') || '').includes('json')) {
-    live = true; meta = await r.json(); meta.base = meta.orders.length;
-    $('where').textContent = `Live simulation, day ${meta.day}, ${meta.trucks} trucks`;
-    const es = new EventSource('api/stream');
-    es.onmessage = m => { const f = JSON.parse(m.data); logs = f.log; playing = f.playing; speed = f.speed; state(); show(f); };
-    es.onerror = () => hint('Connection lost. Trying again.'); es.onopen = () => hint();
-  } else {
-    rec = await (await fetch('replay.json')).json(); meta = rec; meta.base = undefined;
-    $('where').textContent = `Recorded run, day ${meta.day}, ${meta.trucks} trucks`;
-    $('add').hidden = true; $('seekbar').hidden = false; $('seek').max = rec.frames.length - 1; seek(0); setInterval(tickReplay, 50);
-  }
-  $('src').textContent = meta.source + (meta.why ? ' ' + meta.why : ''); fit(); state(); draw();
-}
-start().catch(() => { $('where').textContent = 'Could not load the simulation. Reload the page.'; });
-</script>
-</body>
-</html>
+  <p id="answer" aria-live="polite"></p><p class="note" id="why" style="margin:0"></p>
+  <div id="chart"></div>
+  <details><summary>Compare all options</summary><div class="scroll"><table><thead><tr><th>Haulier</th><th>Price</th><th>Notice</th><th>Best pickup time to book now</th><th>Expected cost</th><th>Call after arrival instead</th></tr></thead><tbody id="opts"></tbody></table></div></details>
+  <p class="note">Ships and arrival times are real. Prices, notice periods, penalties, customers and the three hours to unload are assumptions. The full engine also shares scarce trucks between many tanks.</p>
+</section>
+<section class="box" id="grade">
+  <h2>Is the forecast any good?</h2><p id="score">Checking recent arrivals</p>
+  <p class="note" id="gs" style="margin:0"></p>
+  <details><summary>Show these arrivals</summary><div class="scroll"><table><thead><tr><th>Ship</th><th>Port</th><th>Announced</th><th>Likely range</th><th>Arrived</th><th>In range</th></tr></thead><tbody id="past"></tbody></table></div></details>
+</section>
+<p class="note" style="margin-top:20px">Source: <a href="https://www.digitraffic.fi/en/marine-traffic/">Fintraffic / digitraffic.fi</a>, license <a href="https://creativecommons.org/licenses/by/4.0/">CC 4.0 BY</a>. Data is filtered and combined with a forecast. Not for navigation. <a href="https://github.com/Siva-Charan-Dev/fleettwin">Code, method and test results</a>. Second part: <a href="trucks/">replanning trucks during the day</a>.</p>
+</div>
+<script src="booking.js"></script>
+<script src="page.js"></script>
+</body></html>

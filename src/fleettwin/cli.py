@@ -198,6 +198,21 @@ def record(a):
     print("wrote", out, len(rec["frames"]), "frames")
 
 
+def forecast(a):
+    """Everything the live page needs. It is trained only on arrivals reported before `until`, so
+    every later arrival that the page looks up is a fair test."""
+    import numpy as np
+    from . import booking as b, ships
+    cut = ships.minutes(a.until + "T00:00:00Z")
+    calls = [c for c in ships.load()[0] if c["known"] < cut and c["kind"] == "container"]      # ferries on fixed schedules would make it look too good
+    table = ships.LeadTable().fit(None, np.array([c["error"] for c in calls]), calls).table
+    out = dict(trained_until=a.until, calls=len(calls), quantiles=ships.QS, notice_hours=ships.LEADS, errors=[[round(float(x), 1) for x in table[k]] for k in sorted(table)],
+               ports={f"{k[0]}/{k[1]}": v for k, v in b.PORTS.items()}, cities=b.CITIES, hauliers=[vars(h) for h in b.HAULIERS],
+               handling=b.HANDLING, late_hour=b.LATE_HOUR, late_once=b.LATE_ONCE, drive=b.DRIVE.tolist(), plenty=b.PLENTY)
+    Path(a.out, "forecast.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf8")
+    print("wrote", Path(a.out, "forecast.json"), len(calls), "arrivals")
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="fleettwin")
     sub = p.add_subparsers(dest="command", required=True)
@@ -220,7 +235,8 @@ def main(argv=None):
     cmd("worker", serve, "stateless twin worker", host="127.0.0.1", port=8001)
     cmd("engine", serve, "engine API in shadow mode", host="127.0.0.1", port=8000)
     cmd("live", live, "control tower: watch a day, break trucks, add orders", region="germany", day=100, workers=4, host="127.0.0.1", port=8080)
-    cmd("record", record, "write the static demo page", region="germany", day=97, out="site")
+    cmd("record", record, "write the static demo page", region="germany", day=97, out="site/trucks")
+    cmd("forecast", forecast, "write the arrival forecast table used by the live page", until="2026-12-01", out="site")
     a = p.parse_args(argv)
     a.fn(a)
 
