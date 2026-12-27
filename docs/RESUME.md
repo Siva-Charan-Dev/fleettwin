@@ -1,19 +1,25 @@
 # Resume text
 
-List it under **Personal projects**. Every number comes from `results/`.
+List it under **Personal projects**. Every number comes from `results/`. The savings are simulated; keep that word.
 
-**Fleet replanning engine with a digital twin** (Python, OR-Tools, scikit-learn, FastAPI, Docker, Kubernetes manifests)
+**fleettwin: booking trucks for ships that may be late** (Python, scikit-learn, SciPy, OR-Tools, FastAPI, JavaScript)
 
-- Built an event-driven fleet replanning engine combining probabilistic ETA models, constraint optimisation and
-  parallel simulation; in simulation on 2,333 real German freight orders it cut empty kilometres by 30% and cost by
-  62% against nearest-truck dispatch, replanning in 0.9 s (median).
-- Designed a digital twin that replans inside each of 120 simulated futures; it lowered the cost score by 14% (95%
-  interval 9–18%) against the optimiser alone on 35 unseen days.
-- Compared its plans with real dispatchers' truck assignments over 35 unseen days: 21% fewer empty kilometres
-  (95% interval 14–28%), with every decision audited and exactly replayable.
-- Made event handling converge under late, duplicated and out-of-order messages (property-based tests), and kept
-  simulation results identical when a worker was killed mid-run.
-- Built a live control tower (server-sent events, canvas map) for injecting breakdowns and orders, and a durable event
-  journal that restored an identical fleet state after the engine process was killed.
+- Forecast arrival ranges for container ships from 3 years of real port calls (37,000 freight arrivals) and built an engine that decides which
+  haulier to book, for when, and when to rebook.
+- Tested on 1,208 real 2026 ship arrivals with simulated bookings: 4.6% lower cost than the best tuned rule (95% interval 4.1 to 5.1%), late deliveries down from 5.8% to
+  2.5%, closing 78% of the gap to perfect information.
+- Built a public page that runs the engine's calculation in the browser on live ship data and grades its own forecasts on every new arrival.
+- Built a second engine that replans trucks during the day: 21% fewer empty kilometres than real dispatchers' truck assignments on 2,333 German orders
+  (planned, not driven), with crash recovery and exact replay of decisions.
+
+**One line:** Decides when to book a truck for a ship that may be late; 4.6% cheaper than the best simple rule on 1,208 real arrivals (simulated bookings).
+
+## Good to tell in an interview
+
+- **It lost first.** The first 2026 run was 3.5% worse than a simple rule, even with perfect knowledge. That ruled out the forecast and pointed to the planning: every tank was counting
+  on the same cheap truck.
+- **The data looked too good.** Early announcements seemed accurate to 25 minutes. Most of them were ferries on fixed schedules, and the archive also overwrites
+  every corrected time. The forecast now learns from container ships only, and a recorder collects the missing corrections.
+- **An idea was dropped on evidence.** With own trucks, even perfect arrival times saved nothing measurable, so the project moved to booking outside hauliers.
 
 Say "running on Kubernetes" only after the CI job has passed on GitHub.

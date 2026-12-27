@@ -1,4 +1,6 @@
-# Design
+# Design of part 2, replanning trucks
+
+Part 1, booking hauliers for ships, is in [BOOKING.md](BOOKING.md).
 
 ## Flow
 
@@ -75,7 +77,7 @@ because the fleet that carried them is unknown.
 Write a loader that returns a `Region` (see `germany.py`, about 60 lines, and `regions.py`): trips with latitude,
 longitude, window, routed distance and time, plus `rules` for driver hours, loading and cleaning. Places are
 plain latitude and longitude and distances are great-circle, so nothing depends on a map projection. Times are
-minutes after local midnight, so one region should be one time zone. Sea and rail legs are not modelled.
+minutes after local midnight, so one region should be one time zone. Sea and rail legs are not modelled here.
 
 ## Not verified here
 
