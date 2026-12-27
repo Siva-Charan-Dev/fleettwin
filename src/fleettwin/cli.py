@@ -30,6 +30,18 @@ def benchmark(a):
         save(f"benchmark-{region.replace('/', '-').replace(' ', '-')}{'-train' if a.train else ''}.json", s)
 
 
+def booking(a):
+    from .shipbench import test
+    out = test(a.workers, a.seeds)
+    for p, r in out["policies"].items():
+        c = r["vs_rule"]
+        print(f"{p:26s} cost {r['cost']:.0f}  on time {100 * r['on_time']:.1f}%  waiting+wasted+changes {r['waiting'] + r['wasted'] + r['changes']:.1f}"
+              + (f"  vs rule {100 * c['value']:+.1f}% ({100 * c['low']:+.1f} to {100 * c['high']:+.1f})" if c else ""))
+    for k, c in out["engine_vs_rule_when"].items():
+        print(f"  {k:24s} {100 * c['value']:+.1f}% ({100 * c['low']:+.1f} to {100 * c['high']:+.1f})")
+    save("booking.json", out)
+
+
 def _shadow_day(d):
     from .audit import AuditLog
     from .shadow import compare
@@ -196,6 +208,7 @@ def main(argv=None):
         for k, v in opts.items():
             c.add_argument("--" + k, **(dict(action="store_true") if v is False else dict(default=v, type=int if v is None else type(v))))
 
+    cmd("booking", booking, "haulier booking on the real ship arrivals of 2026", seeds=3, workers=8)
     cmd("benchmark", benchmark, "closed-loop comparison on unseen days", region="germany", days=None, seeds=1,
         policies="greedy,insertion,solver,hedged,twin", workers=8, train=False)
     cmd("shadow", shadow, "engine against the real dispatchers' plans", workers=8)
