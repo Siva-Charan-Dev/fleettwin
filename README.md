@@ -51,6 +51,9 @@ look at the test year, not a first.
 3. **Who gets the scarce trucks?** A minimum-cost assignment over all open tanks, repeated every hour. As time passes without
    the ship, the likely arrival moves and bookings are changed if that pays.
 
+**Does it work elsewhere?** On 680 arrivals around Denmark the Finnish model still beat the announced time by 10%, but its 80% range held only 56% of ships.
+Trained on five weeks of Danish data it held 80%, and the loss fell by another 15%. [The test](docs/BOOKING.md#does-the-forecast-work-in-another-region).
+
 [docs/BOOKING.md](docs/BOOKING.md) has the assumptions, the haulier terms and the known weaknesses.
 
 ## The live test
@@ -97,6 +100,7 @@ Repository Settings, Pages, Source: **GitHub Actions**. `.github/workflows/pages
 | Data | Source | Terms |
 |---|---|---|
 | Port calls, ports, ship positions | [Fintraffic / digitraffic.fi](https://www.digitraffic.fi/en/marine-traffic/) | [CC 4.0 BY](https://creativecommons.org/licenses/by/4.0/); filtered and combined with a forecast here |
+| Ship messages (AIS) around Denmark, for one test | [Danish Maritime Authority](https://www.dma.dk/safety-at-sea/navigational-information/ais-data) | [free use with credit](https://dma.dk/safety-at-sea/navigational-information/download-data/conditions-for-the-use-of-data); only results are kept here |
 | `data/raw/dt_dispo/dataset_hdv_order_data.csv` | [Zenodo 19052657](https://zenodo.org/records/19052657) | Apache 2.0 |
 | `data/raw/delhivery/delhivery_data.csv.zip` | [DelhiveryCaseStudy](https://github.com/iamjaspreetsingh/DelhiveryCaseStudy) | no licence stated: do not redistribute |
 | `data/raw/geonames/IN.zip` | [GeoNames postcodes](https://download.geonames.org/export/zip/) | CC BY 4.0 |

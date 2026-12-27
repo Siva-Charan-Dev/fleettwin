@@ -121,3 +121,25 @@ of the gap to perfect knowledge. That is a handful of ships, so the share is rou
 **A better tail did not book better.** `python scripts/try_tail.py` measures the tail on the newest training calls. The shares then fit (1.9% beyond the
 98% point), but booking cost in the second half of 2025 rose by 0.26% (0.04 to 0.48) and late deliveries from 2.1% to 2.8%. The very late ships got
 cheaper, but the others got dearer: trucks waited less and more tanks came late. By the rule set beforehand the change was dropped, and 2026 was not run.
+
+## Does the forecast work in another region?
+
+`python scripts/fetch_denmark.py 2025-09-01 56`, then `python scripts/try_denmark.py`. Denmark publishes the radio messages (AIS) of ships in its waters. They hold the
+ETA that the crew typed in, and the ship's position shows when it arrived. The rules were set before the first run and are in the script. Eleven ports in
+and around Denmark, 1,869 usable arrivals of cargo ships and tankers; trained up to 5 October 2025, tested on 680 arrivals from 6 to 26 October:
+
+| Forecast | Loss (min) | In the 80% range | Median miss | Against the Finnish model |
+| --- | --- | --- | --- | --- |
+| ETA as announced | 114.9 | | 68 min | +11.3% |
+| Finnish model, unchanged | 103.3 | 56% | 64 min | |
+| Finnish model, shifted to fit Danish arrivals | 97.5 | 82% | 59 min | -5.6% (-7.2 to -3.5) |
+| Same model, trained on 1,174 Danish arrivals | 87.9 | 80% | 57 min | -14.9% (-19.2 to -8.7) |
+
+The Finnish model beats the bare announcement, but abroad it is far too sure of itself. Five weeks of local data repair that. So the method travels; the
+trained model does not travel well.
+
+- Gothenburg gives most of the gain. Without it the change is -9.1% (-13.9 to -2.4). Fredericia, with 33 ships, got worse.
+- Ships came a median of 42 minutes after the ETA. Part of that may be the way from the pilot station to the quay; the data does not say which one the crew meant.
+- 208 of 2,380 arrivals (9%) were more than 48 hours off and left out, by the same rule as in Finland, where it is under 0.1%. Many are probably old
+  entries that nobody updated. Real use would be harder than this test.
+- Eight weeks in one autumn, and the forecast only: AIS does not tell container ships from other cargo ships, so no trucks were booked here.

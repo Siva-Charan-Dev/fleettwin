@@ -1,0 +1,177 @@
+{
+ "arrivals": {
+  "arrivals": 2380,
+  "last destination is not this port": 168,
+  "usable": 1869,
+  "ETA already past when first heard": 115,
+  "more than 48 h off": 208,
+  "no ETA heard": 20
+ },
+ "train": 1174,
+ "test": 680,
+ "models": {
+  "ETA as announced": {
+   "loss": 114.89,
+   "in80": 0.4,
+   "before": 33.2,
+   "after": 66.3,
+   "median_abs": 68.0,
+   "vs_announced": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "vs_finnish": [
+    11.3,
+    9.4,
+    14.0
+   ]
+  },
+  "Finnish model, unchanged": {
+   "loss": 103.25,
+   "in80": 55.6,
+   "before": 14.4,
+   "after": 30.0,
+   "median_abs": 63.7,
+   "vs_announced": [
+    -10.1,
+    -12.3,
+    -8.6
+   ],
+   "vs_finnish": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "trained on Danish arrivals": {
+   "loss": 87.88,
+   "in80": 79.6,
+   "before": 8.7,
+   "after": 11.8,
+   "median_abs": 56.8,
+   "vs_announced": [
+    -23.5,
+    -26.8,
+    -19.2
+   ],
+   "vs_finnish": [
+    -14.9,
+    -19.2,
+    -8.7
+   ]
+  },
+  "(Finnish model, shifted)": {
+   "loss": 97.52,
+   "in80": 81.5,
+   "before": 8.2,
+   "after": 10.3,
+   "median_abs": 58.8,
+   "vs_announced": [
+    -15.1,
+    -17.0,
+    -13.4
+   ],
+   "vs_finnish": [
+    -5.6,
+    -7.2,
+    -3.5
+   ]
+  },
+  "(Danish table by notice)": {
+   "loss": 97.61,
+   "in80": 79.9,
+   "before": 8.5,
+   "after": 11.6,
+   "median_abs": 58.0,
+   "vs_announced": [
+    -15.0,
+    -17.0,
+    -13.2
+   ],
+   "vs_finnish": [
+    -5.5,
+    -7.3,
+    -3.1
+   ]
+  }
+ },
+ "checks": {
+  "without Gothenburg": {
+   "calls": 550,
+   "change_pct": [
+    -9.1,
+    -13.9,
+    -2.4
+   ]
+  },
+  "ships with 3+ training arrivals": {
+   "calls": 317,
+   "change_pct": [
+    -17.4,
+    -23.7,
+    -8.9
+   ]
+  },
+  "other ships": {
+   "calls": 363,
+   "change_pct": [
+    -13.3,
+    -18.2,
+    -5.9
+   ]
+  }
+ },
+ "ports": {
+  "Aalborg": {
+   "calls": 56,
+   "finnish": 31.2,
+   "danish": 32.6
+  },
+  "Aarhus": {
+   "calls": 82,
+   "finnish": 54.8,
+   "danish": 51.5
+  },
+  "Copenhagen": {
+   "calls": 74,
+   "finnish": 77.7,
+   "danish": 74.7
+  },
+  "Esbjerg": {
+   "calls": 84,
+   "finnish": 78.7,
+   "danish": 70.6
+  },
+  "Fredericia": {
+   "calls": 33,
+   "finnish": 23.9,
+   "danish": 40.3
+  },
+  "Gothenburg": {
+   "calls": 130,
+   "finnish": 191.5,
+   "danish": 142.7
+  },
+  "Helsingborg": {
+   "calls": 42,
+   "finnish": 84.1,
+   "danish": 80.6
+  },
+  "Kalundborg": {
+   "calls": 38,
+   "finnish": 140.3,
+   "danish": 103.1
+  },
+  "Malmo": {
+   "calls": 42,
+   "finnish": 98.4,
+   "danish": 86.4
+  },
+  "Rostock": {
+   "calls": 97,
+   "finnish": 132.9,
+   "danish": 117.6
+  }
+ }
+}
