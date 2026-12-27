@@ -22,4 +22,4 @@ List it under **Personal projects**. Every number comes from `results/`. The sav
   every corrected time. The forecast now learns from container ships only, and a recorder collects the missing corrections.
 - **An idea was dropped on evidence.** With own trucks, even perfect arrival times saved nothing measurable, so the project moved to booking outside hauliers.
 
-Say "running on Kubernetes" only after the CI job has passed on GitHub.
+Kubernetes: the CI test in a small cluster passes, also while a pod is deleted. Say "tested in a Kubernetes cluster in CI", not "running in production".

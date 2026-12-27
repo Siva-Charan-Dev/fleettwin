@@ -79,8 +79,7 @@ longitude, window, routed distance and time, plus `rules` for driver hours, load
 plain latitude and longitude and distances are great-circle, so nothing depends on a map projection. Times are
 minutes after local midnight, so one region should be one time zone. Sea and rail legs are not modelled here.
 
-## Not verified here
+## Kubernetes check
 
-The Kubernetes manifests and the CI job were written on a machine without Docker or a cluster. The worker
-protocol, retries and a killed worker were tested with real HTTP processes; the manifests were only parsed
-and cross-checked. The CI workflow runs the same check in a `kind` cluster, including deleting a pod.
+CI builds the image, starts a `kind` cluster, and checks that the workers return exactly the numbers of an in-process run, also while a
+pod is deleted. That job passes. Autoscaling under load and any production use are untested.
