@@ -1,0 +1,323 @@
+{
+ "policies": {
+  "engine, trusts ETA": {
+   "cost": 443.8273073264405,
+   "price": 423.69568172456405,
+   "waiting": 7.376767815460662,
+   "wasted": 4.88778388026912,
+   "changes": 2.313607030070026,
+   "late": 5.553466876076677,
+   "bookings": 1.3206096388850748,
+   "tanks": 7283,
+   "ships": 1208,
+   "on_time": 0.9806398462172182,
+   "haulier": {
+    "Own truck": 0.3704517369215982,
+    "Contract": 0.49773445008924894,
+    "Regional": 0.12481120417410407,
+    "Spot": 0.007002608815048743
+   },
+   "vs_rule": {
+    "value": -0.020605642077042186,
+    "low": -0.027379952082273062,
+    "high": -0.013416033557727136
+   }
+  },
+  "after arrival": {
+   "cost": 472.45784857033163,
+   "price": 457.05462034875734,
+   "waiting": 0.0,
+   "wasted": 0.0,
+   "changes": 1.416998489633393,
+   "late": 13.98622973194089,
+   "bookings": 1.0849924481669642,
+   "tanks": 7283,
+   "ships": 1208,
+   "on_time": 0.9415076204860634,
+   "haulier": {
+    "Own truck": 0.3670190855416724,
+    "Contract": 0.23753947549086915,
+    "Regional": 0.34038171083344776,
+    "Spot": 0.05505972813401071
+   },
+   "vs_rule": {
+    "value": 0.04257341449669694,
+    "low": 0.03812170920765978,
+    "high": 0.04705283812267602
+   }
+  },
+  "engine, simple forecast": {
+   "cost": 433.2174149276807,
+   "price": 422.887649320335,
+   "waiting": 0.9583962652752986,
+   "wasted": 1.893473843196485,
+   "changes": 1.3002883427159138,
+   "late": 6.177607156157941,
+   "bookings": 1.44954002471509,
+   "tanks": 7283,
+   "ships": 1208,
+   "on_time": 0.9748729918989427,
+   "haulier": {
+    "Own truck": 0.36866675820403677,
+    "Contract": 0.5035013044075244,
+    "Regional": 0.12316353151173967,
+    "Spot": 0.0046684058766991625
+   },
+   "vs_rule": {
+    "value": -0.04401850690528075,
+    "low": -0.04894460264889078,
+    "high": -0.038778786083663364
+   }
+  },
+  "engine": {
+   "cost": 432.2043158561063,
+   "price": 422.77125497734454,
+   "waiting": 0.6436907867636963,
+   "wasted": 1.4190924069751476,
+   "changes": 1.1355210764794728,
+   "late": 6.234756608543477,
+   "bookings": 1.4463819854455582,
+   "tanks": 7283,
+   "ships": 1208,
+   "on_time": 0.9751476040093368,
+   "haulier": {
+    "Own truck": 0.37003981875600717,
+    "Contract": 0.5029520801867362,
+    "Regional": 0.1233008375669367,
+    "Spot": 0.0037072634903199233
+   },
+   "vs_rule": {
+    "value": -0.04625411408478031,
+    "low": -0.051071204864029274,
+    "high": -0.04108087816852202
+   }
+  },
+  "engine, knows arrival": {
+   "cost": 426.295513100856,
+   "price": 421.5544761773994,
+   "waiting": 0.057805849237951394,
+   "wasted": 0.0,
+   "changes": 0.3748455306879033,
+   "late": 4.308385543530696,
+   "bookings": 1.2647260744198818,
+   "tanks": 7283,
+   "ships": 1208,
+   "on_time": 0.9833859673211589,
+   "haulier": {
+    "Own truck": 0.3747082246327063,
+    "Contract": 0.5076204860634353,
+    "Regional": 0.11574900453109982,
+    "Spot": 0.0019222847727584787
+   },
+   "vs_rule": {
+    "value": -0.05929307762993086,
+    "low": -0.06361422478080858,
+    "high": -0.05493871185234278
+   }
+  },
+  "rule, no margin": {
+   "cost": 476.82996923109476,
+   "price": 444.5623300837567,
+   "waiting": 7.0704380063160785,
+   "wasted": 9.24569408210902,
+   "changes": 9.972538788960593,
+   "late": 5.978968269952397,
+   "bookings": 1.2415213510915832,
+   "tanks": 7283,
+   "ships": 1208,
+   "on_time": 0.9794040917204448,
+   "haulier": {
+    "Own truck": 0.31841274200192227,
+    "Contract": 0.40216943567211316,
+    "Regional": 0.24399286008512974,
+    "Spot": 0.03542496224083482
+   },
+   "vs_rule": {
+    "value": 0.052221379452040084,
+    "low": 0.04206268188324036,
+    "high": 0.06357414047650245
+   }
+  },
+  "best simple rule": {
+   "cost": 453.16506444623946,
+   "price": 434.92638335850614,
+   "waiting": 0.6149938212275161,
+   "wasted": 0.7537333516408073,
+   "changes": 3.650968007689139,
+   "late": 13.218985907175878,
+   "bookings": 1.3324179596320198,
+   "tanks": 7283,
+   "ships": 1208,
+   "on_time": 0.9423314568172456,
+   "haulier": {
+    "Own truck": 0.3310448990800494,
+    "Contract": 0.4682136482218866,
+    "Regional": 0.18179321708087326,
+    "Spot": 0.01894823561719072
+   },
+   "vs_rule": null
+  }
+ },
+ "engine_vs_rule_when": {
+  "waiting costs half": {
+   "value": -0.045990240561780915,
+   "low": -0.05245392228207735,
+   "high": -0.039517095577426775
+  },
+  "waiting costs double": {
+   "value": -0.044692142845487504,
+   "low": -0.052117218392154,
+   "high": -0.036386682350561084
+  },
+  "scarce trucks": {
+   "value": -0.04606993455909525,
+   "low": -0.05294798824976621,
+   "high": -0.038452844546042475
+  },
+  "free changes": {
+   "value": -0.041124768045985194,
+   "low": -0.04865166921877173,
+   "high": -0.03343411672589014
+  },
+  "expensive changes": {
+   "value": -0.04440947778770854,
+   "low": -0.05147579972783345,
+   "high": -0.03676991529748164
+  },
+  "tight delivery slots": {
+   "value": -0.04851111681028064,
+   "low": -0.05667381173962027,
+   "high": -0.04023849466391494
+  },
+  "loose delivery slots": {
+   "value": -0.01805451484533016,
+   "low": -0.021490386951268592,
+   "high": -0.014139213199528378
+  }
+ },
+ "forecast": {
+  "train": 25115,
+  "test": 11925,
+  "dropped": {
+   "no freight ship": 47756,
+   "no ETA or arrival": 590,
+   "ETA written after arrival": 1779,
+   "more than 48 h off": 25,
+   "second berth of a call": 0
+  },
+  "models": {
+   "announced ETA": {
+    "all freight ships": {
+     "calls": 11925,
+     "pinball": 32.347798742138366,
+     "median_error": 25.0,
+     "mean_error": 64.69559748427673,
+     "inside_80": 0.08058700209643606
+    },
+    "container ships": {
+     "calls": 1331,
+     "pinball": 37.844477836213365,
+     "median_error": 30.0,
+     "mean_error": 75.68895567242674,
+     "inside_80": 0.054845980465815174
+    }
+   },
+   "table by notice": {
+    "all freight ships": {
+     "calls": 11925,
+     "pinball": 26.781287211740043,
+     "median_error": 25.0,
+     "mean_error": 64.31085953878407,
+     "inside_80": 0.8049475890985325
+    },
+    "container ships": {
+     "calls": 1331,
+     "pinball": 32.16053042824943,
+     "median_error": 30.0,
+     "mean_error": 75.42223891810669,
+     "inside_80": 0.768595041322314
+    }
+   },
+   "learned model": {
+    "all freight ships": {
+     "calls": 11925,
+     "pinball": 25.432264103980007,
+     "median_error": 23.004604050285018,
+     "mean_error": 63.28148005355987,
+     "inside_80": 0.7709014675052411
+    },
+    "container ships": {
+     "calls": 1331,
+     "pinball": 30.334163400074527,
+     "median_error": 30.73733566532672,
+     "mean_error": 74.16607702420457,
+     "inside_80": 0.8016528925619835
+    }
+   }
+  }
+ },
+ "hauliers": [
+  {
+   "name": "Own truck",
+   "fixed": 110,
+   "per_km": 1.0,
+   "notice": 360.0,
+   "window": 360.0,
+   "change": 60,
+   "trucks": 1,
+   "free_wait": 60.0,
+   "wait_hour": 60.0,
+   "max_wait": 240.0,
+   "wasted": 0.5
+  },
+  {
+   "name": "Contract",
+   "fixed": 120,
+   "per_km": 1.1,
+   "notice": 1440.0,
+   "window": 1440.0,
+   "change": 120,
+   "trucks": 3,
+   "free_wait": 60.0,
+   "wait_hour": 60.0,
+   "max_wait": 240.0,
+   "wasted": 0.6
+  },
+  {
+   "name": "Regional",
+   "fixed": 140,
+   "per_km": 1.4,
+   "notice": 480.0,
+   "window": 480.0,
+   "change": 90,
+   "trucks": 3,
+   "free_wait": 60.0,
+   "wait_hour": 60.0,
+   "max_wait": 240.0,
+   "wasted": 0.6
+  },
+  {
+   "name": "Spot",
+   "fixed": 180,
+   "per_km": 1.95,
+   "notice": 180.0,
+   "window": 180.0,
+   "change": 80,
+   "trucks": 50,
+   "free_wait": 60.0,
+   "wait_hour": 60.0,
+   "max_wait": 240.0,
+   "wasted": 0.6
+  }
+ ],
+ "margins": {
+  "as assumed": "6",
+  "waiting costs half": "6",
+  "waiting costs double": "6",
+  "scarce trucks": "6",
+  "free changes": "3",
+  "expensive changes": "6",
+  "tight delivery slots": "2",
+  "loose delivery slots": "12"
+ }
+}
