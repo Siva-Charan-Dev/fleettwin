@@ -1,132 +1,102 @@
-# fleettwin
+# The ship says 14:00. When should the truck come?
 
-A replanning engine for truck fleets. It listens to late, duplicated and out-of-order events, proposes several
-plans with an optimiser, tries each one against many simulated futures, and picks the plan that holds up best.
-Every recommendation is recorded and can be recomputed exactly.
+A tank container is on a ship at sea. Someone has to book a truck to collect it. Book early and the cheap haulier comes, but may wait
+for a late ship and charge for it. Book after arrival and only the expensive haulier can still come.
 
-Built to work in any country: a region is a data loader plus a set of rules. Two real datasets are included as
-regions: a **German forwarder's TMS export** (main benchmark) and **Indian trip records** with real durations.
+fleettwin learns how far announced arrival times can be trusted from **three years of real port calls**, then decides
+which haulier to book, for when, and when to change the booking.
 
-> Personal project. It has never dispatched a real truck. Orders, places and the dispatchers' truck choices are
-> real; execution (failures, GPS, German travel-time noise) is simulated. [docs/DESIGN.md](docs/DESIGN.md) lists
-> exactly which is which.
+![Live page: container ships heading for Finland, their likely arrival, and which haulier to book](docs/live.jpg)
 
-## Watch it work
+**The page is live.** It reads real ships from Finland's open traffic service in your browser, shows when each one will
+probably arrive and lets you book a truck for it. It also grades its own forecast on every ship that arrived after its training
+ended. Try it with `python -m http.server -d site`, or see [Publish the page](#publish-the-page).
 
-```
-pip install -e .
-fleettwin live --region sample          # no download needed; then open http://127.0.0.1:8080
-fleettwin live                          # a real German day, once you have the dataset
-```
+> Personal project. The ships and their arrivals are real. The tanks, customers and haulier terms are assumptions, because no
+> public data links ships to truck bookings. No company uses this or gave data for it.
 
-The control tower plays one day at up to ten simulated minutes per second. Click a truck to break it down, or add
-an order anywhere on the map: the engine replans in front of you, and nearest-truck dispatch gets the same trouble
-next to it. `site/` holds a recorded run (day 97, the test day closest to the median result) that needs no server; `.github/workflows/pages.yml` publishes it with
-GitHub Pages (Settings, Pages, Source: GitHub Actions).
+## Result
 
-"Live" means real orders replayed on a simulated clock. There is no feed from real trucks.
+1,208 real container ship arrivals in 2026, about 2,400 simulated tanks, three random seeds. Everything was chosen on 2025 data.
 
-## Results on unseen days
+| How trucks are booked | Cost per tank | Late deliveries | Against the best simple rule |
+|---|---|---|---|
+| At the announced time, no margin | 477 | 2.1% | +5.2% |
+| Only after the ship is in | 472 | 5.8% | +4.3% |
+| **Best simple rule:** announced time + 6 h | 453 | 5.8% | |
+| Engine that believes the announcement | 444 | 1.9% | −2.1% |
+| **Engine with the arrival forecast** | **432** | **2.5%** | **−4.6%** (95% interval −5.1 to −4.1) |
+| Engine that knows the true arrival | 426 | 1.7% | −5.9%, the limit |
 
-All settings were chosen on earlier training days. Brackets are 95% intervals from resampling whole days.
+The engine closes **78% of the gap** between the best simple rule and perfect knowledge. It stays ahead (−1.8% to −4.9%)
+when waiting costs half or double, trucks are scarcer, changes are free or expensive, or delivery slots are tight or loose.
 
-**Against the real dispatchers (Germany, 35 days, 2,333 orders).** Same orders, same trucks, plan made at the
-start of the day. The engine's plans have **21% fewer empty km (14 to 28%)** than the fewest possible with the
-trucks the dispatchers chose. The dispatchers may have known things the export does not show, such as trailers or
-customer wishes, so treat this as potential, not proven savings. All 35 recorded decisions replayed identically.
+## It lost first
 
-**Closed-loop simulation (Germany, same 35 days, 3 random seeds).** Change is against nearest-truck dispatch.
+The [first run on 2026](results/booking-first-attempt.json) was **3.5% worse** than the simple rule. It lost even when told
+the true arrival times, so the forecast was not to blame. Every tank was putting off its booking because "our own cheap truck will be free
+later", and there is one such truck a day. The fix makes waiting use up a truck too, and shares scarce trucks between all
+tanks with an exact assignment. I found and fixed it on 2025 data, then ran 2026 a second time. So the table above is a second
+look at the test year, not a first.
 
-| Policy | Empty km / order | On time | Cost / order | Replan time, median / p95 |
-|---|---|---|---|---|
-| Nearest truck (greedy) | 54.1 | 69.2% | 310 | instant |
-| Cheapest insertion | 40.6 (−25%) | 73.7% | 201 (−35%) | under 0.01 s |
-| Solver | 38.0 (−30%) | 79.3% | 136 (−56%) | 0.03 / 0.10 s |
-| Solver, lateness priced over quantiles | 40.9 (−24%) | 81.9% | 129 (−58%) | 0.05 / 0.17 s |
-| **Digital twin picks the plan** | **37.7 (−30%, −36 to −24)** | **82.6%** | **117 (−62%, −68 to −56)** | **0.87 / 2.41 s** |
+## How it works
 
-Times are on one CPU core per engine with 120 futures per plan, while eight engines ran side by side.
+1. **How late will it be?** Gradient-boosted quantiles of (actual − announced) arrival, from how long ago the time was announced,
+   the ship's and port's record and the season. A model for 2026 sees only arrivals reported before 2026. The 80% range held
+   80% of container ships. A plain table by notice time is nearly as good (−4.4% instead of −4.6%), so the live page uses that.
+2. **What does each option cost?** Every haulier and pickup hour is priced against 24 equally likely arrivals: price, waiting,
+   a wasted trip if the truck gives up, late delivery. "Book nothing yet" is priced the same way.
+3. **Who gets the scarce trucks?** A minimum-cost assignment over all open tanks, repeated every hour. As time passes without
+   the ship, the likely arrival moves and bookings are changed if that pays.
 
-**What the twin adds.** Against the plain solver it lowers cost by **14% (9 to 18%)** and gets 3 points more orders on
-time (2 to 4). Empty km are the same within noise (−1%, −4 to +2).
+[docs/BOOKING.md](docs/BOOKING.md) has the assumptions, the haulier terms and the known weaknesses.
 
-**What did not work as hoped**
+## What to be careful about
 
-- The first twin sent the work of a broken truck to a shared pool. On these test days its gain over the solver was 8%
-  in a two-seed run, with an interval that included zero. The current twin replans inside each simulated future. That
-  change was chosen on 41 training days, but it is the second twin measured on the same test days.
-- Better cost was paid for with time: the slowest 5% of replans went from 1.2 to 2.4 s on one core. The gain against
-  the dispatchers' plans went from 22% to 21%, where the new plans drive 1% more empty km for 4% fewer late minutes.
-- The RL policy runs a solver in 643 decisions instead of the plain solver's 2,276, but does not beat it: cost
-  +5% (−7 to +19%) and 2 points fewer orders on time.
+- **The archive keeps only the last announced time of each ship.** Earlier times that were corrected are lost, so real uncertainty
+  days ahead is larger than this data shows. `scripts/record_etas.py` starts collecting the missing revisions.
+- Costs depend on made-up haulier terms. The comparison between plans means more than the level.
+- Handling is a fixed three hours from arrival to a tank that can be collected.
 
-**Other regions, cost against nearest-truck dispatch**
+## Part 2: when trucks are already on the road
 
-| Region | Solver | Twin |
-|---|---|---|
-| Germany, tanker scenario (simulated products, cleaning, ADR; 35 days) | −57% | −66% |
-| India, Karnataka (7 days) | −41% | −45% |
-| India, Maharashtra (7 days) | −26% | −33% |
-| India, Tamil Nadu (7 days) | −69% | −70% |
-
-**Travel times (7,421 real Indian trips from later dates).** Mean absolute error is 81 minutes door to door; the routing
-engine alone is off by 207. The P90 forecast covered 88% of trips. The recorded weeks have no real drift, so drift was
-stress-tested by slowing every trip by 35%: P90 coverage fell to 63–68%, and recalibration brought it back to
-86–89% from the next day on.
+A second engine replans a forwarder's trucks when one breaks down or an order comes in, by testing plans against simulated futures. On 2,333 real
+German orders its plans had **21% fewer empty km** (14 to 28%) than the best possible with the trucks the dispatchers chose. It has a live control tower,
+survives a crash and can replay every decision. See [docs/TRUCKS.md](docs/TRUCKS.md).
 
 ## Run it
 
 ```
 pip install -e ".[dev]"
-pytest                                  # tests on real data skip themselves until you download it
-fleettwin live | record                  # control tower; static demo page
-fleettwin benchmark --region germany    # also: germany/tanker, india/Karnataka, or all
-fleettwin shadow                        # against the dispatchers' real plans
-fleettwin eta | drift | rl-train | rl-eval
-fleettwin worker --port 8001            # twin worker
-fleettwin engine --port 8000            # engine API, shadow mode; set TWIN_WORKERS=http://host:8001
+pytest                                   # tests that need the data skip themselves
+python scripts/fetch_ships.py            # real port calls since 2024, a few minutes
+fleettwin booking                        # the table above, about 5 minutes on 8 cores
+fleettwin forecast                       # refresh the live page's forecast
+fleettwin live --region sample           # part 2 without any download
 ```
 
-### Get the data
+### Publish the page
 
-The datasets are not in this repository. Put them here:
+Repository Settings, Pages, Source: **GitHub Actions**. `.github/workflows/pages.yml` then publishes `site/`. There is no server and no key.
 
-| File | Source | Terms |
+### Data
+
+| Data | Source | Terms |
 |---|---|---|
+| Port calls, ports, ship positions | [Fintraffic / digitraffic.fi](https://www.digitraffic.fi/en/marine-traffic/) | [CC 4.0 BY](https://creativecommons.org/licenses/by/4.0/); filtered and combined with a forecast here |
 | `data/raw/dt_dispo/dataset_hdv_order_data.csv` | [Zenodo 19052657](https://zenodo.org/records/19052657) | Apache 2.0 |
 | `data/raw/delhivery/delhivery_data.csv.zip` | [DelhiveryCaseStudy](https://github.com/iamjaspreetsingh/DelhiveryCaseStudy) | no licence stated: do not redistribute |
 | `data/raw/geonames/IN.zip` | [GeoNames postcodes](https://download.geonames.org/export/zip/) | CC BY 4.0 |
 
-Winkler T, Brödel M, Heindl L, Klein N, Paper A. *Heavy commercial vehicles' disposition: Anonymized dataset of
+The last three are only for part 2 and are not in this repository. Winkler T, Brödel M, Heindl L, Klein N, Paper A. *Heavy commercial vehicles' disposition: Anonymized dataset of
 German truck freight transport order trips (DT-DISPO).* Data in Brief 67:113019, 2026.
 [doi:10.1016/j.dib.2026.113019](https://doi.org/10.1016/j.dib.2026.113019). Postcode data © GeoNames.
 
-### Kubernetes
-
-```
-docker build -t fleettwin:local .
-kubectl apply -f k8s/worker.yaml                 # stateless workers, autoscaler, disruption budget
-python scripts/cluster_check.py http://<service> # same numbers as an in-process run, or it fails
-kubectl apply -f k8s/engine.yaml                 # needs knowledge-germany.pkl on its volume
-```
-
-CI (`.github/workflows/ci.yml`) does this in a `kind` cluster and deletes a pod mid-run.
-
-### Crash recovery
-
-The engine writes every event to an append-only journal before acting on it, and rebuilds its state from there.
-`python scripts/crash_test.py` kills a real engine process in the middle of a German day, starts a new one and
-checks that trucks, orders and state digest are the same.
-
-## Layout
+## Code
 
 | Path | What it does |
 |---|---|
-| `state.py`, `events.py` | live fleet state from an unreliable stream |
-| `eta.py`, `drift.py` | travel-time quantiles, recalibration when they drift |
-| `solver.py`, `rules.py` | plan proposals; driver hours, tank cleaning, ADR |
-| `twin.py`, `executor.py`, `service.py` | simulated futures, in process or on workers |
-| `engine.py`, `audit.py`, `journal.py` | decisions, hash-chained log, replay, crash recovery |
-| `live.py`, `web/index.html` | control tower and recorded demo |
-| `shadow.py`, `rl.py`, `bench.py` | real dispatchers, learned replanning, benchmark |
-| `germany.py`, `india.py`, `regions.py` | the two regions |
+| `ships.py` | port calls, clean-up, arrival forecast |
+| `booking.py`, `shipbench.py` | options, assignment, simulation; the 2026 test |
+| `site/` | the live page; `booking.js` is tested against the Python engine |
+| `state.py`, `solver.py`, `twin.py`, `engine.py`, `live.py` and the rest | part 2, see [docs/TRUCKS.md](docs/TRUCKS.md) |

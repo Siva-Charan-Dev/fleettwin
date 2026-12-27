@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "fleettwin"
 version = "0.1.0"
-description = "Event-driven fleet replanning with a digital twin"
+description = "Decides when to book a truck for a ship that may be late, and replans trucks on the road"
 requires-python = ">=3.11"
 dependencies = ["numpy", "scipy", "scikit-learn", "ortools>=9.11", "fastapi", "uvicorn"]
 
