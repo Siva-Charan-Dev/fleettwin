@@ -3,6 +3,7 @@
 List it under **Personal projects**. Every number comes from `results/`. The savings are simulated; keep that word.
 
 **fleettwin: booking trucks for ships that may be late** (Python, scikit-learn, SciPy, OR-Tools, FastAPI, JavaScript)
+Live: https://siva-charan-dev.github.io/fleettwin/ · Code: https://github.com/Siva-Charan-Dev/fleettwin
 
 - Forecast arrival ranges for container ships from 3 years of real port calls (37,000 freight arrivals) and built an engine that decides which
   haulier to book, for when, and when to rebook.

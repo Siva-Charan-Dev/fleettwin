@@ -1,16 +1,18 @@
 # The ship says 14:00. When should the truck come?
 
+**[Open the live page](https://siva-charan-dev.github.io/fleettwin/)**
+
 A tank container is on a ship at sea. Someone has to book a truck to collect it. Book early and the cheap haulier comes, but may wait
 for a late ship and charge for it. Book after arrival and only the expensive haulier can still come.
 
 fleettwin learns how far announced arrival times can be trusted from **three years of real port calls**, then decides
 which haulier to book, for when, and when to change the booking.
 
-![Live page: container ships heading for Finland, their likely arrival, and which haulier to book](docs/live.jpg)
+[![Live page: container ships heading for Finland, their likely arrival, and which haulier to book](docs/live.jpg)](https://siva-charan-dev.github.io/fleettwin/)
 
-**The page is live.** It reads real ships from Finland's open traffic service in your browser, shows when each one will
+The page reads real ships from Finland's open traffic service in your browser, shows when each one will
 probably arrive and lets you book a truck for it. It also grades its own forecast on every ship that arrived after its training
-ended. Try it with `python -m http.server -d site`, or see [Publish the page](#publish-the-page).
+ended. To run it on your own computer: `python -m http.server -d site`.
 
 > Personal project. The ships and their arrivals are real. The tanks, customers and haulier terms are assumptions, because no
 > public data links ships to truck bookings. No company uses this or gave data for it.
@@ -76,7 +78,7 @@ fleettwin forecast                       # refresh the live page's forecast
 fleettwin live --region sample           # part 2 without any download
 ```
 
-### Publish the page
+### Publish your own copy of the page
 
 Repository Settings, Pages, Source: **GitHub Actions**. `.github/workflows/pages.yml` then publishes `site/`. There is no server and no key.
 
