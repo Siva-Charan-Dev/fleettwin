@@ -1,0 +1,57 @@
+# One engine per region: it owns the live state and the audit log, so it must not be replicated.
+# Put knowledge-<region>.pkl (built locally from the datasets) on the volume first.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: engine-data
+spec:
+  accessModes: [ReadWriteOnce]
+  resources: {requests: {storage: 5Gi}}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: engine
+  labels: {app: engine}
+spec:
+  replicas: 1
+  strategy: {type: Recreate}
+  selector:
+    matchLabels: {app: engine}
+  template:
+    metadata:
+      labels: {app: engine}
+    spec:
+      securityContext: {runAsNonRoot: true, runAsUser: 10001, fsGroup: 10001}
+      containers:
+        - name: engine
+          image: fleettwin:local
+          imagePullPolicy: IfNotPresent
+          args: ["fleettwin", "engine", "--host", "0.0.0.0", "--port", "8000"]
+          env:
+            - {name: REGION, value: germany}
+            - {name: TWIN_WORKERS, value: "http://twin-worker"}
+            - {name: ARTIFACTS, value: /data}
+            - {name: AUDIT_DB, value: /data/audit.db}
+            - {name: JOURNAL_DB, value: /data/journal.db}
+          ports: [{containerPort: 8000}]
+          readinessProbe:
+            httpGet: {path: /healthz, port: 8000}
+          resources:
+            requests: {cpu: 500m, memory: 512Mi}
+            limits: {cpu: "2", memory: 1Gi}
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities: {drop: [ALL]}
+          volumeMounts: [{name: data, mountPath: /data}]
+      volumes:
+        - name: data
+          persistentVolumeClaim: {claimName: engine-data}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: engine
+spec:
+  selector: {app: engine}
+  ports: [{port: 80, targetPort: 8000}]

@@ -1,0 +1,31 @@
+name: ci
+on: [push, pull_request]
+permissions: {contents: read}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip}
+      - run: pip install -e ".[dev]"
+      - run: pytest -q            # tests that need the datasets skip themselves
+
+  kubernetes:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip}
+      - run: pip install -e .
+      - run: docker build -t fleettwin:local .
+      - uses: helm/kind-action@v1
+        with: {cluster_name: twin}
+      - run: kind load docker-image fleettwin:local --name twin
+      - run: kubectl apply -f k8s/worker.yaml && kubectl rollout status deployment/twin-worker --timeout=180s
+      - name: Same numbers in the cluster, also while a pod is deleted
+        run: |
+          kubectl patch service twin-worker -p '{"spec":{"type":"NodePort","ports":[{"port":80,"targetPort":8000,"nodePort":30080}]}}'
+          IP=$(kubectl get nodes -o jsonpath='{.items[0].status.addresses[?(@.type=="InternalIP")].address}')
+          python scripts/cluster_check.py "http://$IP:30080" --kill "kubectl delete pod --wait=false \$(kubectl get pod -l app=twin-worker -o name | head -1 | cut -d/ -f2)"
