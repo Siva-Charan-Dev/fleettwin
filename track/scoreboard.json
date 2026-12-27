@@ -1,0 +1,342 @@
+{
+ "started": "2026-12-27T13:36Z",
+ "updated": "2026-12-27T13:36Z",
+ "runs": 1,
+ "missed_hours": 0,
+ "cancelled": 0,
+ "versions": 1,
+ "tanks": 0,
+ "ships": 0,
+ "by_position": 0,
+ "engine_cheaper": 0,
+ "same": 0,
+ "rule_cheaper": 0,
+ "change": null,
+ "planners": {
+  "engine": null,
+  "rule": null
+ },
+ "open": [
+  {
+   "tank": "3423954-1",
+   "ship": "Elbinsel",
+   "port": "Rauma",
+   "city": "Imatra",
+   "announced": "2026-12-27T16:30Z",
+   "arrived": "",
+   "due": "2026-12-29T03:36Z",
+   "engine": null,
+   "rule": {
+    "haulier": "Own truck",
+    "time": "2026-12-28T02:00Z"
+   }
+  },
+  {
+   "tank": "3423954-2",
+   "ship": "Elbinsel",
+   "port": "Rauma",
+   "city": "Jyväskylä",
+   "announced": "2026-12-27T16:30Z",
+   "arrived": "",
+   "due": "2026-12-29T03:26Z",
+   "engine": {
+    "haulier": "Own truck",
+    "time": "2026-12-28T00:00Z"
+   },
+   "rule": {
+    "haulier": "Regional",
+    "time": "2026-12-28T02:00Z"
+   }
+  },
+  {
+   "tank": "3425381-1",
+   "ship": "Expert",
+   "port": "Kotka Mussalo",
+   "city": "Oulu",
+   "announced": "2026-12-29T03:30Z",
+   "arrived": "",
+   "due": "2026-12-31T01:57Z",
+   "engine": {
+    "haulier": "Own truck",
+    "time": "2026-12-30T00:00Z"
+   },
+   "rule": {
+    "haulier": "Own truck",
+    "time": "2026-12-29T13:00Z"
+   }
+  },
+  {
+   "tank": "3425381-2",
+   "ship": "Expert",
+   "port": "Kotka Mussalo",
+   "city": "Oulu",
+   "announced": "2026-12-29T03:30Z",
+   "arrived": "",
+   "due": "2026-12-30T22:58Z",
+   "engine": {
+    "haulier": "Own truck",
+    "time": "2026-12-29T10:00Z"
+   },
+   "rule": {
+    "haulier": "Contract",
+    "time": "2026-12-29T13:00Z"
+   }
+  },
+  {
+   "tank": "3425381-3",
+   "ship": "Expert",
+   "port": "Kotka Mussalo",
+   "city": "Vaasa",
+   "announced": "2026-12-29T03:30Z",
+   "arrived": "",
+   "due": "2026-12-31T02:05Z",
+   "engine": {
+    "haulier": "Contract",
+    "time": "2026-12-29T10:00Z"
+   },
+   "rule": {
+    "haulier": "Contract",
+    "time": "2026-12-29T13:00Z"
+   }
+  },
+  {
+   "tank": "3424811-1",
+   "ship": "MSC Suederoog F",
+   "port": "Kotka Mussalo",
+   "city": "Kouvola",
+   "announced": "2026-12-29T04:00Z",
+   "arrived": "",
+   "due": "2026-12-30T16:30Z",
+   "engine": {
+    "haulier": "Contract",
+    "time": "2026-12-29T10:00Z"
+   },
+   "rule": {
+    "haulier": "Regional",
+    "time": "2026-12-29T13:00Z"
+   }
+  },
+  {
+   "tank": "3424811-2",
+   "ship": "MSC Suederoog F",
+   "port": "Kotka Mussalo",
+   "city": "Hämeenlinna",
+   "announced": "2026-12-29T04:00Z",
+   "arrived": "",
+   "due": "2026-12-30T03:59Z",
+   "engine": {
+    "haulier": "Contract",
+    "time": "2026-12-29T10:00Z"
+   },
+   "rule": {
+    "haulier": "Contract",
+    "time": "2026-12-29T13:00Z"
+   }
+  },
+  {
+   "tank": "3425328-1",
+   "ship": "Samskip Express",
+   "port": "Helsinki Vuosaari",
+   "city": "Lahti",
+   "announced": "2026-12-29T04:15Z",
+   "arrived": "",
+   "due": "2026-12-30T07:16Z",
+   "engine": {
+    "haulier": "Own truck",
+    "time": "2026-12-29T11:00Z"
+   },
+   "rule": {
+    "haulier": "Own truck",
+    "time": "2026-12-29T14:00Z"
+   }
+  },
+  {
+   "tank": "3425351-1",
+   "ship": "South",
+   "port": "Rauma",
+   "city": "Espoo",
+   "announced": "2026-12-29T05:00Z",
+   "arrived": "",
+   "due": "2026-12-30T01:21Z",
+   "engine": {
+    "haulier": "Own truck",
+    "time": "2026-12-29T11:00Z"
+   },
+   "rule": {
+    "haulier": "Own truck",
+    "time": "2026-12-29T14:00Z"
+   }
+  },
+  {
+   "tank": "3425380-1",
+   "ship": "Elbwind",
+   "port": "Helsinki Vuosaari",
+   "city": "Hämeenlinna",
+   "announced": "2026-12-30T00:00Z",
+   "arrived": "",
+   "due": "2026-12-30T17:59Z",
+   "engine": {
+    "haulier": "Contract",
+    "time": "2026-12-30T06:00Z"
+   },
+   "rule": {
+    "haulier": "Contract",
+    "time": "2026-12-30T09:00Z"
+   }
+  },
+  {
+   "tank": "3425380-2",
+   "ship": "Elbwind",
+   "port": "Helsinki Vuosaari",
+   "city": "Kouvola",
+   "announced": "2026-12-30T00:00Z",
+   "arrived": "",
+   "due": "2026-12-31T00:09Z",
+   "engine": {
+    "haulier": "Contract",
+    "time": "2026-12-30T06:00Z"
+   },
+   "rule": {
+    "haulier": "Contract",
+    "time": "2026-12-30T09:00Z"
+   }
+  },
+  {
+   "tank": "3425380-3",
+   "ship": "Elbwind",
+   "port": "Helsinki Vuosaari",
+   "city": "Kouvola",
+   "announced": "2026-12-30T00:00Z",
+   "arrived": "",
+   "due": "2026-12-30T16:59Z",
+   "engine": {
+    "haulier": "Contract",
+    "time": "2026-12-30T06:00Z"
+   },
+   "rule": {
+    "haulier": "Contract",
+    "time": "2026-12-30T09:00Z"
+   }
+  },
+  {
+   "tank": "3424810-1",
+   "ship": "MSC Violetta II",
+   "port": "Rauma",
+   "city": "Espoo",
+   "announced": "2026-12-30T04:00Z",
+   "arrived": "",
+   "due": "2026-12-31T13:23Z",
+   "engine": {
+    "haulier": "Contract",
+    "time": "2026-12-30T10:00Z"
+   },
+   "rule": {
+    "haulier": "Contract",
+    "time": "2026-12-30T13:00Z"
+   }
+  },
+  {
+   "tank": "3424810-2",
+   "ship": "MSC Violetta II",
+   "port": "Rauma",
+   "city": "Kokkola",
+   "announced": "2026-12-30T04:00Z",
+   "arrived": "",
+   "due": "2026-12-30T22:28Z",
+   "engine": {
+    "haulier": "Own truck",
+    "time": "2026-12-30T10:00Z"
+   },
+   "rule": {
+    "haulier": "Own truck",
+    "time": "2026-12-30T13:00Z"
+   }
+  },
+  {
+   "tank": "3424810-3",
+   "ship": "MSC Violetta II",
+   "port": "Rauma",
+   "city": "Kouvola",
+   "announced": "2026-12-30T04:00Z",
+   "arrived": "",
+   "due": "2026-12-31T15:43Z",
+   "engine": {
+    "haulier": "Own truck",
+    "time": "2026-12-31T00:00Z"
+   },
+   "rule": {
+    "haulier": "Contract",
+    "time": "2026-12-30T13:00Z"
+   }
+  },
+  {
+   "tank": "3425146-1",
+   "ship": "Alexander B",
+   "port": "Helsinki Vuosaari",
+   "city": "Lahti",
+   "announced": "2026-12-30T04:00Z",
+   "arrived": "",
+   "due": "2026-12-31T07:34Z",
+   "engine": {
+    "haulier": "Own truck",
+    "time": "2026-12-31T00:00Z"
+   },
+   "rule": {
+    "haulier": "Regional",
+    "time": "2026-12-30T13:00Z"
+   }
+  },
+  {
+   "tank": "3425149-1",
+   "ship": "Sonderborg",
+   "port": "Kotka Mussalo",
+   "city": "Espoo",
+   "announced": "2026-12-30T04:00Z",
+   "arrived": "",
+   "due": "2026-12-31T03:40Z",
+   "engine": {
+    "haulier": "Contract",
+    "time": "2026-12-30T10:00Z"
+   },
+   "rule": {
+    "haulier": "Own truck",
+    "time": "2026-12-30T13:00Z"
+   }
+  },
+  {
+   "tank": "3425150-1",
+   "ship": "Nordic Istria",
+   "port": "Helsinki Vuosaari",
+   "city": "Porvoo",
+   "announced": "2026-12-30T04:00Z",
+   "arrived": "",
+   "due": "2026-12-31T11:10Z",
+   "engine": {
+    "haulier": "Contract",
+    "time": "2026-12-31T00:00Z"
+   },
+   "rule": {
+    "haulier": "Regional",
+    "time": "2026-12-30T13:00Z"
+   }
+  },
+  {
+   "tank": "3425150-2",
+   "ship": "Nordic Istria",
+   "port": "Helsinki Vuosaari",
+   "city": "Vaasa",
+   "announced": "2026-12-30T04:00Z",
+   "arrived": "",
+   "due": "2026-12-30T21:24Z",
+   "engine": {
+    "haulier": "Own truck",
+    "time": "2026-12-30T09:00Z"
+   },
+   "rule": {
+    "haulier": "Own truck",
+    "time": "2026-12-30T13:00Z"
+   }
+  }
+ ],
+ "latest": []
+}

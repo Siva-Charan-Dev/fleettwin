@@ -1,0 +1,955 @@
+{
+ "meta": {
+  "started": 1571856.0,
+  "last": 1571856.0,
+  "runs": 1,
+  "missed_hours": 0,
+  "cancelled": 0,
+  "codes": [
+   "50fa44de"
+  ]
+ },
+ "seen": [
+  "3423954",
+  "3424810",
+  "3424811",
+  "3425146",
+  "3425149",
+  "3425150",
+  "3425328",
+  "3425351",
+  "3425380",
+  "3425381"
+ ],
+ "done": {},
+ "tanks": [
+  {
+   "id": "3423954-1",
+   "ship": "3423954",
+   "name": "Elbinsel",
+   "port": "Rauma",
+   "city": "Imatra",
+   "km": 510,
+   "drive": 560.3425694380251,
+   "eta": 1572030.0,
+   "q": [
+    -67.5,
+    -16.2,
+    10.0,
+    73.2,
+    160.0
+   ],
+   "start": 1571856.0,
+   "arrival": null,
+   "real_drive": 515.5151638829831,
+   "due": 1574136.461080311,
+   "first_eta": 1572030.0,
+   "at_sea": 1571855.1666666667,
+   "arrival_from": ""
+  },
+  {
+   "id": "3423954-2",
+   "ship": "3423954",
+   "name": "Elbinsel",
+   "port": "Rauma",
+   "city": "Jyväskylä",
+   "km": 335,
+   "drive": 399.3354409012033,
+   "eta": 1572030.0,
+   "q": [
+    -67.5,
+    -16.2,
+    10.0,
+    73.2,
+    160.0
+   ],
+   "start": 1571856.0,
+   "arrival": null,
+   "real_drive": 367.3886056291071,
+   "due": 1574126.4798438572,
+   "first_eta": 1572030.0,
+   "at_sea": 1571855.1666666667,
+   "arrival_from": ""
+  },
+  {
+   "id": "3424810-1",
+   "ship": "3424810",
+   "name": "MSC Violetta II",
+   "port": "Rauma",
+   "city": "Espoo",
+   "km": 263,
+   "drive": 287.3524188883556,
+   "eta": 1575600.0,
+   "q": [
+    -171.8,
+    -35.0,
+    0.0,
+    41.0,
+    119.0
+   ],
+   "start": 1571856.0,
+   "arrival": null,
+   "real_drive": 310.34061239942406,
+   "due": 1577603.380013808,
+   "first_eta": 1575600.0,
+   "at_sea": -Infinity,
+   "arrival_from": ""
+  },
+  {
+   "id": "3424810-2",
+   "ship": "3424810",
+   "name": "MSC Violetta II",
+   "port": "Rauma",
+   "city": "Kokkola",
+   "km": 408,
+   "drive": 466.19928646198343,
+   "eta": 1575600.0,
+   "q": [
+    -171.8,
+    -35.0,
+    0.0,
+    41.0,
+    119.0
+   ],
+   "start": 1571856.0,
+   "arrival": null,
+   "real_drive": 428.90334354502477,
+   "due": 1576708.4169546678,
+   "first_eta": 1575600.0,
+   "at_sea": -Infinity,
+   "arrival_from": ""
+  },
+  {
+   "id": "3424810-3",
+   "ship": "3424810",
+   "name": "MSC Violetta II",
+   "port": "Rauma",
+   "city": "Kouvola",
+   "km": 369,
+   "drive": 430.63711003466426,
+   "eta": 1575600.0,
+   "q": [
+    -171.8,
+    -35.0,
+    0.0,
+    41.0,
+    119.0
+   ],
+   "start": 1571856.0,
+   "arrival": null,
+   "real_drive": 624.4238095502632,
+   "due": 1577743.191109049,
+   "first_eta": 1575600.0,
+   "at_sea": -Infinity,
+   "arrival_from": ""
+  },
+  {
+   "id": "3424811-1",
+   "ship": "3424811",
+   "name": "MSC Suederoog F",
+   "port": "Kotka Mussalo",
+   "city": "Kouvola",
+   "km": 65,
+   "drive": 104.750342923505,
+   "eta": 1574160.0,
+   "q": [
+    -171.8,
+    -35.0,
+    0.0,
+    41.0,
+    119.0
+   ],
+   "start": 1571856.0,
+   "arrival": null,
+   "real_drive": 96.3703154896246,
+   "due": 1576349.6308574483,
+   "first_eta": 1574160.0,
+   "at_sea": -Infinity,
+   "arrival_from": ""
+  },
+  {
+   "id": "3424811-2",
+   "ship": "3424811",
+   "name": "MSC Suederoog F",
+   "port": "Kotka Mussalo",
+   "city": "Hämeenlinna",
+   "km": 190,
+   "drive": 220.76487284758662,
+   "eta": 1574160.0,
+   "q": [
+    -171.8,
+    -35.0,
+    0.0,
+    41.0,
+    119.0
+   ],
+   "start": 1571856.0,
+   "arrival": null,
+   "real_drive": 320.1090656290006,
+   "due": 1575598.7417437409,
+   "first_eta": 1574160.0,
+   "at_sea": -Infinity,
+   "arrival_from": ""
+  },
+  {
+   "id": "3425146-1",
+   "ship": "3425146",
+   "name": "Alexander B",
+   "port": "Helsinki Vuosaari",
+   "city": "Lahti",
+   "km": 116,
+   "drive": 152.258110075677,
+   "eta": 1575600.0,
+   "q": [
+    -171.8,
+    -35.0,
+    0.0,
+    41.0,
+    119.0
+   ],
+   "start": 1571856.0,
+   "arrival": null,
+   "real_drive": 140.07746126962283,
+   "due": 1577254.0757409357,
+   "first_eta": 1575600.0,
+   "at_sea": 1571854.8,
+   "arrival_from": ""
+  },
+  {
+   "id": "3425149-1",
+   "ship": "3425149",
+   "name": "Sonderborg",
+   "port": "Kotka Mussalo",
+   "city": "Espoo",
+   "km": 163,
+   "drive": 195.27334539434355,
+   "eta": 1575600.0,
+   "q": [
+    -171.8,
+    -35.0,
+    0.0,
+    41.0,
+    119.0
+   ],
+   "start": 1571856.0,
+   "arrival": null,
+   "real_drive": 210.89521302589105,
+   "due": 1577019.8059620413,
+   "first_eta": 1575600.0,
+   "at_sea": -Infinity,
+   "arrival_from": ""
+  },
+  {
+   "id": "3425150-1",
+   "ship": "3425150",
+   "name": "Nordic Istria",
+   "port": "Helsinki Vuosaari",
+   "city": "Porvoo",
+   "km": 43,
+   "drive": 84.27259266102571,
+   "eta": 1575600.0,
+   "q": [
+    -171.8,
+    -35.0,
+    0.0,
+    41.0,
+    119.0
+   ],
+   "start": 1571856.0,
+   "arrival": null,
+   "real_drive": 84.27259266102571,
+   "due": 1577470.4271002896,
+   "first_eta": 1575600.0,
+   "at_sea": -Infinity,
+   "arrival_from": ""
+  },
+  {
+   "id": "3425150-2",
+   "ship": "3425150",
+   "name": "Nordic Istria",
+   "port": "Helsinki Vuosaari",
+   "city": "Vaasa",
+   "km": 484,
+   "drive": 536.9018611780555,
+   "eta": 1575600.0,
+   "q": [
+    -171.8,
+    -35.0,
+    0.0,
+    41.0,
+    119.0
+   ],
+   "start": 1571856.0,
+   "arrival": null,
+   "real_drive": 644.2822334136665,
+   "due": 1576644.344225311,
+   "first_eta": 1575600.0,
+   "at_sea": -Infinity,
+   "arrival_from": ""
+  },
+  {
+   "id": "3425328-1",
+   "ship": "3425328",
+   "name": "Samskip Express",
+   "port": "Helsinki Vuosaari",
+   "city": "Lahti",
+   "km": 116,
+   "drive": 152.258110075677,
+   "eta": 1574175.0,
+   "q": [
+    -171.8,
+    -35.0,
+    0.0,
+    41.0,
+    119.0
+   ],
+   "start": 1571856.0,
+   "arrival": null,
+   "real_drive": 149.21294787416346,
+   "due": 1575796.1322205053,
+   "first_eta": 1574175.0,
+   "at_sea": -Infinity,
+   "arrival_from": ""
+  },
+  {
+   "id": "3425351-1",
+   "ship": "3425351",
+   "name": "South",
+   "port": "Rauma",
+   "city": "Espoo",
+   "km": 263,
+   "drive": 287.3524188883556,
+   "eta": 1574220.0,
+   "q": [
+    -171.8,
+    -35.0,
+    0.0,
+    41.0,
+    119.0
+   ],
+   "start": 1571856.0,
+   "arrival": null,
+   "real_drive": 344.8229026660267,
+   "due": 1575440.7140963639,
+   "first_eta": 1574220.0,
+   "at_sea": -Infinity,
+   "arrival_from": ""
+  },
+  {
+   "id": "3425380-1",
+   "ship": "3425380",
+   "name": "Elbwind",
+   "port": "Helsinki Vuosaari",
+   "city": "Hämeenlinna",
+   "km": 125,
+   "drive": 160.74646602187335,
+   "eta": 1575360.0,
+   "q": [
+    -171.8,
+    -35.0,
+    0.0,
+    41.0,
+    119.0
+   ],
+   "start": 1571856.0,
+   "arrival": null,
+   "real_drive": 233.08237573171635,
+   "due": 1576439.1516367535,
+   "first_eta": 1575360.0,
+   "at_sea": -Infinity,
+   "arrival_from": ""
+  },
+  {
+   "id": "3425380-2",
+   "ship": "3425380",
+   "name": "Elbwind",
+   "port": "Helsinki Vuosaari",
+   "city": "Kouvola",
+   "km": 144,
+   "drive": 177.5657238132882,
+   "eta": 1575360.0,
+   "q": [
+    -171.8,
+    -35.0,
+    0.0,
+    41.0,
+    119.0
+   ],
+   "start": 1571856.0,
+   "arrival": null,
+   "real_drive": 174.01440933702244,
+   "due": 1576809.276529735,
+   "first_eta": 1575360.0,
+   "at_sea": -Infinity,
+   "arrival_from": ""
+  },
+  {
+   "id": "3425380-3",
+   "ship": "3425380",
+   "name": "Elbwind",
+   "port": "Helsinki Vuosaari",
+   "city": "Kouvola",
+   "km": 144,
+   "drive": 177.5657238132882,
+   "eta": 1575360.0,
+   "q": [
+    -171.8,
+    -35.0,
+    0.0,
+    41.0,
+    119.0
+   ],
+   "start": 1571856.0,
+   "arrival": null,
+   "real_drive": 177.5657238132882,
+   "due": 1576378.5134173725,
+   "first_eta": 1575360.0,
+   "at_sea": -Infinity,
+   "arrival_from": ""
+  },
+  {
+   "id": "3425381-1",
+   "ship": "3425381",
+   "name": "Expert",
+   "port": "Kotka Mussalo",
+   "city": "Oulu",
+   "km": 668,
+   "drive": 706.9621703035773,
+   "eta": 1574130.0,
+   "q": [
+    -171.8,
+    -35.0,
+    0.0,
+    41.0,
+    119.0
+   ],
+   "start": 1571856.0,
+   "arrival": null,
+   "real_drive": 650.4051966792912,
+   "due": 1576917.3677518629,
+   "first_eta": 1574130.0,
+   "at_sea": -Infinity,
+   "arrival_from": ""
+  },
+  {
+   "id": "3425381-2",
+   "ship": "3425381",
+   "name": "Expert",
+   "port": "Kotka Mussalo",
+   "city": "Oulu",
+   "km": 668,
+   "drive": 706.9621703035773,
+   "eta": 1574130.0,
+   "q": [
+    -171.8,
+    -35.0,
+    0.0,
+    41.0,
+    119.0
+   ],
+   "start": 1571856.0,
+   "arrival": null,
+   "real_drive": 650.4051966792912,
+   "due": 1576737.8645473337,
+   "first_eta": 1574130.0,
+   "at_sea": -Infinity,
+   "arrival_from": ""
+  },
+  {
+   "id": "3425381-3",
+   "ship": "3425381",
+   "name": "Expert",
+   "port": "Kotka Mussalo",
+   "city": "Vaasa",
+   "km": 528,
+   "drive": 576.9433874037558,
+   "eta": 1574130.0,
+   "q": [
+    -171.8,
+    -35.0,
+    0.0,
+    41.0,
+    119.0
+   ],
+   "start": 1571856.0,
+   "arrival": null,
+   "real_drive": 623.0988583960562,
+   "due": 1576925.0030210412,
+   "first_eta": 1574130.0,
+   "at_sea": -Infinity,
+   "arrival_from": ""
+  }
+ ],
+ "desks": {
+  "engine": {
+   "open": [
+    "3423954-1",
+    "3423954-2",
+    "3424810-1",
+    "3424810-2",
+    "3424810-3",
+    "3424811-1",
+    "3424811-2",
+    "3425146-1",
+    "3425149-1",
+    "3425150-1",
+    "3425150-2",
+    "3425328-1",
+    "3425351-1",
+    "3425380-1",
+    "3425380-2",
+    "3425380-3",
+    "3425381-1",
+    "3425381-2",
+    "3425381-3"
+   ],
+   "bill": {
+    "3423954-1": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 0
+    },
+    "3423954-2": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3424810-1": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3424810-2": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3424810-3": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3424811-1": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3424811-2": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425146-1": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425149-1": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425150-1": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425150-2": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425328-1": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425351-1": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425380-1": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425380-2": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425380-3": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425381-1": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425381-2": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425381-3": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    }
+   },
+   "booked": {
+    "3423954-2": [
+     "Own truck",
+     1572480.0
+    ],
+    "3424810-1": [
+     "Contract",
+     1575960.0
+    ],
+    "3424810-2": [
+     "Own truck",
+     1575960.0
+    ],
+    "3424810-3": [
+     "Own truck",
+     1576800.0
+    ],
+    "3424811-1": [
+     "Contract",
+     1574520.0
+    ],
+    "3424811-2": [
+     "Contract",
+     1574520.0
+    ],
+    "3425146-1": [
+     "Own truck",
+     1576800.0
+    ],
+    "3425149-1": [
+     "Contract",
+     1575960.0
+    ],
+    "3425150-1": [
+     "Contract",
+     1576800.0
+    ],
+    "3425150-2": [
+     "Own truck",
+     1575900.0
+    ],
+    "3425328-1": [
+     "Own truck",
+     1574580.0
+    ],
+    "3425351-1": [
+     "Own truck",
+     1574580.0
+    ],
+    "3425380-1": [
+     "Contract",
+     1575720.0
+    ],
+    "3425380-2": [
+     "Contract",
+     1575720.0
+    ],
+    "3425380-3": [
+     "Contract",
+     1575720.0
+    ],
+    "3425381-1": [
+     "Own truck",
+     1575360.0
+    ],
+    "3425381-2": [
+     "Own truck",
+     1574520.0
+    ],
+    "3425381-3": [
+     "Contract",
+     1574520.0
+    ]
+   },
+   "used": []
+  },
+  "rule": {
+   "open": [
+    "3423954-1",
+    "3423954-2",
+    "3424810-1",
+    "3424810-2",
+    "3424810-3",
+    "3424811-1",
+    "3424811-2",
+    "3425146-1",
+    "3425149-1",
+    "3425150-1",
+    "3425150-2",
+    "3425328-1",
+    "3425351-1",
+    "3425380-1",
+    "3425380-2",
+    "3425380-3",
+    "3425381-1",
+    "3425381-2",
+    "3425381-3"
+   ],
+   "bill": {
+    "3423954-1": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3423954-2": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3424810-1": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3424810-2": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3424810-3": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3424811-1": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3424811-2": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425146-1": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425149-1": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425150-1": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425150-2": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425328-1": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425351-1": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425380-1": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425380-2": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425380-3": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425381-1": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425381-2": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    },
+    "3425381-3": {
+     "price": 0.0,
+     "waiting": 0.0,
+     "wasted": 0.0,
+     "changes": 0.0,
+     "bookings": 1
+    }
+   },
+   "booked": {
+    "3423954-1": [
+     "Own truck",
+     1572600.0
+    ],
+    "3423954-2": [
+     "Regional",
+     1572600.0
+    ],
+    "3424810-1": [
+     "Contract",
+     1576140.0
+    ],
+    "3424810-2": [
+     "Own truck",
+     1576140.0
+    ],
+    "3424810-3": [
+     "Contract",
+     1576140.0
+    ],
+    "3424811-1": [
+     "Regional",
+     1574700.0
+    ],
+    "3424811-2": [
+     "Contract",
+     1574700.0
+    ],
+    "3425146-1": [
+     "Regional",
+     1576140.0
+    ],
+    "3425149-1": [
+     "Own truck",
+     1576140.0
+    ],
+    "3425150-1": [
+     "Regional",
+     1576140.0
+    ],
+    "3425150-2": [
+     "Own truck",
+     1576140.0
+    ],
+    "3425328-1": [
+     "Own truck",
+     1574760.0
+    ],
+    "3425351-1": [
+     "Own truck",
+     1574760.0
+    ],
+    "3425380-1": [
+     "Contract",
+     1575900.0
+    ],
+    "3425380-2": [
+     "Contract",
+     1575900.0
+    ],
+    "3425380-3": [
+     "Contract",
+     1575900.0
+    ],
+    "3425381-1": [
+     "Own truck",
+     1574700.0
+    ],
+    "3425381-2": [
+     "Contract",
+     1574700.0
+    ],
+    "3425381-3": [
+     "Contract",
+     1574700.0
+    ]
+   },
+   "used": []
+  }
+ }
+}
