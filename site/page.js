@@ -106,6 +106,18 @@ async function positions() {
   for (const s of ships) { const p = at.get(byImo.get(s.imo) || s.mmsi); if (p) fixes[s.id] = p; }
   $('maplabel').textContent = `${dots.length} ships in Finnish coverage at ${F({hour: '2-digit', minute: '2-digit'}).format(new Date())}, ${Object.keys(fixes).length} of the container ships among them`; map();
 }
+function track(b) {
+  const n = b.tanks, {engine: e, rule: r} = b.planners, pct = x => `${(100 * x).toFixed(1)}%`, when = s => S(min(s)), c = b.change;
+  const rows = (id, list) => $(id).replaceChildren(...list.map(cells => { const t = el('tr'); t.append(...cells.map(x => { const [a, s] = [].concat(x), d = el('td', a); if (s) d.append(el('small', s)); return d; })); return t; }));
+  $('verdict').textContent = !n ? 'No tank has been delivered yet' : !c ? `Too early to say: ${n} ${n === 1 ? 'tank' : 'tanks'} delivered so far`
+    : c.high < 0 ? `The engine is ${pct(-c.value)} cheaper so far` : c.low > 0 ? `The simple rule is ${pct(c.value)} cheaper so far` : 'No clear difference so far';
+  $('vs').textContent = `Running since ${T(min(b.started))}, last run ${T(min(b.updated))}. ` + (c ? `${n} tanks from ${b.ships} ships. The engine\u2019s cost against the rule is probably between ${pct(c.low)} and ${pct(c.high)}. ` : 'A verdict needs at least 100 tanks over four weeks. ')
+    + (n ? `The engine was cheaper for ${b.engine_cheaper}, the rule for ${b.rule_cheaper}, and ${b.same} cost the same. ` : '') + (b.missed_hours ? `${b.missed_hours} hourly runs did not happen. Nothing was decided in those hours. ` : '') + (b.cancelled ? `${b.cancelled} tanks were dropped because their ship never came. ` : '');
+  $('totals').hidden = !n; if (n) rows('tt', [['Engine', e], ['Simple rule', r]].map(([name, x]) => [name, money(x.cost), pct(x.late), x.bookings.toFixed(1)]));
+  const plan = x => x ? [x.haulier, (x.collected ? 'collected ' : '') + when(x.time)] : ['Waiting', 'nothing booked'];
+  $('openbox').hidden = !b.open.length; rows('to', b.open.map(t => [[t.ship, t.port], t.arrived ? [when(t.announced), 'arrived ' + when(t.arrived)] : when(t.announced), t.city, plan(t.engine), plan(t.rule)]));
+  $('donebox').hidden = !b.latest.length; rows('td', b.latest.map(t => [t.ship, when(t.arrival), t.city, [money(t.engine.cost), t.engine.haulier], [money(t.rule.cost), t.rule.haulier]]));
+}
 async function start() {
   f = await (await fetch('forecast.json')).json();
   $('city').replaceChildren(...Object.keys(f.cities).sort().map(c => el('option', c))); $('city').value = 'Tampere';
@@ -118,4 +130,6 @@ async function start() {
 }
 let rs; onresize = () => { clearTimeout(rs); rs = setTimeout(() => { if (f) { map(); plan(); } }, 150); };
 matchMedia('(prefers-color-scheme:dark)').onchange = () => { if (f) { map(); plan(); } };
+fetch('https://raw.githubusercontent.com/Siva-Charan-Dev/fleettwin/ship-times/track/scoreboard.json').then(r => { if (!r.ok) throw Error(r.status); return r.json(); }).then(track)
+  .catch(() => { $('verdict').textContent = 'The track record is not available right now'; });
 start().catch(() => { $('when').textContent = 'The live ship feed is not answering. Please reload in a minute.'; $('score').textContent = 'Not available right now'; });
