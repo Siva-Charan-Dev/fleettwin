@@ -23,7 +23,7 @@ AREA = ["portAreaCode", "berthCode", "eta", "etaTimestamp", "etaSource", "ata", 
 
 
 def get(url):
-    req = urllib.request.Request(url, headers={"Accept-Encoding": "gzip", "Digitraffic-User": "fleettwin"})
+    req = urllib.request.Request(url, headers={"Accept-Encoding": "gzip", "Digitraffic-User": "port-call-reader"})
     for wait in (2, 10, 30, None):
         try:
             with urllib.request.urlopen(req, timeout=90) as r:
