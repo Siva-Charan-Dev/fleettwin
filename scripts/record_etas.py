@@ -4,7 +4,7 @@
 
 The public archive overwrites a ship's ETA when it changes and keeps no old positions, so nobody can
 look up later what was known at the time. Run every hour, this builds that missing history:
-eta-revisions.csv and positions/<year-month>.csv. Rows are only added.
+calls.csv, eta-revisions.csv and positions/<year-month>.csv. Rows are only added.
 Source: Fintraffic / digitraffic.fi, licence CC BY 4.0.
 """
 import csv
@@ -18,6 +18,7 @@ from fetch_ships import AIS, API, get  # noqa: E402
 FREIGHT = {40, 44, 50, 60, 70, 80, 81, 82, 83}       # the ship types the forecast learns from (fleettwin.ships.KINDS)
 DAYS = (-3, 0, 2, 5, 10)                             # ETAs from three days ago to ten days ahead, in parts
 COLS = ["portCallId", "vesselName", "imoLloyds", "portToVisit", "portAreaCode", "eta", "etaTimestamp", "ata"]
+CALL = ["portCallId", "vesselTypeCode", "vesselName", "imoLloyds", "prevPort"]
 POS = ["time", "mmsi", "portCallId", "lat", "lon", "speed_knots", "course", "nav_status"]
 
 
@@ -77,6 +78,7 @@ def main():
     now = datetime.now(timezone.utc)
     calls = freight_calls(now)
     print(add(out / "eta-revisions.csv", COLS, eta_rows(calls)), "new announcements or arrivals")
+    add(out / "calls.csv", CALL, [[str(p.get(k) or "") for k in CALL] for p in calls], key=1)
     rows = position_rows(calls, get(f"{AIS}/v1/locations")["features"], get(f"{AIS}/v1/vessels"))
     print(add(out / "positions" / f"{now:%Y-%m}.csv", POS, rows, key=2), "new positions of", len(rows), "ships on their way")
 
