@@ -1,7 +1,7 @@
-name: record ship times
+name: record ships and book trucks
 on:
   schedule: [{cron: "17 * * * *"}]
-  push: {branches: [main], paths: [".github/workflows/record.yml", "scripts/record_etas.py"]}
+  push: {branches: [main], paths: [".github/workflows/record.yml", "scripts/record_etas.py", "src/fleettwin/track.py", "src/fleettwin/booking.py"]}
   workflow_dispatch:
 permissions: {contents: write}
 concurrency: {group: record}
@@ -11,7 +11,9 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Add new announcements and positions to the ship-times branch
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - name: Record the ships, book trucks, and save both on the ship-times branch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -24,7 +26,12 @@ jobs:
           else
             exit 1
           fi
-          failed=0; python3 scripts/record_etas.py log || failed=1       # keep what was saved before an error
+          failed=0; python scripts/record_etas.py log || failed=1        # keep what was saved before an error
+          # No fresh data, no decisions: that hour counts as missed. A run that breaks halfway leaves no trace in track/.
+          if [ $failed = 0 ]; then
+            pip install -q numpy==2.5.5 scipy==1.18.1 scikit-learn==1.10.0 && PYTHONPATH=src python -m fleettwin.track log || {
+              failed=1; rm -rf log/track; git -C log checkout -- track 2>/dev/null || true; }
+          fi
           cd log
           git add .
           git diff --cached --quiet && exit $failed
