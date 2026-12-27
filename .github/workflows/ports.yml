@@ -25,7 +25,7 @@ jobs:
           else
             exit 1
           fi
-          pip install -q numpy==2.5.5
+          pip install -q numpy==2.5.5 scipy==1.18.1 scikit-learn==1.10.0
           # Exit code 2: one port or some tracks failed, the rest is saved and the run is marked as failed. A crash saves nothing.
           failed=0; PYTHONPATH=src python -m fleettwin.ports log || failed=$?
           if [ $failed != 0 ] && [ $failed != 2 ]; then exit $failed; fi
