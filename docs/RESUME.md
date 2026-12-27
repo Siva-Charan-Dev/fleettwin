@@ -10,6 +10,8 @@ Live: https://siva-charan-dev.github.io/fleettwin/ · Code: https://github.com/S
 - Tested on 1,208 real 2026 ship arrivals with simulated bookings: 4.6% lower cost than the best tuned rule (95% interval 4.1 to 5.1%), late deliveries down from 5.8% to
   2.5%, closing 78% of the gap to perfect information.
 - Built a public page that runs the engine's calculation in the browser on live ship data and grades its own forecasts on every new arrival.
+- Runs a public live test: an hourly job books simulated trucks for real ships before they arrive, commits every decision, and scores the engine against the
+  simple rule on the page. (Add a result only once the page gives a verdict.)
 - Built a second engine that replans trucks during the day: 21% fewer empty kilometres than real dispatchers' truck assignments on 2,333 German orders
   (planned, not driven), with crash recovery and exact replay of decisions.
 

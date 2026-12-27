@@ -57,6 +57,28 @@ project is about booking.
 - Future tanks that are not announced yet do not compete for trucks in the engine's view.
 - Return loads, tank cleaning and empty repositioning are not modelled.
 
+## The live test
+
+`src/fleettwin/track.py` runs after the hourly recorder and reads only the files that the recorder saved. It keeps `track/` on the `ship-times` branch:
+`tanks.csv`, `decisions.csv`, `results.csv`, `scoreboard.json` and `state.json`, from which the next run continues.
+
+| Situation | What happens |
+| --- | --- |
+| A ship is announced within three days | Its simulated tanks, customers and due times are fixed then, the same for both planners. A ship already in when first seen is left out |
+| The announced time changes | Both see it. The rule books again if its target moves by three hours or more. The due time stays |
+| GitHub skips an hour | Nothing is decided for that hour, and the page shows how many were missed. Trucks that came meanwhile are billed as booked |
+| The port reports an arrival late | In 2026 half of the arrivals were reported more than 2.5 hours after the fact, a tenth more than 32 hours. A ship lying still within 3 km of the terminal also counts as arrived |
+| A truck has waited four hours and nothing is known | It is billed as wasted only if the ship was still seen at sea too late, or once the reported arrival shows it. Until then the tank waits |
+| No arrival 72 hours after the announced time | The call counts as cancelled and is dropped for both. The page shows how many |
+| A run crashes | The ship data is kept, the bookings stay as they were an hour before |
+
+Replaying made-up ships through the files hour by hour gives exactly the bills of the backtest simulator, because both use the same `Desk` class. Other
+tests check that missed hours are never filled in and that two ships differing only in their later arrival get the same decisions until one is in.
+
+Limits: the forecast table is frozen at arrivals before December 2026 and knows nothing of ship positions. Every row carries a code for the exact logic and
+table, so a change during the test is visible. Tanks still open are not in the score, so slow cases enter it later than easy ones. The rule was tuned on the archive, where times do
+not move; its rebooking threshold of three hours is my choice, not tuned.
+
 ## Would more data help? Tested on 2025
 
 `python scripts/try_features.py` forecasts each quarter of 2025 with models that saw only earlier arrivals. The rule, set before the

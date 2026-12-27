@@ -53,6 +53,14 @@ look at the test year, not a first.
 
 [docs/BOOKING.md](docs/BOOKING.md) has the assumptions, the haulier terms and the known weaknesses.
 
+## The live test
+
+A backtest can fool its author, so the engine is now also tested on ships that have not arrived yet. Every hour a GitHub job takes the real container
+ships due within three days, gives each one to three simulated tanks, and lets both planners book: the engine, and the rule "announced time + 6 hours".
+Each decision is [committed in the hour it is made](https://github.com/Siva-Charan-Dev/fleettwin/commits/ship-times/track). Once the tank is
+collected, both get their bill, and the [live page](https://siva-charan-dev.github.io/fleettwin/) shows the score, whoever is ahead. It gives no verdict before 100 tanks over four weeks.
+It started on 27 December 2026. [How it handles missed hours, late reports and cancelled ships](docs/BOOKING.md#the-live-test).
+
 ## What to be careful about
 
 - **The archive keeps only the last announced time of each ship.** Earlier times that were corrected are lost, so real uncertainty
@@ -101,5 +109,6 @@ German truck freight transport order trips (DT-DISPO).* Data in Brief 67:113019,
 |---|---|
 | `ships.py` | port calls, clean-up, arrival forecast |
 | `booking.py`, `shipbench.py` | options, assignment, simulation; the 2026 test |
+| `track.py` | the live test: books every hour, saves decisions, keeps score |
 | `site/` | the live page; `booking.js` is tested against the Python engine |
 | `state.py`, `solver.py`, `twin.py`, `engine.py`, `live.py` and the rest | part 2, see [docs/TRUCKS.md](docs/TRUCKS.md) |
