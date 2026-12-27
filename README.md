@@ -54,7 +54,8 @@ look at the test year, not a first.
 ## What to be careful about
 
 - **The archive keeps only the last announced time of each ship.** Earlier times that were corrected are lost, so real uncertainty
-  days ahead is larger than this data shows. `scripts/record_etas.py` starts collecting the missing revisions.
+  days ahead is larger than this data shows. An hourly GitHub job now collects the missing
+  revisions on the `ship-times` branch (data: Fintraffic / digitraffic.fi, CC BY 4.0).
 - Costs depend on made-up haulier terms. The comparison between plans means more than the level.
 - Handling is a fixed three hours from arrival to a tank that can be collected.
 

@@ -1,0 +1,32 @@
+name: record ship times
+on:
+  schedule: [{cron: "17 * * * *"}]
+  push: {branches: [main], paths: [".github/workflows/record.yml", "scripts/record_etas.py"]}
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: record}
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add new announcements to the ship-times branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Rows live on their own branch, so the hourly commits stay out of main.
+          if git ls-remote --exit-code origin refs/heads/ship-times; then
+            git fetch --depth=1 origin ship-times:ship-times
+            git worktree add log ship-times
+          elif [ $? -eq 2 ]; then
+            git worktree add --orphan -b ship-times log
+          else
+            exit 1
+          fi
+          python3 scripts/record_etas.py log/eta-revisions.csv
+          cd log
+          git add eta-revisions.csv
+          git diff --cached --quiet && exit 0
+          git commit -qm "Ship times $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push origin ship-times
