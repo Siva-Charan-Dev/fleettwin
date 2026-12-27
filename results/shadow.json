@@ -1,0 +1,1020 @@
+{
+ "summary": {
+  "days": 35,
+  "orders": 2333,
+  "loaded_km": 300850.0,
+  "same_truck": 0.08744106300900129,
+  "replays_identical": 35,
+  "chains_intact": 35,
+  "days_engine_fewer_empty_km": 31,
+  "human": {
+   "empty_km": 113232.7830334102,
+   "late_min": 1095958.432899266,
+   "late_orders": 655,
+   "twin_cost": 463090.0730418679
+  },
+  "human_km_only": {
+   "empty_km": 106620.31420115227,
+   "late_min": 1306583.7566875012,
+   "late_orders": 844
+  },
+  "engine": {
+   "empty_km": 84165.69964420724,
+   "late_min": 59399.14295904982,
+   "late_orders": 149,
+   "twin_cost": 237615.8090884948
+  },
+  "empty_km_cut_vs_human": {
+   "value": 0.25670201341449406,
+   "low": 0.19120856736433,
+   "high": 0.3184355347712178
+  },
+  "empty_km_cut_vs_human_km_only": {
+   "value": 0.21060353015450373,
+   "low": 0.14441887474913429,
+   "high": 0.276391542424805
+  }
+ },
+ "days": [
+  {
+   "day": 89,
+   "orders": 77,
+   "trucks": 21,
+   "loaded_km": 9883.0,
+   "same_truck": 0.03896103896103896,
+   "human": {
+    "empty_km": 3666.485689260572,
+    "late_min": 43320.13312119594,
+    "late_orders": 20,
+    "twin_cost": 18614.41996289534
+   },
+   "human_km_only": {
+    "empty_km": 3431.815176507121,
+    "late_min": 58832.77571809643,
+    "late_orders": 30
+   },
+   "engine": {
+    "empty_km": 3296.733783111921,
+    "late_min": 2412.881690099824,
+    "late_orders": 6,
+    "twin_cost": 9149.633307773687
+   },
+   "chosen": "solver_p75",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 90,
+   "orders": 80,
+   "trucks": 21,
+   "loaded_km": 10895.0,
+   "same_truck": 0.075,
+   "human": {
+    "empty_km": 4547.738774372908,
+    "late_min": 47310.247770662645,
+    "late_orders": 28,
+    "twin_cost": 21659.449058464834
+   },
+   "human_km_only": {
+    "empty_km": 4412.49175557777,
+    "late_min": 53836.81902400538,
+    "late_orders": 35
+   },
+   "engine": {
+    "empty_km": 3220.8064108070716,
+    "late_min": 5164.620124042557,
+    "late_orders": 11,
+    "twin_cost": 11693.976970551941
+   },
+   "chosen": "solver_p75",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 91,
+   "orders": 73,
+   "trucks": 19,
+   "loaded_km": 8126.0,
+   "same_truck": 0.0821917808219178,
+   "human": {
+    "empty_km": 3953.450924853588,
+    "late_min": 22488.672541476197,
+    "late_orders": 20,
+    "twin_cost": 13118.232826140815
+   },
+   "human_km_only": {
+    "empty_km": 3785.497302865392,
+    "late_min": 30262.017458736893,
+    "late_orders": 28
+   },
+   "engine": {
+    "empty_km": 1554.923673712824,
+    "late_min": 38.94676707397139,
+    "late_orders": 2,
+    "twin_cost": 3719.980786229707
+   },
+   "chosen": "solver_p50",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 93,
+   "orders": 46,
+   "trucks": 16,
+   "loaded_km": 5317.0,
+   "same_truck": 0.06521739130434782,
+   "human": {
+    "empty_km": 3031.9880909268018,
+    "late_min": 14155.765684946982,
+    "late_orders": 14,
+    "twin_cost": 8565.046450652084
+   },
+   "human_km_only": {
+    "empty_km": 2860.678041646273,
+    "late_min": 15304.827951830637,
+    "late_orders": 15
+   },
+   "engine": {
+    "empty_km": 2801.5871079558724,
+    "late_min": 607.0306395720401,
+    "late_orders": 3,
+    "twin_cost": 4722.456448016116
+   },
+   "chosen": "solver_p75",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 94,
+   "orders": 66,
+   "trucks": 17,
+   "loaded_km": 9468.0,
+   "same_truck": 0.06060606060606061,
+   "human": {
+    "empty_km": 2618.151801980461,
+    "late_min": 43344.62260976073,
+    "late_orders": 23,
+    "twin_cost": 18469.66791976321
+   },
+   "human_km_only": {
+    "empty_km": 2344.2976276562713,
+    "late_min": 46120.03208029887,
+    "late_orders": 29
+   },
+   "engine": {
+    "empty_km": 2830.315406780593,
+    "late_min": 2116.151538758783,
+    "late_orders": 10,
+    "twin_cost": 11764.499471260018
+   },
+   "chosen": "hedged",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 95,
+   "orders": 69,
+   "trucks": 20,
+   "loaded_km": 7864.0,
+   "same_truck": 0.057971014492753624,
+   "human": {
+    "empty_km": 3994.543843744872,
+    "late_min": 37899.38762294215,
+    "late_orders": 14,
+    "twin_cost": 9145.222649316911
+   },
+   "human_km_only": {
+    "empty_km": 3680.9813596126824,
+    "late_min": 45543.48134199433,
+    "late_orders": 20
+   },
+   "engine": {
+    "empty_km": 2004.394283258668,
+    "late_min": 0.0,
+    "late_orders": 0,
+    "twin_cost": 2974.198610461406
+   },
+   "chosen": "hedged",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 96,
+   "orders": 70,
+   "trucks": 17,
+   "loaded_km": 7757.0,
+   "same_truck": 0.1,
+   "human": {
+    "empty_km": 2576.11348341531,
+    "late_min": 31736.80044182956,
+    "late_orders": 25,
+    "twin_cost": 19159.66104089388
+   },
+   "human_km_only": {
+    "empty_km": 2252.1058161374,
+    "late_min": 36411.57023133253,
+    "late_orders": 31
+   },
+   "engine": {
+    "empty_km": 1578.9163654562215,
+    "late_min": 3061.890970963769,
+    "late_orders": 10,
+    "twin_cost": 9324.413505693392
+   },
+   "chosen": "solver_p50",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 97,
+   "orders": 66,
+   "trucks": 19,
+   "loaded_km": 8322.0,
+   "same_truck": 0.07575757575757576,
+   "human": {
+    "empty_km": 2641.615127551213,
+    "late_min": 13600.036667783002,
+    "late_orders": 10,
+    "twin_cost": 7227.537122465358
+   },
+   "human_km_only": {
+    "empty_km": 2475.929079680053,
+    "late_min": 15343.3487281701,
+    "late_orders": 18
+   },
+   "engine": {
+    "empty_km": 1482.281206871164,
+    "late_min": 102.67463562294893,
+    "late_orders": 1,
+    "twin_cost": 2483.6138035283366
+   },
+   "chosen": "hedged",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 100,
+   "orders": 75,
+   "trucks": 19,
+   "loaded_km": 8760.0,
+   "same_truck": 0.04,
+   "human": {
+    "empty_km": 2939.4130381455675,
+    "late_min": 30509.805907293117,
+    "late_orders": 27,
+    "twin_cost": 23945.658666637974
+   },
+   "human_km_only": {
+    "empty_km": 2722.299416271234,
+    "late_min": 33945.42936561112,
+    "late_orders": 34
+   },
+   "engine": {
+    "empty_km": 2870.227944575362,
+    "late_min": 9679.41414444302,
+    "late_orders": 20,
+    "twin_cost": 18517.13826017157
+   },
+   "chosen": "hedged",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 101,
+   "orders": 75,
+   "trucks": 21,
+   "loaded_km": 10774.0,
+   "same_truck": 0.09333333333333334,
+   "human": {
+    "empty_km": 4358.462927547922,
+    "late_min": 53715.52901390784,
+    "late_orders": 22,
+    "twin_cost": 12757.01924913953
+   },
+   "human_km_only": {
+    "empty_km": 4126.6120259655745,
+    "late_min": 64012.79829300893,
+    "late_orders": 27
+   },
+   "engine": {
+    "empty_km": 3019.140181589906,
+    "late_min": 467.6020221064405,
+    "late_orders": 1,
+    "twin_cost": 5338.762403091131
+   },
+   "chosen": "hedged",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 102,
+   "orders": 67,
+   "trucks": 18,
+   "loaded_km": 8246.0,
+   "same_truck": 0.08955223880597014,
+   "human": {
+    "empty_km": 3015.544837779275,
+    "late_min": 24774.462094315084,
+    "late_orders": 22,
+    "twin_cost": 17088.88964964897
+   },
+   "human_km_only": {
+    "empty_km": 2843.77374479263,
+    "late_min": 30956.425871947635,
+    "late_orders": 28
+   },
+   "engine": {
+    "empty_km": 2559.898405409698,
+    "late_min": 3947.327575656006,
+    "late_orders": 8,
+    "twin_cost": 9299.17491151574
+   },
+   "chosen": "solver_p75",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 103,
+   "orders": 62,
+   "trucks": 17,
+   "loaded_km": 7660.0,
+   "same_truck": 0.06451612903225806,
+   "human": {
+    "empty_km": 2856.8536898523535,
+    "late_min": 2687.4691846467094,
+    "late_orders": 8,
+    "twin_cost": 5864.2300278881585
+   },
+   "human_km_only": {
+    "empty_km": 2643.514237848059,
+    "late_min": 5468.6068563675835,
+    "late_orders": 15
+   },
+   "engine": {
+    "empty_km": 1815.7832976736515,
+    "late_min": 588.47,
+    "late_orders": 1,
+    "twin_cost": 2725.317025994684
+   },
+   "chosen": "hedged",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 104,
+   "orders": 73,
+   "trucks": 17,
+   "loaded_km": 8852.0,
+   "same_truck": 0.0821917808219178,
+   "human": {
+    "empty_km": 3194.8388515892034,
+    "late_min": 36030.34469653502,
+    "late_orders": 26,
+    "twin_cost": 16518.180447629296
+   },
+   "human_km_only": {
+    "empty_km": 2896.9988519015888,
+    "late_min": 46318.23160526414,
+    "late_orders": 33
+   },
+   "engine": {
+    "empty_km": 2788.7831961051565,
+    "late_min": 1259.8232531849806,
+    "late_orders": 3,
+    "twin_cost": 8892.98508122831
+   },
+   "chosen": "solver_p50",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 105,
+   "orders": 65,
+   "trucks": 18,
+   "loaded_km": 8053.0,
+   "same_truck": 0.1076923076923077,
+   "human": {
+    "empty_km": 3108.719498809303,
+    "late_min": 28766.73201590378,
+    "late_orders": 20,
+    "twin_cost": 14454.065627915525
+   },
+   "human_km_only": {
+    "empty_km": 2904.146162218595,
+    "late_min": 32809.99240040952,
+    "late_orders": 26
+   },
+   "engine": {
+    "empty_km": 2434.8058386516122,
+    "late_min": 1849.9805310961456,
+    "late_orders": 3,
+    "twin_cost": 6810.768804165982
+   },
+   "chosen": "solver_p75",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 106,
+   "orders": 59,
+   "trucks": 16,
+   "loaded_km": 7279.0,
+   "same_truck": 0.11864406779661017,
+   "human": {
+    "empty_km": 3595.314957475302,
+    "late_min": 3218.9855497630597,
+    "late_orders": 8,
+    "twin_cost": 4447.757890934987
+   },
+   "human_km_only": {
+    "empty_km": 3581.314957475302,
+    "late_min": 3591.1779115532104,
+    "late_orders": 9
+   },
+   "engine": {
+    "empty_km": 1435.3138119641078,
+    "late_min": 0.0,
+    "late_orders": 0,
+    "twin_cost": 1918.9602001259707
+   },
+   "chosen": "hedged",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 108,
+   "orders": 62,
+   "trucks": 17,
+   "loaded_km": 6524.0,
+   "same_truck": 0.06451612903225806,
+   "human": {
+    "empty_km": 2547.5991601311994,
+    "late_min": 18651.377721051285,
+    "late_orders": 19,
+    "twin_cost": 8808.233372575489
+   },
+   "human_km_only": {
+    "empty_km": 2510.496961134182,
+    "late_min": 21375.348860569862,
+    "late_orders": 22
+   },
+   "engine": {
+    "empty_km": 2137.842306848519,
+    "late_min": 1626.2642131972416,
+    "late_orders": 2,
+    "twin_cost": 4335.711093128806
+   },
+   "chosen": "solver_p75",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 109,
+   "orders": 66,
+   "trucks": 20,
+   "loaded_km": 8664.0,
+   "same_truck": 0.030303030303030304,
+   "human": {
+    "empty_km": 3168.1454008969777,
+    "late_min": 24891.1609539518,
+    "late_orders": 19,
+    "twin_cost": 12063.954335626971
+   },
+   "human_km_only": {
+    "empty_km": 2997.9960726941417,
+    "late_min": 28667.771407824548,
+    "late_orders": 22
+   },
+   "engine": {
+    "empty_km": 2703.0243198839607,
+    "late_min": 196.0121564359422,
+    "late_orders": 4,
+    "twin_cost": 6952.050798084207
+   },
+   "chosen": "keep",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 110,
+   "orders": 71,
+   "trucks": 20,
+   "loaded_km": 11442.0,
+   "same_truck": 0.1267605633802817,
+   "human": {
+    "empty_km": 4863.102537944237,
+    "late_min": 69793.90206458246,
+    "late_orders": 23,
+    "twin_cost": 15894.707734741278
+   },
+   "human_km_only": {
+    "empty_km": 4343.872045523742,
+    "late_min": 84103.97558452531,
+    "late_orders": 27
+   },
+   "engine": {
+    "empty_km": 2881.702835005366,
+    "late_min": 395.6541388410369,
+    "late_orders": 1,
+    "twin_cost": 6059.692369073896
+   },
+   "chosen": "solver_p75",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 111,
+   "orders": 76,
+   "trucks": 18,
+   "loaded_km": 11526.0,
+   "same_truck": 0.11842105263157894,
+   "human": {
+    "empty_km": 2353.2395178084357,
+    "late_min": 56215.244269371775,
+    "late_orders": 27,
+    "twin_cost": 21157.457746909342
+   },
+   "human_km_only": {
+    "empty_km": 2191.157042528436,
+    "late_min": 65442.87377948291,
+    "late_orders": 34
+   },
+   "engine": {
+    "empty_km": 2322.858168180734,
+    "late_min": 3439.7966807415896,
+    "late_orders": 6,
+    "twin_cost": 10134.381642457314
+   },
+   "chosen": "hedged",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 112,
+   "orders": 70,
+   "trucks": 17,
+   "loaded_km": 9808.0,
+   "same_truck": 0.15714285714285714,
+   "human": {
+    "empty_km": 3711.652664059937,
+    "late_min": 17571.85046363152,
+    "late_orders": 17,
+    "twin_cost": 9669.74627924012
+   },
+   "human_km_only": {
+    "empty_km": 3478.3712162381853,
+    "late_min": 19488.71409146896,
+    "late_orders": 20
+   },
+   "engine": {
+    "empty_km": 1779.5513392213077,
+    "late_min": 93.42068972808534,
+    "late_orders": 2,
+    "twin_cost": 3470.9620033904193
+   },
+   "chosen": "hedged",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 113,
+   "orders": 69,
+   "trucks": 16,
+   "loaded_km": 8674.0,
+   "same_truck": 0.07246376811594203,
+   "human": {
+    "empty_km": 3409.592518176287,
+    "late_min": 44434.957575653294,
+    "late_orders": 22,
+    "twin_cost": 11126.169159343921
+   },
+   "human_km_only": {
+    "empty_km": 3297.749703097832,
+    "late_min": 53823.685332107656,
+    "late_orders": 26
+   },
+   "engine": {
+    "empty_km": 2229.815022448909,
+    "late_min": 608.7812056391654,
+    "late_orders": 3,
+    "twin_cost": 5384.594981431179
+   },
+   "chosen": "hedged",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 114,
+   "orders": 66,
+   "trucks": 19,
+   "loaded_km": 8375.0,
+   "same_truck": 0.06060606060606061,
+   "human": {
+    "empty_km": 4440.910238572907,
+    "late_min": 28692.22477013816,
+    "late_orders": 18,
+    "twin_cost": 13973.001773522052
+   },
+   "human_km_only": {
+    "empty_km": 4209.65612148981,
+    "late_min": 31891.633913550486,
+    "late_orders": 22
+   },
+   "engine": {
+    "empty_km": 3472.4701436275463,
+    "late_min": 161.2751124354196,
+    "late_orders": 4,
+    "twin_cost": 6438.446041887609
+   },
+   "chosen": "solver_p75",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 115,
+   "orders": 65,
+   "trucks": 17,
+   "loaded_km": 8938.0,
+   "same_truck": 0.09230769230769231,
+   "human": {
+    "empty_km": 3729.153092580042,
+    "late_min": 39008.3571288098,
+    "late_orders": 21,
+    "twin_cost": 12375.364408322803
+   },
+   "human_km_only": {
+    "empty_km": 3548.06792660026,
+    "late_min": 45951.427138111525,
+    "late_orders": 26
+   },
+   "engine": {
+    "empty_km": 2810.4298639334716,
+    "late_min": 824.1380874406937,
+    "late_orders": 2,
+    "twin_cost": 5839.405272038319
+   },
+   "chosen": "solver_p75",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 116,
+   "orders": 65,
+   "trucks": 17,
+   "loaded_km": 9893.0,
+   "same_truck": 0.09230769230769231,
+   "human": {
+    "empty_km": 1901.2158864428002,
+    "late_min": 43663.680780297946,
+    "late_orders": 20,
+    "twin_cost": 14697.95058570244
+   },
+   "human_km_only": {
+    "empty_km": 1779.5207178294063,
+    "late_min": 46458.22613451362,
+    "late_orders": 22
+   },
+   "engine": {
+    "empty_km": 2303.586281218713,
+    "late_min": 4037.6663185127386,
+    "late_orders": 5,
+    "twin_cost": 8510.855706788303
+   },
+   "chosen": "solver_p75",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 117,
+   "orders": 58,
+   "trucks": 17,
+   "loaded_km": 7406.0,
+   "same_truck": 0.06896551724137931,
+   "human": {
+    "empty_km": 3061.8663093294867,
+    "late_min": 3142.0409730105766,
+    "late_orders": 7,
+    "twin_cost": 5336.40688194994
+   },
+   "human_km_only": {
+    "empty_km": 2841.1751560228513,
+    "late_min": 4225.253132009587,
+    "late_orders": 13
+   },
+   "engine": {
+    "empty_km": 1475.457698913457,
+    "late_min": 0.0,
+    "late_orders": 0,
+    "twin_cost": 2166.8763836142657
+   },
+   "chosen": "solver_p75",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 119,
+   "orders": 61,
+   "trucks": 17,
+   "loaded_km": 8275.0,
+   "same_truck": 0.11475409836065574,
+   "human": {
+    "empty_km": 2498.0117533544885,
+    "late_min": 35566.885726345776,
+    "late_orders": 18,
+    "twin_cost": 14012.07291914941
+   },
+   "human_km_only": {
+    "empty_km": 2453.705886571632,
+    "late_min": 38322.00370651111,
+    "late_orders": 19
+   },
+   "engine": {
+    "empty_km": 2608.594067730773,
+    "late_min": 2797.229301897788,
+    "late_orders": 6,
+    "twin_cost": 8127.09267172242
+   },
+   "chosen": "solver_p75",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 120,
+   "orders": 67,
+   "trucks": 17,
+   "loaded_km": 8931.0,
+   "same_truck": 0.07462686567164178,
+   "human": {
+    "empty_km": 3064.4115930807893,
+    "late_min": 31784.41185775736,
+    "late_orders": 22,
+    "twin_cost": 16168.923430115943
+   },
+   "human_km_only": {
+    "empty_km": 2894.0106763346803,
+    "late_min": 41429.449553792896,
+    "late_orders": 25
+   },
+   "engine": {
+    "empty_km": 3187.5276237152393,
+    "late_min": 2074.0061851712344,
+    "late_orders": 4,
+    "twin_cost": 8224.015163112725
+   },
+   "chosen": "hedged",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 121,
+   "orders": 77,
+   "trucks": 18,
+   "loaded_km": 9855.0,
+   "same_truck": 0.07792207792207792,
+   "human": {
+    "empty_km": 4117.358610440854,
+    "late_min": 48359.661941348975,
+    "late_orders": 24,
+    "twin_cost": 17358.14363612972
+   },
+   "human_km_only": {
+    "empty_km": 3942.9142050056225,
+    "late_min": 61735.69604810361,
+    "late_orders": 35
+   },
+   "engine": {
+    "empty_km": 2890.38024243915,
+    "late_min": 2158.733020812496,
+    "late_orders": 6,
+    "twin_cost": 9151.275051740695
+   },
+   "chosen": "hedged",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 122,
+   "orders": 71,
+   "trucks": 18,
+   "loaded_km": 9814.0,
+   "same_truck": 0.09859154929577464,
+   "human": {
+    "empty_km": 3462.69977920289,
+    "late_min": 38288.313730306836,
+    "late_orders": 20,
+    "twin_cost": 12617.364567185556
+   },
+   "human_km_only": {
+    "empty_km": 3255.276645428299,
+    "late_min": 48510.857405752184,
+    "late_orders": 32
+   },
+   "engine": {
+    "empty_km": 2435.4803034151314,
+    "late_min": 1797.262289102051,
+    "late_orders": 4,
+    "twin_cost": 6838.081900069188
+   },
+   "chosen": "solver_p75",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 123,
+   "orders": 61,
+   "trucks": 16,
+   "loaded_km": 7875.0,
+   "same_truck": 0.14754098360655737,
+   "human": {
+    "empty_km": 1844.552550835746,
+    "late_min": 6361.0092948938045,
+    "late_orders": 7,
+    "twin_cost": 4169.164448094022
+   },
+   "human_km_only": {
+    "empty_km": 1814.2590101239923,
+    "late_min": 9361.161469086413,
+    "late_orders": 11
+   },
+   "engine": {
+    "empty_km": 1604.7556861322971,
+    "late_min": 0.0,
+    "late_orders": 0,
+    "twin_cost": 2093.5288986858563
+   },
+   "chosen": "hedged",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 124,
+   "orders": 58,
+   "trucks": 15,
+   "loaded_km": 7878.0,
+   "same_truck": 0.10344827586206896,
+   "human": {
+    "empty_km": 3262.0866144811234,
+    "late_min": 31606.153144890395,
+    "late_orders": 17,
+    "twin_cost": 15213.898906275537
+   },
+   "human_km_only": {
+    "empty_km": 3150.8553055007824,
+    "late_min": 39378.468584252696,
+    "late_orders": 21
+   },
+   "engine": {
+    "empty_km": 2675.09285983844,
+    "late_min": 2377.8734530133215,
+    "late_orders": 7,
+    "twin_cost": 9147.010317586646
+   },
+   "chosen": "hedged",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 125,
+   "orders": 66,
+   "trucks": 17,
+   "loaded_km": 8162.0,
+   "same_truck": 0.045454545454545456,
+   "human": {
+    "empty_km": 2815.1650832775467,
+    "late_min": 29389.212603030956,
+    "late_orders": 18,
+    "twin_cost": 10147.320517475082
+   },
+   "human_km_only": {
+    "empty_km": 2665.2098050038226,
+    "late_min": 32155.548654895218,
+    "late_orders": 25
+   },
+   "engine": {
+    "empty_km": 2405.4768747822804,
+    "late_min": 1134.9419852474382,
+    "late_orders": 3,
+    "twin_cost": 5504.355609338733
+   },
+   "chosen": "solver_p75",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 126,
+   "orders": 75,
+   "trucks": 17,
+   "loaded_km": 9799.0,
+   "same_truck": 0.12,
+   "human": {
+    "empty_km": 3648.3314281651274,
+    "late_min": 47431.62814346575,
+    "late_orders": 24,
+    "twin_cost": 19763.103740708688
+   },
+   "human_km_only": {
+    "empty_km": 3360.1558645706396,
+    "late_min": 55921.12515947498,
+    "late_orders": 29
+   },
+   "engine": {
+    "empty_km": 3125.6335472304277,
+    "late_min": 3349.203990894717,
+    "late_orders": 7,
+    "twin_cost": 10381.167404280684
+   },
+   "chosen": "solver_p75",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 127,
+   "orders": 61,
+   "trucks": 15,
+   "loaded_km": 8980.0,
+   "same_truck": 0.14754098360655737,
+   "human": {
+    "empty_km": 2665.8653464014965,
+    "late_min": 43255.3607238144,
+    "late_orders": 21,
+    "twin_cost": 12989.79491066653
+   },
+   "human_km_only": {
+    "empty_km": 2394.0888956868243,
+    "late_min": 54387.508027926524,
+    "late_orders": 27
+   },
+   "engine": {
+    "empty_km": 2203.6154491993757,
+    "late_min": 1030.0702373183778,
+    "late_orders": 4,
+    "twin_cost": 7237.882164955586
+   },
+   "chosen": "hedged",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  },
+  {
+   "day": 128,
+   "orders": 45,
+   "trucks": 16,
+   "loaded_km": 2775.0,
+   "same_truck": 0.1111111111111111,
+   "human": {
+    "empty_km": 2568.5874109231763,
+    "late_min": 4292.004109951291,
+    "late_orders": 4,
+    "twin_cost": 4512.255097746142
+   },
+   "human_km_only": {
+    "empty_km": 2529.319387611184,
+    "late_min": 5195.493864913902,
+    "late_orders": 8
+   },
+   "engine": {
+    "empty_km": 1218.4940965183125,
+    "late_min": 0.0,
+    "late_orders": 0,
+    "twin_cost": 2282.544025299972
+   },
+   "chosen": "solver_p75",
+   "decision": 1,
+   "replay_identical": true,
+   "chain_intact": true
+  }
+ ]
+}

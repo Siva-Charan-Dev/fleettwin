@@ -1,0 +1,179 @@
+{
+ "greedy": {
+  "orders": 851,
+  "empty_km": 19895.86819339899,
+  "loaded_km": 37265.59149999998,
+  "late_min": 29450.212251856574,
+  "late_orders": 156,
+  "avoidable_late_min": 13593.75751860789,
+  "failures": 38,
+  "clean_fee": 0.0,
+  "cost": 55586.08044525556,
+  "empty_km_per_order": 23.379398582137473,
+  "on_time": 0.8166862514688602,
+  "late_min_per_order": 34.606594890548266,
+  "cost_per_order": 65.31854341393132,
+  "days": 7,
+  "seeds": 1
+ },
+ "insertion": {
+  "orders": 851,
+  "empty_km": 6866.367030885958,
+  "loaded_km": 37265.59149999998,
+  "late_min": 31094.10546680785,
+  "late_orders": 177,
+  "avoidable_late_min": 15237.650733559167,
+  "failures": 37,
+  "clean_fee": 0.0,
+  "cost": 45040.47249769381,
+  "empty_km_per_order": 8.068586405271397,
+  "on_time": 0.7920094007050529,
+  "late_min_per_order": 36.5383142970715,
+  "cost_per_order": 52.926524674140786,
+  "days": 7,
+  "seeds": 1,
+  "replans": 659,
+  "latency_p50": 0.000674300012178719,
+  "latency_p95": 0.002065200009383261,
+  "empty_km_per_order_change": {
+   "value": -0.654884774861744,
+   "low": -0.6866006104260668,
+   "high": -0.607490693779589
+  },
+  "on_time_change": {
+   "value": -0.024676850763807323,
+   "low": -0.06022584692597244,
+   "high": 0.011553273427471145
+  },
+  "late_min_per_order_change": {
+   "value": 0.055819401262469315,
+   "low": -0.1439665962053306,
+   "high": 0.4088993906376319
+  },
+  "cost_per_order_change": {
+   "value": -0.1897167035899875,
+   "low": -0.32103335765222285,
+   "high": 0.047388728715256345
+  }
+ },
+ "solver": {
+  "orders": 851,
+  "empty_km": 5304.198839260648,
+  "loaded_km": 37265.59149999999,
+  "late_min": 22055.26648477257,
+  "late_orders": 137,
+  "avoidable_late_min": 6198.811751523887,
+  "failures": 34,
+  "clean_fee": 0.0,
+  "cost": 32839.46532403322,
+  "empty_km_per_order": 6.23290110371404,
+  "on_time": 0.8390129259694477,
+  "late_min_per_order": 25.9168818857492,
+  "cost_per_order": 38.58926595068533,
+  "days": 7,
+  "seeds": 1,
+  "replans": 632,
+  "latency_p50": 0.05991780001204461,
+  "latency_p95": 0.5871349000371993,
+  "empty_km_per_order_change": {
+   "value": -0.7334019914235025,
+   "low": -0.7782162566152039,
+   "high": -0.6662652345307956
+  },
+  "on_time_change": {
+   "value": 0.02232667450058745,
+   "low": 0.0012658227848101333,
+   "high": 0.04166666666666663
+  },
+  "late_min_per_order_change": {
+   "value": -0.25109991411412735,
+   "low": -0.36950001570423086,
+   "high": -0.06031589637806645
+  },
+  "cost_per_order_change": {
+   "value": -0.40921423023565306,
+   "low": -0.5034119369937466,
+   "high": -0.25837960480589217
+  }
+ },
+ "hedged": {
+  "orders": 851,
+  "empty_km": 6441.973408005631,
+  "loaded_km": 37265.59149999999,
+  "late_min": 20273.6615706268,
+  "late_orders": 109,
+  "avoidable_late_min": 4417.206837378117,
+  "failures": 28,
+  "clean_fee": 0.0,
+  "cost": 31075.63497863243,
+  "empty_km_per_order": 7.569886495893809,
+  "on_time": 0.8719153936545241,
+  "late_min_per_order": 23.823339095918683,
+  "cost_per_order": 36.51660984563153,
+  "days": 7,
+  "seeds": 1,
+  "replans": 624,
+  "latency_p50": 0.04721480002626777,
+  "latency_p95": 0.6494179000146687,
+  "empty_km_per_order_change": {
+   "value": -0.6762155164385872,
+   "low": -0.7151918155109822,
+   "high": -0.6045974522575646
+  },
+  "on_time_change": {
+   "value": 0.05522914218566388,
+   "low": 0.036337209302325646,
+   "high": 0.07427937915742788
+  },
+  "late_min_per_order_change": {
+   "value": -0.31159540049329437,
+   "low": -0.44911893876924336,
+   "high": -0.12427827069663044
+  },
+  "cost_per_order_change": {
+   "value": -0.44094574163692757,
+   "low": -0.5335954249205503,
+   "high": -0.2987773940228817
+  }
+ },
+ "twin": {
+  "orders": 851,
+  "empty_km": 6027.4251362900895,
+  "loaded_km": 37265.59149999998,
+  "late_min": 20182.575109084937,
+  "late_orders": 112,
+  "avoidable_late_min": 4326.1203758362535,
+  "failures": 26,
+  "clean_fee": 0.0,
+  "cost": 30690.000245375024,
+  "empty_km_per_order": 7.082755741821492,
+  "on_time": 0.8683901292596945,
+  "late_min_per_order": 23.716304476010503,
+  "cost_per_order": 36.06345504744421,
+  "days": 7,
+  "seeds": 1,
+  "replans": 633,
+  "latency_p50": 0.8969282999169081,
+  "latency_p95": 4.288101099897176,
+  "empty_km_per_order_change": {
+   "value": -0.6970514140071628,
+   "low": -0.7324448807438947,
+   "high": -0.6437246725888672
+  },
+  "on_time_change": {
+   "value": 0.051703877790834296,
+   "low": 0.032098765432098775,
+   "high": 0.07110091743119262
+  },
+  "late_min_per_order_change": {
+   "value": -0.3146882971000453,
+   "low": -0.44787649485364733,
+   "high": -0.1310473261607158
+  },
+  "cost_per_order_change": {
+   "value": -0.4478833549776847,
+   "low": -0.5343198406062003,
+   "high": -0.30951572904144087
+  }
+ }
+}
