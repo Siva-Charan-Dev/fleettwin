@@ -118,6 +118,19 @@ function track(b) {
   $('openbox').hidden = !b.open.length; rows('to', b.open.map(t => [[t.ship, t.port], t.arrived ? [when(t.announced), 'arrived ' + when(t.arrived)] : when(t.announced), t.city, plan(t.engine), plan(t.rule)]));
   $('donebox').hidden = !b.latest.length; rows('td', b.latest.map(t => [t.ship, when(t.arrival), t.city, [money(t.engine.cost), t.engine.haulier], [money(t.rule.cost), t.rule.haulier]]));
 }
+function abroad(b) {
+  const ports = Object.entries(b.ports), n = ports.reduce((a, [, p]) => a + p.arrivals, 0), pct = x => `${Math.round(100 * x)}%`, when = s => S(min(s));
+  const rows = (id, list) => $(id).replaceChildren(...list.map(cells => { const t = el('tr'); t.append(...cells.map(x => el('td', x))); return t; }));
+  const result = (c, other) => !c ? 'Too early to say' : c.high < 0 ? `Forecast ${pct(-c.value)} better` : c.low > 0 ? `${other} ${pct(c.value)} better` : 'No clear difference';
+  $('av').textContent = !n ? 'No ship has arrived yet' : ports.some(([, p]) => p.change) ? ports.map(([k, p]) => `${k}: ${result(p.change, 'Announced time').toLowerCase()}`).join('. ') : `Too early to say: ${n} ${n === 1 ? 'ship has' : 'ships have'} arrived so far`;
+  const lost = ports.reduce((a, [, p]) => a + Object.values(p.dropped).reduce((x, y) => x + y, 0), 0);
+  $('an').textContent = `Running since ${T(min(b.started))}, last run ${T(min(b.updated))}. A verdict needs at least 200 arrivals over four weeks in a port. ` + (lost ? `${lost} ships were left out: they changed destination, were never seen at a quay, or came more than two days off. ` : '') + (b.missed_hours ? `${b.missed_hours} hourly runs did not happen. ` : '');
+  $('abox').hidden = !n; rows('ta', ports.flatMap(([k, p]) => { const l = p.local; return [
+    [`${k}, learned in Finland`, p.arrivals, ...(p.arrivals ? [pct(p.in_range), p.loss_forecast, `${p.loss_announced} for the announced time`] : ['', '', '']), result(p.change, 'Announced time')],
+    [`${k}, with local correction`, l.arrivals, ...(l.arrivals ? [pct(l.in_range), l.loss, `${l.loss_forecast} without it`] : ['', '', '']), p.arrivals < l.starts_after ? `Starts after ${l.starts_after} arrivals` : result(l.change, 'Without it')]]; }));
+  const next = ports.flatMap(([k, p]) => p.next.map(s => [s.ship, k, when(s.announced), `${when(s.low)} to ${when(s.high)}`])), last = ports.flatMap(([k, p]) => p.latest.map(s => [s.ship, k, when(s.announced), `${when(s.p10)} to ${when(s.p90)}`, when(s.arrived), s.in_range === '1' ? 'Yes' : 'No']));
+  $('anext').hidden = !next.length; rows('tn', next); $('alast').hidden = !last.length; rows('tl', last);
+}
 async function start() {
   f = await (await fetch('forecast.json')).json();
   $('city').replaceChildren(...Object.keys(f.cities).sort().map(c => el('option', c))); $('city').value = 'Tampere';
@@ -132,4 +145,6 @@ let rs; onresize = () => { clearTimeout(rs); rs = setTimeout(() => { if (f) { ma
 matchMedia('(prefers-color-scheme:dark)').onchange = () => { if (f) { map(); plan(); } };
 fetch('https://raw.githubusercontent.com/Siva-Charan-Dev/fleettwin/ship-times/track/scoreboard.json').then(r => { if (!r.ok) throw Error(r.status); return r.json(); }).then(track)
   .catch(() => { $('verdict').textContent = 'The track record is not available right now'; });
+fetch('https://raw.githubusercontent.com/Siva-Charan-Dev/fleettwin/port-times/scoreboard.json').then(r => { if (!r.ok) throw Error(r.status); return r.json(); }).then(abroad)
+  .catch(() => { $('av').textContent = 'The port test is not available right now'; });
 start().catch(() => { $('when').textContent = 'The live ship feed is not answering. Please reload in a minute.'; $('score').textContent = 'Not available right now'; });

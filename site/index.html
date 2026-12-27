@@ -29,15 +29,15 @@ a{color:inherit;text-underline-offset:3px}
 .controls{display:flex;flex-wrap:wrap;gap:12px 28px;margin:14px 0 6px;align-items:end}
 label{display:grid;gap:4px;font-size:13px;color:var(--soft)}select,input{font:inherit;color:var(--ink)}
 select{background:var(--surface);border:1px solid var(--axis);border-radius:6px;padding:7px 10px;font-size:15px}.check{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--ink);padding-bottom:6px}.check input{width:18px;height:18px;accent-color:var(--main)}input[type=range]{width:210px;accent-color:var(--main)}
-#track{margin-top:20px}#verdict{font-size:24px;line-height:1.3;font-weight:600;margin:4px 0 2px}#track table{margin-top:12px}#track h3{font-size:15px;margin:20px 0 0}#track td{white-space:nowrap}#track td small{display:block;color:var(--soft)}
+#track{margin-top:20px}#verdict{font-size:24px;line-height:1.3;font-weight:600;margin:4px 0 2px}#track table{margin-top:12px}#track h3{font-size:15px;margin:20px 0 0}#track td,#abroad td{white-space:nowrap}#track td small{display:block;color:var(--soft)}
 #answer{font-size:24px;line-height:1.3;font-weight:600;margin:16px 0 2px;letter-spacing:-.005em}
 #chart{position:relative;margin-top:14px}#chart svg{display:block;width:100%;height:auto;font-size:12px}
 #tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--surface);border-radius:6px;padding:7px 10px;font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
 table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:14px}th{font-weight:400;color:var(--soft);font-size:13px}
 th,td{padding:6px 0 6px 14px;text-align:right;border-top:1px solid var(--line)}thead th{border-top:0}th:first-child,td:first-child{text-align:left;padding-left:0}
-.scroll{overflow-x:auto}#grade{margin-top:20px}#score{font-size:24px;font-weight:600;margin:4px 0 8px}
+.scroll{overflow-x:auto}#grade,#abroad{margin-top:20px}#score,.big{font-size:24px;font-weight:600;margin:4px 0 8px}
 details{margin-top:12px}summary{cursor:pointer}
-@media(max-width:860px){.two{grid-template-columns:1fr}#map{min-height:320px}h1{font-size:25px}#answer,#score,#verdict{font-size:20px}.wrap{padding:20px 14px 40px}}
+@media(max-width:860px){.two{grid-template-columns:1fr}#map{min-height:320px}h1{font-size:25px}#answer,#score,#verdict,.big{font-size:20px}.wrap{padding:20px 14px 40px}}
 </style>
 </head>
 <body><div class="wrap">
@@ -72,7 +72,15 @@ details{margin-top:12px}summary{cursor:pointer}
   <p class="note" id="gs" style="margin:0"></p>
   <details><summary>Show these arrivals</summary><div class="scroll"><table><thead><tr><th>Ship</th><th>Port</th><th>Announced</th><th>Likely range</th><th>Arrived</th><th>In range</th></tr></thead><tbody id="past"></tbody></table></div></details>
 </section>
-<p class="note" style="margin-top:20px">Source: <a href="https://www.digitraffic.fi/en/marine-traffic/">Fintraffic / digitraffic.fi</a>, license <a href="https://creativecommons.org/licenses/by/4.0/">CC 4.0 BY</a>. Data is filtered and combined with a forecast. Not for navigation. <a href="https://github.com/Siva-Charan-Dev/fleettwin">Code, method and test results</a>. Second part: <a href="trucks/">replanning trucks during the day</a>.</p>
+<section class="box" id="abroad">
+  <h2>Does the forecast work in ports it has never seen?</h2><p class="big" id="av">Loading the port test</p>
+  <p class="note" id="an" style="margin:0"></p>
+  <div class="scroll" id="abox" hidden><table><thead><tr><th>Port and forecast</th><th>Ships arrived</th><th>In the 80% range</th><th>Error score</th><th>Against</th><th>Result</th></tr></thead><tbody id="ta"></tbody></table></div>
+  <details id="anext" hidden><summary>Ships on their way</summary><div class="scroll"><table><thead><tr><th>Ship</th><th>Port</th><th>Announced</th><th>Likely range</th></tr></thead><tbody id="tn"></tbody></table></div></details>
+  <details id="alast" hidden><summary>Latest arrivals</summary><div class="scroll"><table><thead><tr><th>Ship</th><th>Port</th><th>Announced</th><th>Likely range</th><th>Arrived</th><th>In range</th></tr></thead><tbody id="tl"></tbody></table></div></details>
+  <p class="note">The forecast learned only from ships in Finland. For cargo ships and tankers heading for Rotterdam and Singapore, <a href="https://github.com/Siva-Charan-Dev/fleettwin/commits/port-times">each forecast is saved in a public commit</a> before the ship is in. Ships seem to announce when they meet the pilot, well before the quay, so a second forecast adds a correction learned from earlier arrivals in the same port. The error score compares whole ranges, and lower is better. No trucks are booked here. All times are Finnish time. Ship data: <a href="https://openwaters.io/ais/">Open Waters AIS</a>. Data: <a href="https://www.aishub.net">AISHub contributors</a>.</p>
+</section>
+<p class="note" style="margin-top:20px">Source for Finland: <a href="https://www.digitraffic.fi/en/marine-traffic/">Fintraffic / digitraffic.fi</a>, license <a href="https://creativecommons.org/licenses/by/4.0/">CC 4.0 BY</a>. Data is filtered and combined with a forecast. Not for navigation. <a href="https://github.com/Siva-Charan-Dev/fleettwin">Code, method and test results</a>. Second part: <a href="trucks/">replanning trucks during the day</a>.</p>
 </div>
 <script src="booking.js"></script>
 <script src="page.js"></script>
