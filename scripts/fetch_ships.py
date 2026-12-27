@@ -17,6 +17,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 API = "https://meri.digitraffic.fi/api/port-call"
+AIS = "https://meri.digitraffic.fi/api/ais"
 OUT = Path("data/raw/ships")
 CALL = ["portCallId", "portToVisit", "prevPort", "nextPort", "vesselTypeCode", "imoLloyds", "mmsi", "vesselName", "arrivalWithCargo", "discharge"]
 AREA = ["portAreaCode", "berthCode", "eta", "etaTimestamp", "etaSource", "ata", "ataTimestamp", "ataSource", "etd", "atd"]

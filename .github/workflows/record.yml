@@ -11,7 +11,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Add new announcements to the ship-times branch
+      - name: Add new announcements and positions to the ship-times branch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -24,9 +24,10 @@ jobs:
           else
             exit 1
           fi
-          python3 scripts/record_etas.py log/eta-revisions.csv
+          failed=0; python3 scripts/record_etas.py log || failed=1       # keep what was saved before an error
           cd log
-          git add eta-revisions.csv
-          git diff --cached --quiet && exit 0
+          git add .
+          git diff --cached --quiet && exit $failed
           git commit -qm "Ship times $(date -u +'%Y-%m-%d %H:%M') UTC"
           git push origin ship-times
+          exit $failed

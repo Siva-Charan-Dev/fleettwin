@@ -1,0 +1,33 @@
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parents[1] / "scripts"))
+from record_etas import POS, add, position_rows  # noqa: E402
+
+
+def call(i, mmsi, eta, ata=None):
+    return dict(portCallId=i, mmsi=mmsi, portAreaDetails=[dict(eta=eta, ata=ata)])
+
+
+def seen_at(mmsi, ms=1798372845304):
+    return dict(mmsi=mmsi, geometry=dict(coordinates=[25.0, 59.5]), properties=dict(timestampExternal=ms, sog=12.1, cog=80.0, navStat=0))
+
+
+def test_only_ships_on_their_way_with_their_next_call():
+    calls = [call(1, 11, "2026-12-29"), call(2, 11, "2026-12-28"), call(3, 22, "2026-12-27", ata="2026-12-27"), call(4, 0, "2026-12-28")]
+    rows = position_rows(calls, [seen_at(11), seen_at(22), seen_at(0), seen_at(99)])
+    assert rows == [["2026-12-27T12:00:45Z", "11", "2", "59.5", "25.0", "12.1", "80.0", "0"]]
+
+
+def test_a_call_without_mmsi_is_found_by_imo_number():
+    c = dict(call(5, 0, "2026-12-28"), imoLloyds=9387592)
+    assert [r[1:3] for r in position_rows([c], [seen_at(33)], [dict(imo=9387592, mmsi=33), dict(imo=0, mmsi=44)])] == [["33", "5"]]
+    assert position_rows([c], [seen_at(33)]) == []
+
+
+def test_a_position_is_saved_once(tmp_path):
+    path, rows = tmp_path / "positions" / "2026-12.csv", position_rows([call(2, 11, "2026-12-28")], [seen_at(11)])
+    assert [add(path, POS, rows, key=2), add(path, POS, rows, key=2)] == [1, 0]
+    later = position_rows([call(2, 11, "2026-12-28")], [seen_at(11, 1798376445304)])
+    assert add(path, POS, later, key=2) == 1
+    assert len(path.read_text().splitlines()) == 3
