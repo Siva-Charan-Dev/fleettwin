@@ -20,6 +20,7 @@ from .geo import crow
 
 HOUR, DAY = 60.0, 1440.0
 HANDLING = 180.0                     # from arrival until the tank can be collected
+PLENTY = 20                          # a haulier with this many trucks a day is never sold out
 HORIZON = 72 * HOUR                  # planning starts this long before the announced arrival
 LATE_HOUR, LATE_ONCE = 40.0, 150.0   # cost of a late delivery: per hour, and once
 GRID = np.array([0.0, *QS, 0.98, 1.0])
@@ -117,19 +118,26 @@ class Engine:
         arrival = self.see(tank, now)
         ready, undo = arrival + HANDLING, change_cost(booking, now) if booking else 0.0
         first, last = math.ceil(now / HOUR), math.ceil(max(ready.max(), tank["due"]) / HOUR) + 24
-        out = {None: (float(on_arrival(tank, ready, self.hauliers).mean()) + undo, None)}
+        spot = [h for h in self.hauliers if h.trucks >= PLENTY]
+        out = {None: (float(on_arrival(tank, ready, spot).mean()) + undo, None)}
         if tank["arrival"] <= now:
             out[None] = (1e6, None)                                   # it is here: nothing left to wait for
         for i, h in enumerate(self.hauliers):
             slots = np.arange(max(first, math.ceil((now + h.notice) / HOUR)), last + 1 + h.notice // HOUR) * HOUR
-            cost = slot_costs(tank, h, slots, ready, self.hauliers) + undo
+            cost = slot_costs(tank, h, slots, ready, spot) + undo
             days = slots // DAY
             for d in np.unique(days):
                 j = np.flatnonzero(days == d)
                 k = j[np.argmin(cost[j])]
                 out[i, int(d)] = (float(cost[k]), (h, float(slots[k])))
+            if tank["arrival"] > now and h.trucks < PLENTY:
+                # Waiting for the ship and then calling h also takes one of h's trucks, on the day the ship is expected.
+                later = np.maximum(ready, ready - HANDLING + h.notice)
+                key, cost_later = (i, int(np.median(later) // DAY)), float((h.price(tank["km"]) + lateness(tank, later)).mean()) + undo
+                if key not in out or cost_later < out[key][0]:
+                    out[key] = (cost_later, None)
         if booking:
-            keep = float(slot_costs(tank, booking[0], np.array([booking[1]]), ready, self.hauliers)[0])
+            keep = float(slot_costs(tank, booking[0], np.array([booking[1]]), ready, spot)[0])
             key = (self.hauliers.index(booking[0]), int(booking[1] // DAY))
             if key not in out or keep <= out[key][0] + 1e-9:
                 out[key] = (keep, booking)
@@ -138,13 +146,13 @@ class Engine:
     def plan(self, now, open_, booked, free) -> dict:
         """`free(haulier, port, day)` is the number of trucks not tied to pickups under way."""
         opts = [self.options(t, now, booked.get(t["id"])) for t in open_]
-        out = {t["id"]: min(o.values(), key=lambda v: v[0])[1] for t, o in zip(open_, opts)}
+        best = {t["id"]: min(o, key=lambda k: o[k][0]) for t, o in zip(open_, opts)}
+        out = {t["id"]: o[best[t["id"]]][1] for t, o in zip(open_, opts)}
         use: dict = {}
         for t in open_:
-            if out[t["id"]]:
-                h, s = out[t["id"]]
-                key = (self.hauliers.index(h), t["port"], int(s // DAY))
-                use[key] = use.get(key, 0) + 1
+            if best[t["id"]]:
+                i, d = best[t["id"]]
+                use[i, t["port"], d] = use.get((i, t["port"], d), 0) + 1
         if all(n <= free(self.hauliers[i], p, d) for (i, p, d), n in use.items()):
             return out                                                # nobody competes for a truck
         cols = sorted({(k[0], t["port"], k[1]) for t, o in zip(open_, opts) for k in o if k})

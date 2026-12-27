@@ -71,3 +71,10 @@ def test_table_uses_errors_with_the_same_notice():
     y = np.array([10.0] * 50 + [90.0] * 50)
     q = LeadTable().fit(None, y, calls).predict(None, [calls[0], calls[-1]])
     assert q[0].tolist() == [10.0] * 5 and q[1].tolist() == [90.0] * 5
+
+
+def test_waiting_for_a_scarce_truck_is_not_free_for_everyone():
+    """The first version let every tank count on the same cheap truck and lost to a simple rule."""
+    ts = [tank(i, slack=12, km=300) for i in range(5)]
+    plan = Engine().plan(3000.0, ts, {}, lambda h, p, d: h.trucks)
+    assert sum(b is not None and b[0].name == "Contract" for b in plan.values()) >= 2
