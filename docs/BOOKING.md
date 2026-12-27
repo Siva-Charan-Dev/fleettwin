@@ -56,3 +56,24 @@ project is about booking.
 - 2026 was looked at twice (see the README). `results/booking-first-attempt.json` is the first look.
 - Future tanks that are not announced yet do not compete for trucks in the engine's view.
 - Return loads, tank cleaning and empty repositioning are not modelled.
+
+## Would more data help? Tested on 2025
+
+`python scripts/try_features.py` forecasts each quarter of 2025 with models that saw only earlier arrivals. The rule, set before the
+first run: keep a change only if the loss on container ships clearly falls. 1,349 container calls:
+
+| Change | Forecast loss | 95% interval |
+| --- | --- | --- |
+| Previous port of the ship | -0.9% | -1.4 to -0.5 |
+| How busy the port is | -0.2% | -0.4 to 0.0 |
+| Recent delays of the ship and the port | +0.7% (worse) | +0.2 to +1.1 |
+| Training on the newest fifth of the calls too | -1.0% | -1.5 to -0.6 |
+| Previous port and newest calls together | -1.5% | -2.2 to -0.8 |
+
+The last row was added after seeing the first four. It makes the forecast a little better, but **booking cost does not move**: 0.0%
+(-0.2 to +0.2) in the second half of 2025, where knowing every arrival would save 0.8%. So the benchmark model stays as it was, and
+2026 was not run again.
+
+What is missing is information, not a better algorithm: how often an ETA has already slipped, and where the ship is now. The hourly job
+saves both on the `ship-times` branch (`eta-revisions.csv`, `positions/<month>.csv`). Positions cover only ships within reach of the
+Finnish receivers.

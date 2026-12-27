@@ -1,0 +1,186 @@
+{
+ "container ships": {
+  "today's model": {
+   "calls": 1349,
+   "pinball": 33.4,
+   "inside_80": 0.803,
+   "change_pct": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "previous port": {
+   "calls": 1349,
+   "pinball": 33.094,
+   "inside_80": 0.808,
+   "change_pct": [
+    -0.92,
+    -1.36,
+    -0.46
+   ]
+  },
+  "busy port": {
+   "calls": 1349,
+   "pinball": 33.328,
+   "inside_80": 0.802,
+   "change_pct": [
+    -0.22,
+    -0.44,
+    0.01
+   ]
+  },
+  "recent delays": {
+   "calls": 1349,
+   "pinball": 33.618,
+   "inside_80": 0.796,
+   "change_pct": [
+    0.65,
+    0.18,
+    1.14
+   ]
+  },
+  "all three": {
+   "calls": 1349,
+   "pinball": 33.251,
+   "inside_80": 0.814,
+   "change_pct": [
+    -0.45,
+    -1.03,
+    0.15
+   ]
+  },
+  "newest calls too": {
+   "calls": 1349,
+   "pinball": 33.053,
+   "inside_80": 0.813,
+   "change_pct": [
+    -1.04,
+    -1.5,
+    -0.61
+   ]
+  },
+  "everything": {
+   "calls": 1349,
+   "pinball": 33.072,
+   "inside_80": 0.809,
+   "change_pct": [
+    -0.98,
+    -1.68,
+    -0.31
+   ]
+  },
+  "both that passed": {
+   "calls": 1349,
+   "pinball": 32.908,
+   "inside_80": 0.821,
+   "change_pct": [
+    -1.47,
+    -2.2,
+    -0.77
+   ]
+  }
+ },
+ "all freight ships": {
+  "today's model": {
+   "calls": 12482,
+   "pinball": 25.802,
+   "inside_80": 0.805,
+   "change_pct": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "previous port": {
+   "calls": 12482,
+   "pinball": 25.734,
+   "inside_80": 0.811,
+   "change_pct": [
+    -0.26,
+    -0.44,
+    -0.1
+   ]
+  },
+  "busy port": {
+   "calls": 12482,
+   "pinball": 25.776,
+   "inside_80": 0.808,
+   "change_pct": [
+    -0.1,
+    -0.2,
+    0.0
+   ]
+  },
+  "recent delays": {
+   "calls": 12482,
+   "pinball": 25.804,
+   "inside_80": 0.811,
+   "change_pct": [
+    0.01,
+    -0.15,
+    0.17
+   ]
+  },
+  "all three": {
+   "calls": 12482,
+   "pinball": 25.745,
+   "inside_80": 0.813,
+   "change_pct": [
+    -0.22,
+    -0.39,
+    -0.05
+   ]
+  },
+  "newest calls too": {
+   "calls": 12482,
+   "pinball": 25.688,
+   "inside_80": 0.813,
+   "change_pct": [
+    -0.44,
+    -0.59,
+    -0.29
+   ]
+  },
+  "everything": {
+   "calls": 12482,
+   "pinball": 25.671,
+   "inside_80": 0.812,
+   "change_pct": [
+    -0.51,
+    -0.73,
+    -0.3
+   ]
+  },
+  "both that passed": {
+   "calls": 12482,
+   "pinball": 25.664,
+   "inside_80": 0.802,
+   "change_pct": [
+    -0.53,
+    -0.76,
+    -0.33
+   ]
+  }
+ },
+ "booking": {
+  "today's model": {
+   "cost": 429.4,
+   "value": 0.0,
+   "low": 0.0,
+   "high": 0.0
+  },
+  "both that passed": {
+   "cost": 429.5,
+   "value": 0.0,
+   "low": -0.23,
+   "high": 0.24
+  },
+  "knows arrival": {
+   "cost": 425.9,
+   "value": -0.82,
+   "low": -1.17,
+   "high": -0.49
+  }
+ }
+}
