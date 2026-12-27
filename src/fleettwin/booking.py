@@ -198,21 +198,27 @@ class Rule(Engine):
         return out
 
 
-def simulate(tanks, planner, step=HOUR, trace=None) -> list[dict]:
-    """Plays the calendar hour by hour. The planner learns of an arrival at the first tick after it."""
-    todo, open_, booked, used, rows = sorted(tanks, key=lambda t: t["start"]), [], {}, {}, []
-    bill = {t["id"]: dict(price=0.0, waiting=0.0, wasted=0.0, changes=0.0, bookings=0) for t in tanks}
-    now, i = math.floor(todo[0]["start"] / step) * step, 0
-    while i < len(todo) or open_:
-        if not open_:
-            now = max(now, math.floor(todo[i]["start"] / step) * step)
-        now += step
-        while i < len(todo) and todo[i]["start"] <= now:
-            open_.append(todo[i])
-            i += 1
-        left = []
-        for t in open_:                                               # trucks that are, or were, at the terminal
-            b = booked.get(t["id"])
+class Desk:
+    """The bookings, trucks and costs of one planner. The backtest and the live run both use it."""
+
+    def __init__(self, planner):
+        self.planner, self.open, self.booked, self.used, self.bill = planner, [], {}, {}, {}
+
+    def take(self, tank):
+        self.open.append(tank)
+        self.bill[tank["id"]] = dict(price=0.0, waiting=0.0, wasted=0.0, changes=0.0, bookings=0)
+
+    def drop(self, id_):
+        self.open = [t for t in self.open if t["id"] != id_]
+        self.booked.pop(id_, None)
+        self.bill.pop(id_, None)
+
+    def settle(self, now) -> list[dict]:
+        """Trucks that are, or were, at the terminal. A truck has left empty only if the ship is known to have
+        come too late, or was still seen at sea (`at_sea`, live run only) when it could no longer make it."""
+        left, rows = [], []
+        for t in self.open:
+            b = self.booked.get(t["id"])
             if b is None or b[1] > now:
                 left.append(t)
                 continue
@@ -220,44 +226,64 @@ def simulate(tanks, planner, step=HOUR, trace=None) -> list[dict]:
             key = (h.name, t["port"], int(slot // DAY))
             if ready <= slot + h.max_wait and ready <= now:
                 pickup = max(slot, ready)
-                used[key], done = used.get(key, 0) + 1, pickup + t["real_drive"]
-                x, m = max(0.0, done - t["due"]), bill[t["id"]]
+                self.used[key], done = self.used.get(key, 0) + 1, pickup + t["real_drive"]
+                x, m = max(0.0, done - t["due"]), self.bill.pop(t["id"])
                 m.update(price=h.price(t["km"]), waiting=h.wait_hour * max(0.0, pickup - slot - h.free_wait) / HOUR)
                 rows.append(dict(m, id=t["id"], ship=t["ship"], eta=t["eta"], haulier=h.name, pickup=pickup, late_h=x / HOUR,
                                  late=LATE_ONCE + LATE_HOUR * x / HOUR if x > 0 else 0.0))
                 rows[-1]["cost"] = sum(rows[-1][k] for k in ("price", "waiting", "wasted", "changes", "late"))
-                del booked[t["id"]]
+                del self.booked[t["id"]]
             else:
-                if slot + h.max_wait <= now:                          # the truck has left empty
-                    used[key] = used.get(key, 0) + 1
-                    bill[t["id"]]["wasted"] += h.wasted * h.price(t["km"])
-                    del booked[t["id"]]
+                leaves = slot + h.max_wait
+                too_late = ready > leaves if ready < math.inf else t["at_sea"] + HANDLING > leaves
+                if leaves <= now and too_late:
+                    self.used[key] = self.used.get(key, 0) + 1
+                    self.bill[t["id"]]["wasted"] += h.wasted * h.price(t["km"])
+                    del self.booked[t["id"]]
                 left.append(t)
-        open_ = left
-        ask = [t for t in open_ if t["id"] not in booked or booked[t["id"]][1] > now]
+        self.open = left
+        return rows
+
+    def decide(self, now) -> list[tuple]:
+        """Asks the planner about every tank whose truck is not at the terminal. Returns what changed."""
+        ask, changes = [t for t in self.open if t["id"] not in self.booked or self.booked[t["id"]][1] > now], []
         if not ask:
-            continue
-        for t in open_:
-            if t["id"] in booked and booked[t["id"]][1] <= now:       # waiting at the gate: still occupies its truck
-                h, slot = booked[t["id"]]
+            return changes
+        used = dict(self.used)
+        for t in self.open:
+            if t["id"] in self.booked and self.booked[t["id"]][1] <= now:       # waiting at the gate: still occupies its truck
+                h, slot = self.booked[t["id"]]
                 used[h.name, t["port"], int(slot // DAY)] = used.get((h.name, t["port"], int(slot // DAY)), 0) + 1
-        plan = planner.plan(now, ask, booked, lambda h, p, d: h.trucks - used.get((h.name, p, d), 0))
-        for t in open_:
-            if t["id"] in booked and booked[t["id"]][1] <= now:
-                h, slot = booked[t["id"]]
-                used[h.name, t["port"], int(slot // DAY)] -= 1
+        plan = self.planner.plan(now, ask, self.booked, lambda h, p, d: h.trucks - used.get((h.name, p, d), 0))
         for t in ask:
-            new, old = plan[t["id"]], booked.get(t["id"])
+            new, old = plan[t["id"]], self.booked.get(t["id"])
             if new == old:
                 continue
             if old:
-                bill[t["id"]]["changes"] += change_cost(old, now)
-                del booked[t["id"]]
+                self.bill[t["id"]]["changes"] += change_cost(old, now)
+                del self.booked[t["id"]]
             if new:
-                booked[t["id"]] = new
-                bill[t["id"]]["bookings"] += 1
-            if trace is not None:
-                trace.append((now, t["id"], old and (old[0].name, old[1]), new and (new[0].name, new[1])))
+                self.booked[t["id"]] = new
+                self.bill[t["id"]]["bookings"] += 1
+            changes.append((now, t["id"], old and (old[0].name, old[1]), new and (new[0].name, new[1])))
+        return changes
+
+
+def simulate(tanks, planner, step=HOUR, trace=None) -> list[dict]:
+    """Plays the calendar hour by hour. The planner learns of an arrival at the first tick after it."""
+    todo, desk, rows = sorted(tanks, key=lambda t: t["start"]), Desk(planner), []
+    now, i = math.floor(todo[0]["start"] / step) * step, 0
+    while i < len(todo) or desk.open:
+        if not desk.open:
+            now = max(now, math.floor(todo[i]["start"] / step) * step)
+        now += step
+        while i < len(todo) and todo[i]["start"] <= now:
+            desk.take(todo[i])
+            i += 1
+        rows += desk.settle(now)
+        changes = desk.decide(now)
+        if trace is not None:
+            trace += changes
     return sorted(rows, key=lambda r: r["id"])
 
 
