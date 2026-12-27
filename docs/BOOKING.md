@@ -143,3 +143,24 @@ trained model does not travel well.
 - 208 of 2,380 arrivals (9%) were more than 48 hours off and left out, by the same rule as in Finland, where it is under 0.1%. Many are probably old
   entries that nobody updated. Real use would be harder than this test.
 - Eight weeks in one autumn, and the forecast only: AIS does not tell container ships from other cargo ships, so no trucks were booked here.
+
+## The port test
+
+`src/fleettwin/ports.py` runs after each hourly recording and keeps `forecasts.csv`, `arrivals.csv`, `scoreboard.json` and `state.json` on the `port-times` branch.
+It forecasts arrivals only. It books no trucks: AIS does not say which ships carry containers, and few ships announce more than a day ahead.
+
+| Question | Rule, set before the start |
+| --- | --- |
+| Which ships? | Cargo ships and tankers with an IMO number whose typed destination is the port and whose ETA is still ahead, within about 5 degrees of it |
+| Which forecast? | "Learned in Finland": the errors of 26,780 freight arrivals in Finland by notice, without ro-ro ships, whose fixed schedules make far-ahead ETAs look too good. It is simpler than the model of the Danish test |
+| Local correction? | From the 30th arrival in a port on, a second forecast shifts each point of that table to fit the newest arrivals there, at most 500. It uses only arrivals already scored |
+| When has a ship arrived? | At the first still minute of an hour or more in the harbour, not at anchor, read from its track. So a missed hour does not blur the arrival, but no forecast is made for it |
+| What is scored? | The last forecast written before the arrival. More than 48 hours off, a changed destination, or no quay within 48 hours after the ETA: left out and counted on the page |
+| When is there a verdict? | After 200 arrivals over four weeks in a port, with a 95% interval that resamples whole days |
+
+A look at 18 ships at the quay on the evening of the start showed that most had berthed about one and a half to four hours after their ETA. Crews probably type the time they meet the
+pilot. That is why the local correction was added before the first run, and why the forecast from Finland is expected to do badly here.
+
+Limits: in Singapore many ships only anchor and never reach a quay, so they are left out. A ship that changes its destination on the way is left out too, which may remove
+some of the worst delays. Notice is counted from when the job first sees an ETA, not from when the crew typed it. The free service may change or stop. Positions are not
+published, because AISHub does not allow passing them on.

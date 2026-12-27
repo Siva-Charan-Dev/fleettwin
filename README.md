@@ -64,6 +64,10 @@ Each decision is [committed in the hour it is made](https://github.com/Siva-Char
 collected, both get their bill, and the [live page](https://siva-charan-dev.github.io/fleettwin/) shows the score, whoever is ahead. It gives no verdict before 100 tanks over four weeks.
 It started on 27 December 2026. [How it handles missed hours, late reports and cancelled ships](docs/BOOKING.md#the-live-test).
 
+A second job tests **only the forecast in ports it has never seen**. For cargo ships and tankers heading for Rotterdam and Singapore it
+[commits a forecast before the ship is in](https://github.com/Siva-Charan-Dev/fleettwin/commits/port-times) and scores it at the quay: the forecast from Finland, and the
+same with a correction learned from earlier arrivals in that port. It started on 27 December 2026 and gives no verdict before 200 arrivals over four weeks in a port. [How it works](docs/BOOKING.md#the-port-test).
+
 ## What to be careful about
 
 - **The archive keeps only the last announced time of each ship.** Earlier times that were corrected are lost, so real uncertainty
@@ -101,6 +105,7 @@ Repository Settings, Pages, Source: **GitHub Actions**. `.github/workflows/pages
 |---|---|---|
 | Port calls, ports, ship positions | [Fintraffic / digitraffic.fi](https://www.digitraffic.fi/en/marine-traffic/) | [CC 4.0 BY](https://creativecommons.org/licenses/by/4.0/); filtered and combined with a forecast here |
 | Ship messages (AIS) around Denmark, for one test | [Danish Maritime Authority](https://www.dma.dk/safety-at-sea/navigational-information/ais-data) | [free use with credit](https://dma.dk/safety-at-sea/navigational-information/download-data/conditions-for-the-use-of-data); only results are kept here |
+| Ships near Rotterdam and Singapore, live | [Open Waters AIS](https://openwaters.io/ais/), with data from [AISHub](https://www.aishub.net) contributors | free for non-commercial use; no positions are stored here |
 | `data/raw/dt_dispo/dataset_hdv_order_data.csv` | [Zenodo 19052657](https://zenodo.org/records/19052657) | Apache 2.0 |
 | `data/raw/delhivery/delhivery_data.csv.zip` | [DelhiveryCaseStudy](https://github.com/iamjaspreetsingh/DelhiveryCaseStudy) | no licence stated: do not redistribute |
 | `data/raw/geonames/IN.zip` | [GeoNames postcodes](https://download.geonames.org/export/zip/) | CC BY 4.0 |
@@ -116,5 +121,6 @@ German truck freight transport order trips (DT-DISPO).* Data in Brief 67:113019,
 | `ships.py` | port calls, clean-up, arrival forecast |
 | `booking.py`, `shipbench.py` | options, assignment, simulation; the 2026 test |
 | `track.py` | the live test: books every hour, saves decisions, keeps score |
+| `ports.py` | the port test: forecasts for Rotterdam and Singapore, scored at the quay |
 | `site/` | the live page; `booking.js` is tested against the Python engine |
 | `state.py`, `solver.py`, `twin.py`, `engine.py`, `live.py` and the rest | part 2, see [docs/TRUCKS.md](docs/TRUCKS.md) |
