@@ -1,16 +1,16 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-28T18:02Z",
- "runs": 27,
+ "updated": "2026-12-28T19:02Z",
+ "runs": 28,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-28T18:02Z",
-   "arrivals": 19,
-   "in_range": 0.158,
-   "loss_announced": 100.4,
-   "loss_forecast": 79.2,
+   "last": "2026-12-28T19:02Z",
+   "arrivals": 20,
+   "in_range": 0.15,
+   "loss_announced": 98.0,
+   "loss_forecast": 77.1,
    "median_miss": 151,
    "change": null,
    "local": {
@@ -26,20 +26,8 @@
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 58,
+   "on_the_way": 63,
    "next": [
-    {
-     "ship": "PANOCEANIS",
-     "announced": "2026-12-28T18:30Z",
-     "low": "2026-12-28T17:40Z",
-     "high": "2026-12-28T20:20Z"
-    },
-    {
-     "ship": "AGUIMES",
-     "announced": "2026-12-28T19:00Z",
-     "low": "2026-12-28T18:10Z",
-     "high": "2026-12-28T20:50Z"
-    },
     {
      "ship": "COOLWATER",
      "announced": "2026-12-28T19:45Z",
@@ -59,6 +47,12 @@
      "high": "2026-12-28T22:00Z"
     },
     {
+     "ship": "SAKURA THERESA",
+     "announced": "2026-12-28T20:00Z",
+     "low": "2026-12-28T19:34Z",
+     "high": "2026-12-28T21:15Z"
+    },
+    {
      "ship": "MAERSK BULAN",
      "announced": "2026-12-28T20:15Z",
      "low": "2026-12-28T19:49Z",
@@ -75,9 +69,23 @@
      "announced": "2026-12-28T21:30Z",
      "low": "2026-12-28T20:55Z",
      "high": "2026-12-28T22:57Z"
+    },
+    {
+     "ship": "LADY ELA",
+     "announced": "2026-12-28T22:00Z",
+     "low": "2026-12-28T20:10Z",
+     "high": "2026-12-29T00:21Z"
     }
    ],
    "latest": [
+    {
+     "ship": "MYKINES",
+     "arrived": "2026-12-28T17:48Z",
+     "announced": "2026-12-28T16:00Z",
+     "p10": "2026-12-28T15:34Z",
+     "p90": "2026-12-28T17:15Z",
+     "in_range": "0"
+    },
     {
      "ship": "LUCKNAM",
      "arrived": "2026-12-28T16:31Z",
@@ -133,19 +141,11 @@
      "p10": "2026-12-28T11:25Z",
      "p90": "2026-12-28T13:27Z",
      "in_range": "1"
-    },
-    {
-     "ship": "ENERGY",
-     "arrived": "2026-12-28T12:30Z",
-     "announced": "2026-12-28T10:10Z",
-     "p10": "2026-12-28T09:44Z",
-     "p90": "2026-12-28T11:25Z",
-     "in_range": "0"
     }
    ]
   },
   "Singapore": {
-   "last": "2026-12-28T18:02Z",
+   "last": "2026-12-28T19:02Z",
    "arrivals": 24,
    "in_range": 0.292,
    "loss_announced": 92.8,
@@ -161,48 +161,12 @@
     "change": null
    },
    "dropped": {
-    "changed destination": 18,
+    "changed destination": 19,
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 154,
+   "on_the_way": 158,
    "next": [
-    {
-     "ship": "DERBY D",
-     "announced": "2026-12-28T18:30Z",
-     "low": "2026-12-28T17:40Z",
-     "high": "2026-12-28T20:20Z"
-    },
-    {
-     "ship": "HAFNIA PUMA",
-     "announced": "2026-12-28T18:30Z",
-     "low": "2026-12-28T17:40Z",
-     "high": "2026-12-28T20:20Z"
-    },
-    {
-     "ship": "OOCL ZHOUSHAN",
-     "announced": "2026-12-28T19:00Z",
-     "low": "2026-12-28T18:25Z",
-     "high": "2026-12-28T20:27Z"
-    },
-    {
-     "ship": "FRONT FEATURE",
-     "announced": "2026-12-28T19:00Z",
-     "low": "2026-12-28T18:34Z",
-     "high": "2026-12-28T20:15Z"
-    },
-    {
-     "ship": "SEAWAYS REDWOOD",
-     "announced": "2026-12-28T19:00Z",
-     "low": "2026-12-28T18:34Z",
-     "high": "2026-12-28T20:15Z"
-    },
-    {
-     "ship": "GRAFF",
-     "announced": "2026-12-28T19:00Z",
-     "low": "2026-12-28T18:34Z",
-     "high": "2026-12-28T20:15Z"
-    },
     {
      "ship": "TAO BRAVE",
      "announced": "2026-12-28T19:15Z",
@@ -214,6 +178,42 @@
      "announced": "2026-12-28T19:30Z",
      "low": "2026-12-28T18:55Z",
      "high": "2026-12-28T20:57Z"
+    },
+    {
+     "ship": "OU MAY",
+     "announced": "2026-12-28T20:00Z",
+     "low": "2026-12-28T19:34Z",
+     "high": "2026-12-28T21:15Z"
+    },
+    {
+     "ship": "MFM OPHELIA",
+     "announced": "2026-12-28T20:00Z",
+     "low": "2026-12-28T19:34Z",
+     "high": "2026-12-28T21:15Z"
+    },
+    {
+     "ship": "PAVO LEADER",
+     "announced": "2026-12-28T20:00Z",
+     "low": "2026-12-28T19:34Z",
+     "high": "2026-12-28T21:15Z"
+    },
+    {
+     "ship": "BOHWA TSINGTAO",
+     "announced": "2026-12-28T20:00Z",
+     "low": "2026-12-28T19:34Z",
+     "high": "2026-12-28T21:15Z"
+    },
+    {
+     "ship": "EVER FIT",
+     "announced": "2026-12-28T20:15Z",
+     "low": "2026-12-28T19:40Z",
+     "high": "2026-12-28T21:42Z"
+    },
+    {
+     "ship": "UNI ACCORD",
+     "announced": "2026-12-28T20:30Z",
+     "low": "2026-12-28T19:25Z",
+     "high": "2026-12-28T22:30Z"
     }
    ],
    "latest": [
