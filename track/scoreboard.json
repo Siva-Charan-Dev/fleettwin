@@ -1,47 +1,30 @@
 {
  "started": "2026-12-27T13:36Z",
- "updated": "2026-12-27T23:01Z",
- "runs": 11,
+ "updated": "2026-12-28T00:01Z",
+ "runs": 12,
  "missed_hours": 2,
  "cancelled": 0,
  "versions": 1,
- "tanks": 1,
+ "tanks": 2,
  "ships": 1,
- "by_position": 1,
+ "by_position": 2,
  "engine_cheaper": 0,
- "same": 1,
+ "same": 2,
  "rule_cheaper": 0,
  "change": null,
  "planners": {
   "engine": {
-   "cost": 620.0,
+   "cost": 532.5,
    "late": 0.0,
    "bookings": 1.0
   },
   "rule": {
-   "cost": 620.0,
+   "cost": 532.5,
    "late": 0.0,
    "bookings": 2.0
   }
  },
  "open": [
-  {
-   "tank": "3423954-2",
-   "ship": "Elbinsel",
-   "port": "Rauma",
-   "city": "Jyväskylä",
-   "announced": "2026-12-27T16:30Z",
-   "arrived": "2026-12-27T16:44Z",
-   "due": "2026-12-29T03:26Z",
-   "engine": {
-    "haulier": "Own truck",
-    "time": "2026-12-28T00:00Z"
-   },
-   "rule": {
-    "haulier": "Own truck",
-    "time": "2026-12-28T00:00Z"
-   }
-  },
   {
    "tank": "3425381-1",
    "ship": "Expert",
@@ -333,6 +316,20 @@
   }
  ],
  "latest": [
+  {
+   "tank": "3423954-2",
+   "ship": "Elbinsel",
+   "city": "Jyväskylä",
+   "arrival": "2026-12-27T16:44Z",
+   "engine": {
+    "haulier": "Own truck",
+    "cost": 445.0
+   },
+   "rule": {
+    "haulier": "Own truck",
+    "cost": 445.0
+   }
+  },
   {
    "tank": "3423954-1",
    "ship": "Elbinsel",
