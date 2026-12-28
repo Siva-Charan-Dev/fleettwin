@@ -1,12 +1,12 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-28T11:01Z",
- "runs": 20,
+ "updated": "2026-12-28T12:01Z",
+ "runs": 21,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-28T11:01Z",
+   "last": "2026-12-28T12:01Z",
    "arrivals": 11,
    "in_range": 0.091,
    "loss_announced": 75.8,
@@ -26,26 +26,8 @@
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 55,
+   "on_the_way": 57,
    "next": [
-    {
-     "ship": "WILSON PALMA",
-     "announced": "2026-12-28T12:00Z",
-     "low": "2026-12-28T11:34Z",
-     "high": "2026-12-28T13:15Z"
-    },
-    {
-     "ship": "GENCO LIBERTY",
-     "announced": "2026-12-28T12:00Z",
-     "low": "2026-12-28T11:25Z",
-     "high": "2026-12-28T13:27Z"
-    },
-    {
-     "ship": "WECO ANDREA",
-     "announced": "2026-12-28T12:00Z",
-     "low": "2026-12-28T11:25Z",
-     "high": "2026-12-28T13:27Z"
-    },
     {
      "ship": "TRIPOLI",
      "announced": "2026-12-28T12:25Z",
@@ -75,6 +57,24 @@
      "announced": "2026-12-28T16:00Z",
      "low": "2026-12-28T14:55Z",
      "high": "2026-12-28T18:00Z"
+    },
+    {
+     "ship": "EXPRESS SPAIN",
+     "announced": "2026-12-28T17:00Z",
+     "low": "2026-12-28T15:55Z",
+     "high": "2026-12-28T19:00Z"
+    },
+    {
+     "ship": "LOULOULIGHT II",
+     "announced": "2026-12-28T17:00Z",
+     "low": "2026-12-28T15:55Z",
+     "high": "2026-12-28T19:00Z"
+    },
+    {
+     "ship": "SAKURA THERESA",
+     "announced": "2026-12-28T18:00Z",
+     "low": "2026-12-28T17:10Z",
+     "high": "2026-12-28T19:50Z"
     }
    ],
    "latest": [
@@ -145,12 +145,12 @@
    ]
   },
   "Singapore": {
-   "last": "2026-12-28T11:01Z",
-   "arrivals": 15,
-   "in_range": 0.333,
-   "loss_announced": 76.5,
-   "loss_forecast": 61.2,
-   "median_miss": 127,
+   "last": "2026-12-28T12:01Z",
+   "arrivals": 16,
+   "in_range": 0.312,
+   "loss_announced": 84.7,
+   "loss_forecast": 70.0,
+   "median_miss": 131,
    "change": null,
    "local": {
     "arrivals": 0,
@@ -161,36 +161,12 @@
     "change": null
    },
    "dropped": {
-    "changed destination": 7,
+    "changed destination": 8,
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 128,
+   "on_the_way": 131,
    "next": [
-    {
-     "ship": "OCEAN GOLD",
-     "announced": "2026-12-28T11:40Z",
-     "low": "2026-12-28T11:14Z",
-     "high": "2026-12-28T12:55Z"
-    },
-    {
-     "ship": "AMBERJACK",
-     "announced": "2026-12-28T12:00Z",
-     "low": "2026-12-28T11:34Z",
-     "high": "2026-12-28T13:15Z"
-    },
-    {
-     "ship": "SEAPEAK METHANE",
-     "announced": "2026-12-28T12:00Z",
-     "low": "2026-12-28T11:10Z",
-     "high": "2026-12-28T13:50Z"
-    },
-    {
-     "ship": "GAS LILY",
-     "announced": "2026-12-28T12:00Z",
-     "low": "2026-12-28T11:25Z",
-     "high": "2026-12-28T13:27Z"
-    },
     {
      "ship": "ALEXANDROS",
      "announced": "2026-12-28T12:30Z",
@@ -214,9 +190,41 @@
      "announced": "2026-12-28T13:00Z",
      "low": "2026-12-28T12:10Z",
      "high": "2026-12-28T14:50Z"
+    },
+    {
+     "ship": "AH LISA",
+     "announced": "2026-12-28T13:00Z",
+     "low": "2026-12-28T12:25Z",
+     "high": "2026-12-28T14:27Z"
+    },
+    {
+     "ship": "ANNIE",
+     "announced": "2026-12-28T13:00Z",
+     "low": "2026-12-28T12:34Z",
+     "high": "2026-12-28T14:15Z"
+    },
+    {
+     "ship": "MSC OCEAN II",
+     "announced": "2026-12-28T13:15Z",
+     "low": "2026-12-28T12:25Z",
+     "high": "2026-12-28T15:06Z"
+    },
+    {
+     "ship": "HIGHWAY",
+     "announced": "2026-12-28T13:30Z",
+     "low": "2026-12-28T13:04Z",
+     "high": "2026-12-28T14:45Z"
     }
    ],
    "latest": [
+    {
+     "ship": "ZHONG HANG SHENG",
+     "arrived": "2026-12-28T09:05Z",
+     "announced": "2026-12-28T16:00Z",
+     "p10": "2026-12-28T15:10Z",
+     "p90": "2026-12-28T17:50Z",
+     "in_range": "0"
+    },
     {
      "ship": "CMA CGM SAMSON",
      "arrived": "2026-12-28T08:15Z",
@@ -271,14 +279,6 @@
      "announced": "2026-12-28T01:15Z",
      "p10": "2026-12-28T00:49Z",
      "p90": "2026-12-28T02:30Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "XIN HUANG PU",
-     "arrived": "2026-12-28T05:01Z",
-     "announced": "2026-12-28T02:15Z",
-     "p10": "2026-12-28T01:49Z",
-     "p90": "2026-12-28T03:30Z",
      "in_range": "0"
     }
    ]
