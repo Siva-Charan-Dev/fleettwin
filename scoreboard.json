@@ -1,12 +1,12 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-28T20:49Z",
- "runs": 30,
+ "updated": "2026-12-28T21:02Z",
+ "runs": 31,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-28T20:49Z",
+   "last": "2026-12-28T21:02Z",
    "arrivals": 22,
    "in_range": 0.136,
    "loss_announced": 94.4,
@@ -145,11 +145,11 @@
    ]
   },
   "Singapore": {
-   "last": "2026-12-28T20:49Z",
-   "arrivals": 30,
-   "in_range": 0.233,
-   "loss_announced": 92.6,
-   "loss_forecast": 76.1,
+   "last": "2026-12-28T21:02Z",
+   "arrivals": 34,
+   "in_range": 0.265,
+   "loss_announced": 95.3,
+   "loss_forecast": 78.4,
    "median_miss": 135,
    "change": null,
    "local": {
@@ -161,36 +161,12 @@
     "change": null
    },
    "dropped": {
-    "changed destination": 25,
+    "changed destination": 26,
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 156,
+   "on_the_way": 154,
    "next": [
-    {
-     "ship": "MARLIN SICILY",
-     "announced": "2026-12-28T21:00Z",
-     "low": "2026-12-28T20:10Z",
-     "high": "2026-12-28T22:50Z"
-    },
-    {
-     "ship": "SKY DREAM",
-     "announced": "2026-12-28T21:00Z",
-     "low": "2026-12-28T20:10Z",
-     "high": "2026-12-28T22:50Z"
-    },
-    {
-     "ship": "HMM JAKARTA",
-     "announced": "2026-12-28T21:00Z",
-     "low": "2026-12-28T20:10Z",
-     "high": "2026-12-28T22:50Z"
-    },
-    {
-     "ship": "MILOS WARRIOR",
-     "announced": "2026-12-28T21:00Z",
-     "low": "2026-12-28T20:34Z",
-     "high": "2026-12-28T22:15Z"
-    },
     {
      "ship": "NIKOLAS D",
      "announced": "2026-12-28T21:15Z",
@@ -214,9 +190,65 @@
      "announced": "2026-12-28T22:00Z",
      "low": "2026-12-28T20:55Z",
      "high": "2026-12-29T00:00Z"
+    },
+    {
+     "ship": "VERITY",
+     "announced": "2026-12-28T22:00Z",
+     "low": "2026-12-28T20:55Z",
+     "high": "2026-12-29T00:00Z"
+    },
+    {
+     "ship": "GLOBAL NEPTUNE",
+     "announced": "2026-12-28T22:15Z",
+     "low": "2026-12-28T21:25Z",
+     "high": "2026-12-29T00:06Z"
+    },
+    {
+     "ship": "WESTERN CARNATION",
+     "announced": "2026-12-28T22:30Z",
+     "low": "2026-12-28T21:40Z",
+     "high": "2026-12-29T00:20Z"
+    },
+    {
+     "ship": "COLOMBO EXPRESS",
+     "announced": "2026-12-28T22:45Z",
+     "low": "2026-12-28T22:19Z",
+     "high": "2026-12-29T00:00Z"
     }
    ],
    "latest": [
+    {
+     "ship": "OCEAN GIANT",
+     "arrived": "2026-12-28T17:43Z",
+     "announced": "2026-12-28T08:00Z",
+     "p10": "2026-12-28T07:10Z",
+     "p90": "2026-12-28T09:50Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "WAN HAI 356",
+     "arrived": "2026-12-28T16:22Z",
+     "announced": "2026-12-28T17:00Z",
+     "p10": "2026-12-28T16:10Z",
+     "p90": "2026-12-28T18:50Z",
+     "in_range": "1"
+    },
+    {
+     "ship": "UNIVESAL PARTNER",
+     "arrived": "2026-12-28T17:06Z",
+     "announced": "2026-12-28T15:30Z",
+     "p10": "2026-12-28T14:40Z",
+     "p90": "2026-12-28T17:20Z",
+     "in_range": "1"
+    },
+    {
+     "ship": "MAERSK SINGAPORE",
+     "arrived": "2026-12-28T16:28Z",
+     "announced": "2026-12-28T13:00Z",
+     "p10": "2026-12-28T12:10Z",
+     "p90": "2026-12-28T14:50Z",
+     "in_range": "0"
+    },
     {
      "ship": "ITAL BONNY",
      "arrived": "2026-12-28T15:47Z",
@@ -247,38 +279,6 @@
      "announced": "2026-12-28T22:00Z",
      "p10": "2026-12-28T21:10Z",
      "p90": "2026-12-28T23:50Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "MSC OCEAN II",
-     "arrived": "2026-12-28T15:07Z",
-     "announced": "2026-12-28T13:15Z",
-     "p10": "2026-12-28T12:25Z",
-     "p90": "2026-12-28T15:06Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "VALENCE",
-     "arrived": "2026-12-28T16:22Z",
-     "announced": "2026-12-28T12:30Z",
-     "p10": "2026-12-28T11:55Z",
-     "p90": "2026-12-28T13:57Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "CNC VENUS",
-     "arrived": "2026-12-28T12:46Z",
-     "announced": "2026-12-28T08:00Z",
-     "p10": "2026-12-28T07:10Z",
-     "p90": "2026-12-28T09:50Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "HONG TAI 658",
-     "arrived": "2026-12-28T11:43Z",
-     "announced": "2026-12-28T17:30Z",
-     "p10": "2026-12-28T16:40Z",
-     "p90": "2026-12-28T19:20Z",
      "in_range": "0"
     }
    ]
