@@ -1,16 +1,16 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-28T21:02Z",
- "runs": 31,
+ "updated": "2026-12-28T22:02Z",
+ "runs": 32,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-28T21:02Z",
-   "arrivals": 22,
-   "in_range": 0.136,
-   "loss_announced": 94.4,
-   "loss_forecast": 73.2,
+   "last": "2026-12-28T22:02Z",
+   "arrivals": 23,
+   "in_range": 0.13,
+   "loss_announced": 93.6,
+   "loss_forecast": 72.5,
    "median_miss": 150,
    "change": null,
    "local": {
@@ -26,26 +26,8 @@
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 64,
+   "on_the_way": 65,
    "next": [
-    {
-     "ship": "MH GLADIATOR",
-     "announced": "2026-12-28T21:30Z",
-     "low": "2026-12-28T20:55Z",
-     "high": "2026-12-28T22:57Z"
-    },
-    {
-     "ship": "CMA CGM HYDRA",
-     "announced": "2026-12-28T22:00Z",
-     "low": "2026-12-28T21:34Z",
-     "high": "2026-12-28T23:15Z"
-    },
-    {
-     "ship": "LADY ELA",
-     "announced": "2026-12-28T22:00Z",
-     "low": "2026-12-28T20:10Z",
-     "high": "2026-12-29T00:21Z"
-    },
     {
      "ship": "JULIA-B",
      "announced": "2026-12-28T23:00Z",
@@ -75,9 +57,35 @@
      "announced": "2026-12-29T01:00Z",
      "low": "2026-12-29T00:25Z",
      "high": "2026-12-29T02:27Z"
+    },
+    {
+     "ship": "SAMSKIP SKAFTAFELL",
+     "announced": "2026-12-29T02:00Z",
+     "low": "2026-12-29T00:55Z",
+     "high": "2026-12-29T04:00Z"
+    },
+    {
+     "ship": "AQUARIUS",
+     "announced": "2026-12-29T03:00Z",
+     "low": "2026-12-29T01:55Z",
+     "high": "2026-12-29T05:00Z"
+    },
+    {
+     "ship": "BRENTHOLMEN",
+     "announced": "2026-12-29T04:00Z",
+     "low": "2026-12-29T02:55Z",
+     "high": "2026-12-29T06:00Z"
     }
    ],
    "latest": [
+    {
+     "ship": "RLO MERCHANT",
+     "arrived": "2026-12-28T20:35Z",
+     "announced": "2026-12-28T18:00Z",
+     "p10": "2026-12-28T17:25Z",
+     "p90": "2026-12-28T19:27Z",
+     "in_range": "0"
+    },
     {
      "ship": "ATLANTIS AUGUSTA",
      "arrived": "2026-12-28T18:31Z",
@@ -133,24 +141,16 @@
      "p10": "2026-12-28T09:55Z",
      "p90": "2026-12-28T13:00Z",
      "in_range": "0"
-    },
-    {
-     "ship": "ONE SUPERIOR",
-     "arrived": "2026-12-28T14:45Z",
-     "announced": "2026-12-28T08:45Z",
-     "p10": "2026-12-28T08:19Z",
-     "p90": "2026-12-28T10:00Z",
-     "in_range": "0"
     }
    ]
   },
   "Singapore": {
-   "last": "2026-12-28T21:02Z",
-   "arrivals": 34,
-   "in_range": 0.265,
-   "loss_announced": 95.3,
-   "loss_forecast": 78.4,
-   "median_miss": 135,
+   "last": "2026-12-28T22:02Z",
+   "arrivals": 36,
+   "in_range": 0.25,
+   "loss_announced": 94.1,
+   "loss_forecast": 76.8,
+   "median_miss": 137,
    "change": null,
    "local": {
     "arrivals": 0,
@@ -161,42 +161,12 @@
     "change": null
    },
    "dropped": {
-    "changed destination": 26,
+    "changed destination": 28,
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 154,
+   "on_the_way": 158,
    "next": [
-    {
-     "ship": "NIKOLAS D",
-     "announced": "2026-12-28T21:15Z",
-     "low": "2026-12-28T20:49Z",
-     "high": "2026-12-28T22:30Z"
-    },
-    {
-     "ship": "DERBY D",
-     "announced": "2026-12-28T21:30Z",
-     "low": "2026-12-28T21:04Z",
-     "high": "2026-12-28T22:45Z"
-    },
-    {
-     "ship": "QI FU",
-     "announced": "2026-12-28T22:00Z",
-     "low": "2026-12-28T20:55Z",
-     "high": "2026-12-29T00:00Z"
-    },
-    {
-     "ship": "TORM ALLEGRO",
-     "announced": "2026-12-28T22:00Z",
-     "low": "2026-12-28T20:55Z",
-     "high": "2026-12-29T00:00Z"
-    },
-    {
-     "ship": "VERITY",
-     "announced": "2026-12-28T22:00Z",
-     "low": "2026-12-28T20:55Z",
-     "high": "2026-12-29T00:00Z"
-    },
     {
      "ship": "GLOBAL NEPTUNE",
      "announced": "2026-12-28T22:15Z",
@@ -214,9 +184,55 @@
      "announced": "2026-12-28T22:45Z",
      "low": "2026-12-28T22:19Z",
      "high": "2026-12-29T00:00Z"
+    },
+    {
+     "ship": "OCEAN GOLD",
+     "announced": "2026-12-28T23:00Z",
+     "low": "2026-12-28T22:34Z",
+     "high": "2026-12-29T00:15Z"
+    },
+    {
+     "ship": "WINTER 89",
+     "announced": "2026-12-28T23:00Z",
+     "low": "2026-12-28T22:25Z",
+     "high": "2026-12-29T00:27Z"
+    },
+    {
+     "ship": "CAT LAI EXPRESS",
+     "announced": "2026-12-28T23:00Z",
+     "low": "2026-12-28T22:25Z",
+     "high": "2026-12-29T00:27Z"
+    },
+    {
+     "ship": "ATLANTIC GLORY",
+     "announced": "2026-12-28T23:00Z",
+     "low": "2026-12-28T22:25Z",
+     "high": "2026-12-29T00:27Z"
+    },
+    {
+     "ship": "CAPE GANNET",
+     "announced": "2026-12-28T23:00Z",
+     "low": "2026-12-28T22:25Z",
+     "high": "2026-12-29T00:27Z"
     }
    ],
    "latest": [
+    {
+     "ship": "MELBOURNE BRIDGE",
+     "arrived": "2026-12-28T17:58Z",
+     "announced": "2026-12-28T15:30Z",
+     "p10": "2026-12-28T14:55Z",
+     "p90": "2026-12-28T16:57Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "ONE FORTUNE",
+     "arrived": "2026-12-28T17:28Z",
+     "announced": "2026-12-28T15:00Z",
+     "p10": "2026-12-28T14:10Z",
+     "p90": "2026-12-28T16:50Z",
+     "in_range": "0"
+    },
     {
      "ship": "OCEAN GIANT",
      "arrived": "2026-12-28T17:43Z",
@@ -263,22 +279,6 @@
      "announced": "2026-12-28T13:30Z",
      "p10": "2026-12-28T13:04Z",
      "p90": "2026-12-28T14:45Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "CMA CGM KERGUELEN",
-     "arrived": "2026-12-28T15:56Z",
-     "announced": "2026-12-28T13:45Z",
-     "p10": "2026-12-28T13:19Z",
-     "p90": "2026-12-28T15:00Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "HG SKYLINE",
-     "arrived": "2026-12-28T15:58Z",
-     "announced": "2026-12-28T22:00Z",
-     "p10": "2026-12-28T21:10Z",
-     "p90": "2026-12-28T23:50Z",
      "in_range": "0"
     }
    ]
