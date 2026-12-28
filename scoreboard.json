@@ -1,17 +1,17 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-28T08:02Z",
- "runs": 16,
+ "updated": "2026-12-28T09:02Z",
+ "runs": 17,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-28T08:02Z",
-   "arrivals": 9,
-   "in_range": 0.111,
-   "loss_announced": 76.2,
-   "loss_forecast": 57.2,
-   "median_miss": 170,
+   "last": "2026-12-28T09:02Z",
+   "arrivals": 11,
+   "in_range": 0.091,
+   "loss_announced": 75.8,
+   "loss_forecast": 55.4,
+   "median_miss": 150,
    "change": null,
    "local": {
     "arrivals": 0,
@@ -26,20 +26,8 @@
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 51,
+   "on_the_way": 50,
    "next": [
-    {
-     "ship": "ONE SUPERIOR",
-     "announced": "2026-12-28T08:45Z",
-     "low": "2026-12-28T08:19Z",
-     "high": "2026-12-28T10:00Z"
-    },
-    {
-     "ship": "CAPEWATER",
-     "announced": "2026-12-28T09:00Z",
-     "low": "2026-12-28T07:55Z",
-     "high": "2026-12-28T11:00Z"
-    },
     {
      "ship": "ENERGY",
      "announced": "2026-12-28T09:45Z",
@@ -75,9 +63,37 @@
      "announced": "2026-12-28T13:00Z",
      "low": "2026-12-28T11:55Z",
      "high": "2026-12-28T15:00Z"
+    },
+    {
+     "ship": "LUCKNAM",
+     "announced": "2026-12-28T14:00Z",
+     "low": "2026-12-28T12:55Z",
+     "high": "2026-12-28T16:00Z"
+    },
+    {
+     "ship": "IVER BRILLIANT",
+     "announced": "2026-12-28T14:45Z",
+     "low": "2026-12-28T13:40Z",
+     "high": "2026-12-28T16:45Z"
     }
    ],
    "latest": [
+    {
+     "ship": "FRECCIAMARE",
+     "arrived": "2026-12-28T07:30Z",
+     "announced": "2026-12-28T05:00Z",
+     "p10": "2026-12-28T04:10Z",
+     "p90": "2026-12-28T06:50Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "BAYAMO",
+     "arrived": "2026-12-28T07:27Z",
+     "announced": "2026-12-28T05:00Z",
+     "p10": "2026-12-28T04:10Z",
+     "p90": "2026-12-28T06:50Z",
+     "in_range": "0"
+    },
     {
      "ship": "STENA FREIGHTER",
      "arrived": "2026-12-28T06:27Z",
@@ -125,27 +141,11 @@
      "p10": "2026-12-27T22:25Z",
      "p90": "2026-12-28T00:27Z",
      "in_range": "0"
-    },
-    {
-     "ship": "NORDIC TELLUS",
-     "arrived": "2026-12-28T01:37Z",
-     "announced": "2026-12-27T22:00Z",
-     "p10": "2026-12-27T21:34Z",
-     "p90": "2026-12-27T23:15Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "MSC ANITA",
-     "arrived": "2026-12-27T23:55Z",
-     "announced": "2026-12-27T22:00Z",
-     "p10": "2026-12-27T21:34Z",
-     "p90": "2026-12-27T23:15Z",
-     "in_range": "0"
     }
    ]
   },
   "Singapore": {
-   "last": "2026-12-28T08:02Z",
+   "last": "2026-12-28T09:02Z",
    "arrivals": 12,
    "in_range": 0.25,
    "loss_announced": 72.2,
@@ -161,36 +161,12 @@
     "change": null
    },
    "dropped": {
-    "changed destination": 6,
+    "changed destination": 7,
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 116,
+   "on_the_way": 118,
    "next": [
-    {
-     "ship": "GUO QIANG 8",
-     "announced": "2026-12-28T08:30Z",
-     "low": "2026-12-28T08:04Z",
-     "high": "2026-12-28T09:45Z"
-    },
-    {
-     "ship": "GLORY SKY",
-     "announced": "2026-12-28T08:45Z",
-     "low": "2026-12-28T08:19Z",
-     "high": "2026-12-28T10:00Z"
-    },
-    {
-     "ship": "LIAN HUAN HU",
-     "announced": "2026-12-28T09:00Z",
-     "low": "2026-12-28T08:25Z",
-     "high": "2026-12-28T10:27Z"
-    },
-    {
-     "ship": "HORTEN",
-     "announced": "2026-12-28T09:00Z",
-     "low": "2026-12-28T08:34Z",
-     "high": "2026-12-28T10:15Z"
-    },
     {
      "ship": "ZHONGKUANOCEANGOING",
      "announced": "2026-12-28T09:15Z",
@@ -214,6 +190,30 @@
      "announced": "2026-12-28T10:00Z",
      "low": "2026-12-28T08:55Z",
      "high": "2026-12-28T12:00Z"
+    },
+    {
+     "ship": "LIAN SHAN HU",
+     "announced": "2026-12-28T10:00Z",
+     "low": "2026-12-28T08:55Z",
+     "high": "2026-12-28T12:00Z"
+    },
+    {
+     "ship": "MINERVA NIKE",
+     "announced": "2026-12-28T10:00Z",
+     "low": "2026-12-28T09:10Z",
+     "high": "2026-12-28T11:50Z"
+    },
+    {
+     "ship": "THE RAINBOW",
+     "announced": "2026-12-28T10:00Z",
+     "low": "2026-12-28T09:34Z",
+     "high": "2026-12-28T11:15Z"
+    },
+    {
+     "ship": "EMPEROR PAMPERO",
+     "announced": "2026-12-28T10:00Z",
+     "low": "2026-12-28T09:34Z",
+     "high": "2026-12-28T11:15Z"
     }
    ],
    "latest": [
