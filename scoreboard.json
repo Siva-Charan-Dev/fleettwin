@@ -1,12 +1,12 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-28T02:01Z",
- "runs": 9,
+ "updated": "2026-12-28T02:10Z",
+ "runs": 10,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-28T02:01Z",
+   "last": "2026-12-28T02:10Z",
    "arrivals": 2,
    "in_range": 0.0,
    "loss_announced": 62.6,
@@ -97,7 +97,7 @@
    ]
   },
   "Singapore": {
-   "last": "2026-12-28T02:01Z",
+   "last": "2026-12-28T02:10Z",
    "arrivals": 4,
    "in_range": 0.5,
    "loss_announced": 43.6,
