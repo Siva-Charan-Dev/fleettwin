@@ -1,17 +1,17 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-28T06:02Z",
- "runs": 14,
+ "updated": "2026-12-28T07:02Z",
+ "runs": 15,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-28T06:02Z",
-   "arrivals": 5,
+   "last": "2026-12-28T07:02Z",
+   "arrivals": 6,
    "in_range": 0.0,
-   "loss_announced": 85.9,
-   "loss_forecast": 66.5,
-   "median_miss": 181,
+   "loss_announced": 87.5,
+   "loss_forecast": 66.9,
+   "median_miss": 191,
    "change": null,
    "local": {
     "arrivals": 0,
@@ -26,26 +26,8 @@
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 49,
+   "on_the_way": 50,
    "next": [
-    {
-     "ship": "STENA FREIGHTER",
-     "announced": "2026-12-28T06:30Z",
-     "low": "2026-12-28T05:40Z",
-     "high": "2026-12-28T08:20Z"
-    },
-    {
-     "ship": "FRI PORSGRUNN",
-     "announced": "2026-12-28T07:00Z",
-     "low": "2026-12-28T06:10Z",
-     "high": "2026-12-28T08:50Z"
-    },
-    {
-     "ship": "BF  PERCH",
-     "announced": "2026-12-28T07:00Z",
-     "low": "2026-12-28T06:10Z",
-     "high": "2026-12-28T08:50Z"
-    },
     {
      "ship": "MGD JOY",
      "announced": "2026-12-28T08:00Z",
@@ -60,9 +42,9 @@
     },
     {
      "ship": "ONE SUPERIOR",
-     "announced": "2026-12-28T08:30Z",
-     "low": "2026-12-28T08:04Z",
-     "high": "2026-12-28T09:45Z"
+     "announced": "2026-12-28T08:45Z",
+     "low": "2026-12-28T08:19Z",
+     "high": "2026-12-28T10:00Z"
     },
     {
      "ship": "CAPEWATER",
@@ -75,9 +57,35 @@
      "announced": "2026-12-28T09:45Z",
      "low": "2026-12-28T09:10Z",
      "high": "2026-12-28T11:12Z"
+    },
+    {
+     "ship": "SEAWAY ALBATROSS",
+     "announced": "2026-12-28T11:00Z",
+     "low": "2026-12-28T09:55Z",
+     "high": "2026-12-28T13:00Z"
+    },
+    {
+     "ship": "GENCO LIBERTY",
+     "announced": "2026-12-28T12:00Z",
+     "low": "2026-12-28T11:25Z",
+     "high": "2026-12-28T13:27Z"
+    },
+    {
+     "ship": "TRIPOLI",
+     "announced": "2026-12-28T12:25Z",
+     "low": "2026-12-28T11:35Z",
+     "high": "2026-12-28T14:16Z"
     }
    ],
    "latest": [
+    {
+     "ship": "MOSCOW MAERSK",
+     "arrived": "2026-12-28T05:41Z",
+     "announced": "2026-12-28T02:30Z",
+     "p10": "2026-12-28T01:40Z",
+     "p90": "2026-12-28T04:20Z",
+     "in_range": "0"
+    },
     {
      "ship": "EVER ACT",
      "arrived": "2026-12-28T04:30Z",
@@ -121,12 +129,12 @@
    ]
   },
   "Singapore": {
-   "last": "2026-12-28T06:02Z",
-   "arrivals": 7,
-   "in_range": 0.286,
-   "loss_announced": 73.6,
-   "loss_forecast": 57.8,
-   "median_miss": 117,
+   "last": "2026-12-28T07:02Z",
+   "arrivals": 10,
+   "in_range": 0.2,
+   "loss_announced": 78.6,
+   "loss_forecast": 62.2,
+   "median_miss": 135,
    "change": null,
    "local": {
     "arrivals": 0,
@@ -137,62 +145,86 @@
     "change": null
    },
    "dropped": {
-    "changed destination": 5,
+    "changed destination": 6,
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 107,
+   "on_the_way": 109,
    "next": [
     {
-     "ship": "ASL OTSL 1",
-     "announced": "2026-12-28T06:15Z",
-     "low": "2026-12-28T05:40Z",
-     "high": "2026-12-28T07:42Z"
+     "ship": "PACIFIC UNITY",
+     "announced": "2026-12-28T07:15Z",
+     "low": "2026-12-28T06:49Z",
+     "high": "2026-12-28T08:30Z"
     },
     {
-     "ship": "COALMAX",
-     "announced": "2026-12-28T06:15Z",
-     "low": "2026-12-28T05:49Z",
-     "high": "2026-12-28T07:30Z"
+     "ship": "MSC LANA IV",
+     "announced": "2026-12-28T07:30Z",
+     "low": "2026-12-28T06:40Z",
+     "high": "2026-12-28T09:20Z"
     },
     {
-     "ship": "KOTA RAJIN",
-     "announced": "2026-12-28T06:30Z",
-     "low": "2026-12-28T05:40Z",
-     "high": "2026-12-28T08:20Z"
+     "ship": "XIN SHEN YANG",
+     "announced": "2026-12-28T07:30Z",
+     "low": "2026-12-28T07:04Z",
+     "high": "2026-12-28T08:45Z"
     },
     {
-     "ship": "SKIATHOS",
-     "announced": "2026-12-28T06:30Z",
-     "low": "2026-12-28T06:04Z",
-     "high": "2026-12-28T07:45Z"
+     "ship": "MEDI PERTH",
+     "announced": "2026-12-28T07:30Z",
+     "low": "2026-12-28T07:04Z",
+     "high": "2026-12-28T08:45Z"
     },
     {
-     "ship": "LS CASS",
-     "announced": "2026-12-28T07:00Z",
-     "low": "2026-12-28T06:10Z",
-     "high": "2026-12-28T08:50Z"
+     "ship": "OCEAN GIANT",
+     "announced": "2026-12-28T08:00Z",
+     "low": "2026-12-28T07:10Z",
+     "high": "2026-12-28T09:50Z"
     },
     {
-     "ship": "CMA CGM SAMSON",
-     "announced": "2026-12-28T07:00Z",
-     "low": "2026-12-28T06:25Z",
-     "high": "2026-12-28T08:27Z"
+     "ship": "CNC VENUS",
+     "announced": "2026-12-28T08:00Z",
+     "low": "2026-12-28T07:10Z",
+     "high": "2026-12-28T09:50Z"
     },
     {
-     "ship": "DEMETER VENTURE",
-     "announced": "2026-12-28T07:00Z",
-     "low": "2026-12-28T06:25Z",
-     "high": "2026-12-28T08:27Z"
+     "ship": "AN JI 11",
+     "announced": "2026-12-28T08:00Z",
+     "low": "2026-12-28T07:10Z",
+     "high": "2026-12-28T09:50Z"
     },
     {
-     "ship": "BBC LEER",
-     "announced": "2026-12-28T07:00Z",
-     "low": "2026-12-28T06:34Z",
-     "high": "2026-12-28T08:15Z"
+     "ship": "PUSAKA GEMILANG",
+     "announced": "2026-12-28T08:00Z",
+     "low": "2026-12-28T07:25Z",
+     "high": "2026-12-28T09:27Z"
     }
    ],
    "latest": [
+    {
+     "ship": "AREOPOLIS",
+     "arrived": "2026-12-28T04:59Z",
+     "announced": "2026-12-28T02:00Z",
+     "p10": "2026-12-28T01:34Z",
+     "p90": "2026-12-28T03:15Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "SINAR SANUR",
+     "arrived": "2026-12-28T04:31Z",
+     "announced": "2026-12-28T01:15Z",
+     "p10": "2026-12-28T00:49Z",
+     "p90": "2026-12-28T02:30Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "XIN HUANG PU",
+     "arrived": "2026-12-28T05:01Z",
+     "announced": "2026-12-28T02:15Z",
+     "p10": "2026-12-28T01:49Z",
+     "p90": "2026-12-28T03:30Z",
+     "in_range": "0"
+    },
     {
      "ship": "FLAVIN",
      "arrived": "2026-12-28T02:15Z",
@@ -232,22 +264,6 @@
      "p10": "2026-12-27T22:04Z",
      "p90": "2026-12-27T23:45Z",
      "in_range": "1"
-    },
-    {
-     "ship": "HYUNDAI VOYAGER",
-     "arrived": "2026-12-27T23:05Z",
-     "announced": "2026-12-27T22:00Z",
-     "p10": "2026-12-27T21:34Z",
-     "p90": "2026-12-27T23:15Z",
-     "in_range": "1"
-    },
-    {
-     "ship": "GLOVIS SIGMA",
-     "arrived": "2026-12-27T22:50Z",
-     "announced": "2026-12-27T21:15Z",
-     "p10": "2026-12-27T20:49Z",
-     "p90": "2026-12-27T22:30Z",
-     "in_range": "0"
     }
    ]
   }
