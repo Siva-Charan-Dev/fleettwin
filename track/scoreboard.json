@@ -1,7 +1,7 @@
 {
  "started": "2026-12-27T13:36Z",
- "updated": "2026-12-28T07:01Z",
- "runs": 20,
+ "updated": "2026-12-28T08:01Z",
+ "runs": 21,
  "missed_hours": 2,
  "cancelled": 0,
  "versions": 1,
@@ -25,6 +25,57 @@
   }
  },
  "open": [
+  {
+   "tank": "3425138-1",
+   "ship": "Eco Khamsin",
+   "port": "Kotka Mussalo",
+   "city": "Porvoo",
+   "announced": "2026-12-29T03:00Z",
+   "arrived": "",
+   "due": "2026-12-30T04:08Z",
+   "engine": {
+    "haulier": "Contract",
+    "time": "2026-12-30T00:00Z"
+   },
+   "rule": {
+    "haulier": "Regional",
+    "time": "2026-12-29T12:00Z"
+   }
+  },
+  {
+   "tank": "3425138-2",
+   "ship": "Eco Khamsin",
+   "port": "Kotka Mussalo",
+   "city": "Porvoo",
+   "announced": "2026-12-29T03:00Z",
+   "arrived": "",
+   "due": "2026-12-30T12:11Z",
+   "engine": {
+    "haulier": "Contract",
+    "time": "2026-12-30T00:00Z"
+   },
+   "rule": {
+    "haulier": "Regional",
+    "time": "2026-12-29T12:00Z"
+   }
+  },
+  {
+   "tank": "3425138-3",
+   "ship": "Eco Khamsin",
+   "port": "Kotka Mussalo",
+   "city": "Kouvola",
+   "announced": "2026-12-29T03:00Z",
+   "arrived": "",
+   "due": "2026-12-29T14:57Z",
+   "engine": {
+    "haulier": "Contract",
+    "time": "2026-12-29T09:00Z"
+   },
+   "rule": {
+    "haulier": "Spot",
+    "time": "2026-12-29T12:00Z"
+   }
+  },
   {
    "tank": "3425381-1",
    "ship": "Expert",
@@ -69,7 +120,7 @@
    "due": "2026-12-31T02:05Z",
    "engine": {
     "haulier": "Contract",
-    "time": "2026-12-29T10:00Z"
+    "time": "2026-12-30T00:00Z"
    },
    "rule": {
     "haulier": "Contract",
@@ -272,8 +323,8 @@
    "arrived": "",
    "due": "2026-12-31T03:40Z",
    "engine": {
-    "haulier": "Contract",
-    "time": "2026-12-30T10:00Z"
+    "haulier": "Own truck",
+    "time": "2026-12-31T00:00Z"
    },
    "rule": {
     "haulier": "Own truck",
@@ -285,7 +336,7 @@
    "ship": "Nordic Istria",
    "port": "Helsinki Vuosaari",
    "city": "Porvoo",
-   "announced": "2026-12-30T04:00Z",
+   "announced": "2026-12-30T14:00Z",
    "arrived": "",
    "due": "2026-12-31T11:10Z",
    "engine": {
@@ -294,7 +345,7 @@
    },
    "rule": {
     "haulier": "Regional",
-    "time": "2026-12-30T13:00Z"
+    "time": "2026-12-30T23:00Z"
    }
   },
   {
@@ -302,16 +353,16 @@
    "ship": "Nordic Istria",
    "port": "Helsinki Vuosaari",
    "city": "Vaasa",
-   "announced": "2026-12-30T04:00Z",
+   "announced": "2026-12-30T14:00Z",
    "arrived": "",
    "due": "2026-12-30T21:24Z",
    "engine": {
     "haulier": "Own truck",
-    "time": "2026-12-30T09:00Z"
+    "time": "2026-12-30T18:00Z"
    },
    "rule": {
     "haulier": "Own truck",
-    "time": "2026-12-30T13:00Z"
+    "time": "2026-12-30T23:00Z"
    }
   }
  ],
