@@ -1,12 +1,12 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-28T04:01Z",
- "runs": 12,
+ "updated": "2026-12-28T05:01Z",
+ "runs": 13,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-28T04:01Z",
+   "last": "2026-12-28T05:01Z",
    "arrivals": 4,
    "in_range": 0.0,
    "loss_announced": 81.1,
@@ -26,26 +26,8 @@
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 48,
+   "on_the_way": 50,
    "next": [
-    {
-     "ship": "BAYAMO",
-     "announced": "2026-12-28T05:00Z",
-     "low": "2026-12-28T04:10Z",
-     "high": "2026-12-28T06:50Z"
-    },
-    {
-     "ship": "SEASALVIA",
-     "announced": "2026-12-28T05:00Z",
-     "low": "2026-12-28T04:10Z",
-     "high": "2026-12-28T06:50Z"
-    },
-    {
-     "ship": "FRECCIAMARE",
-     "announced": "2026-12-28T05:00Z",
-     "low": "2026-12-28T04:10Z",
-     "high": "2026-12-28T06:50Z"
-    },
     {
      "ship": "RIVERSIDE",
      "announced": "2026-12-28T06:00Z",
@@ -75,6 +57,24 @@
      "announced": "2026-12-28T07:45Z",
      "low": "2026-12-28T07:10Z",
      "high": "2026-12-28T09:12Z"
+    },
+    {
+     "ship": "MGD JOY",
+     "announced": "2026-12-28T08:00Z",
+     "low": "2026-12-28T06:55Z",
+     "high": "2026-12-28T10:00Z"
+    },
+    {
+     "ship": "PRISM BRILLIANCE",
+     "announced": "2026-12-28T08:00Z",
+     "low": "2026-12-28T06:55Z",
+     "high": "2026-12-28T10:00Z"
+    },
+    {
+     "ship": "CAPEWATER",
+     "announced": "2026-12-28T09:00Z",
+     "low": "2026-12-28T07:55Z",
+     "high": "2026-12-28T11:00Z"
     }
    ],
    "latest": [
@@ -113,12 +113,12 @@
    ]
   },
   "Singapore": {
-   "last": "2026-12-28T04:01Z",
-   "arrivals": 5,
-   "in_range": 0.4,
-   "loss_announced": 76.9,
-   "loss_forecast": 62.0,
-   "median_miss": 95,
+   "last": "2026-12-28T05:01Z",
+   "arrivals": 7,
+   "in_range": 0.286,
+   "loss_announced": 73.6,
+   "loss_forecast": 57.8,
+   "median_miss": 117,
    "change": null,
    "local": {
     "arrivals": 0,
@@ -129,30 +129,12 @@
     "change": null
    },
    "dropped": {
-    "changed destination": 3,
+    "changed destination": 4,
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 100,
+   "on_the_way": 104,
    "next": [
-    {
-     "ship": "MAESTRO",
-     "announced": "2026-12-28T04:30Z",
-     "low": "2026-12-28T03:55Z",
-     "high": "2026-12-28T05:57Z"
-    },
-    {
-     "ship": "NING TAI HAI",
-     "announced": "2026-12-28T05:00Z",
-     "low": "2026-12-28T04:10Z",
-     "high": "2026-12-28T06:50Z"
-    },
-    {
-     "ship": "NORSE ADVANCE",
-     "announced": "2026-12-28T05:00Z",
-     "low": "2026-12-28T04:25Z",
-     "high": "2026-12-28T06:27Z"
-    },
     {
      "ship": "MSC VAIGA III",
      "announced": "2026-12-28T05:30Z",
@@ -182,9 +164,43 @@
      "announced": "2026-12-28T06:00Z",
      "low": "2026-12-28T05:10Z",
      "high": "2026-12-28T07:50Z"
+    },
+    {
+     "ship": "CAPTAIN THANASIS I",
+     "announced": "2026-12-28T06:00Z",
+     "low": "2026-12-28T05:25Z",
+     "high": "2026-12-28T07:27Z"
+    },
+    {
+     "ship": "MSC MILAN",
+     "announced": "2026-12-28T06:00Z",
+     "low": "2026-12-28T05:34Z",
+     "high": "2026-12-28T07:15Z"
+    },
+    {
+     "ship": "SANTA ANGELINA",
+     "announced": "2026-12-28T06:00Z",
+     "low": "2026-12-28T05:34Z",
+     "high": "2026-12-28T07:15Z"
     }
    ],
    "latest": [
+    {
+     "ship": "FLAVIN",
+     "arrived": "2026-12-28T02:15Z",
+     "announced": "2026-12-28T00:00Z",
+     "p10": "2026-12-27T23:34Z",
+     "p90": "2026-12-28T01:15Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "TRANS HARMONY 2",
+     "arrived": "2026-12-28T02:08Z",
+     "announced": "2026-12-28T00:01Z",
+     "p10": "2026-12-27T23:35Z",
+     "p90": "2026-12-28T01:16Z",
+     "in_range": "0"
+    },
     {
      "ship": "SINAR PENIDA",
      "arrived": "2026-12-28T02:30Z",
