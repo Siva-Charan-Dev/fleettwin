@@ -1,7 +1,7 @@
 {
  "started": "2026-12-27T13:36Z",
- "updated": "2026-12-28T08:01Z",
- "runs": 21,
+ "updated": "2026-12-28T09:01Z",
+ "runs": 22,
  "missed_hours": 2,
  "cancelled": 0,
  "versions": 1,
@@ -35,7 +35,7 @@
    "due": "2026-12-30T04:08Z",
    "engine": {
     "haulier": "Contract",
-    "time": "2026-12-30T00:00Z"
+    "time": "2026-12-29T10:00Z"
    },
    "rule": {
     "haulier": "Regional",
@@ -52,7 +52,7 @@
    "due": "2026-12-30T12:11Z",
    "engine": {
     "haulier": "Contract",
-    "time": "2026-12-30T00:00Z"
+    "time": "2026-12-29T10:00Z"
    },
    "rule": {
     "haulier": "Regional",
@@ -86,7 +86,7 @@
    "due": "2026-12-31T01:57Z",
    "engine": {
     "haulier": "Own truck",
-    "time": "2026-12-30T00:00Z"
+    "time": "2026-12-29T10:00Z"
    },
    "rule": {
     "haulier": "Own truck",
@@ -103,7 +103,7 @@
    "due": "2026-12-30T22:58Z",
    "engine": {
     "haulier": "Own truck",
-    "time": "2026-12-29T10:00Z"
+    "time": "2026-12-30T00:00Z"
    },
    "rule": {
     "haulier": "Contract",
@@ -121,40 +121,6 @@
    "engine": {
     "haulier": "Contract",
     "time": "2026-12-30T00:00Z"
-   },
-   "rule": {
-    "haulier": "Contract",
-    "time": "2026-12-29T13:00Z"
-   }
-  },
-  {
-   "tank": "3424811-1",
-   "ship": "MSC Suederoog F",
-   "port": "Kotka Mussalo",
-   "city": "Kouvola",
-   "announced": "2026-12-29T04:00Z",
-   "arrived": "",
-   "due": "2026-12-30T16:30Z",
-   "engine": {
-    "haulier": "Contract",
-    "time": "2026-12-29T10:00Z"
-   },
-   "rule": {
-    "haulier": "Regional",
-    "time": "2026-12-29T13:00Z"
-   }
-  },
-  {
-   "tank": "3424811-2",
-   "ship": "MSC Suederoog F",
-   "port": "Kotka Mussalo",
-   "city": "Hämeenlinna",
-   "announced": "2026-12-29T04:00Z",
-   "arrived": "",
-   "due": "2026-12-30T03:59Z",
-   "engine": {
-    "haulier": "Contract",
-    "time": "2026-12-29T10:00Z"
    },
    "rule": {
     "haulier": "Contract",
@@ -329,6 +295,40 @@
    "rule": {
     "haulier": "Own truck",
     "time": "2026-12-30T13:00Z"
+   }
+  },
+  {
+   "tank": "3424811-1",
+   "ship": "MSC Suederoog F",
+   "port": "Kotka Mussalo",
+   "city": "Kouvola",
+   "announced": "2026-12-30T10:00Z",
+   "arrived": "",
+   "due": "2026-12-30T16:30Z",
+   "engine": {
+    "haulier": "Contract",
+    "time": "2026-12-30T14:00Z"
+   },
+   "rule": {
+    "haulier": "Contract",
+    "time": "2026-12-30T19:00Z"
+   }
+  },
+  {
+   "tank": "3424811-2",
+   "ship": "MSC Suederoog F",
+   "port": "Kotka Mussalo",
+   "city": "Hämeenlinna",
+   "announced": "2026-12-30T10:00Z",
+   "arrived": "",
+   "due": "2026-12-30T03:59Z",
+   "engine": {
+    "haulier": "Contract",
+    "time": "2026-12-30T13:00Z"
+   },
+   "rule": {
+    "haulier": "Contract",
+    "time": "2026-12-30T19:00Z"
    }
   },
   {
