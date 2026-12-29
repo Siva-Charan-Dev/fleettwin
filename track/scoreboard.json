@@ -1,7 +1,7 @@
 {
  "started": "2026-12-27T13:36Z",
- "updated": "2026-12-29T06:01Z",
- "runs": 46,
+ "updated": "2026-12-29T07:01Z",
+ "runs": 47,
  "missed_hours": 2,
  "cancelled": 0,
  "versions": 1,
@@ -162,6 +162,23 @@
    }
   },
   {
+   "tank": "3425149-1",
+   "ship": "Sonderborg",
+   "port": "Kotka Mussalo",
+   "city": "Espoo",
+   "announced": "2026-12-29T21:00Z",
+   "arrived": "",
+   "due": "2026-12-31T03:40Z",
+   "engine": {
+    "haulier": "Own truck",
+    "time": "2026-12-31T00:00Z"
+   },
+   "rule": {
+    "haulier": "Own truck",
+    "time": "2026-12-30T06:00Z"
+   }
+  },
+  {
    "tank": "3425380-1",
    "ship": "Elbwind",
    "port": "Helsinki Vuosaari",
@@ -277,23 +294,6 @@
    },
    "rule": {
     "haulier": "Regional",
-    "time": "2026-12-30T13:00Z"
-   }
-  },
-  {
-   "tank": "3425149-1",
-   "ship": "Sonderborg",
-   "port": "Kotka Mussalo",
-   "city": "Espoo",
-   "announced": "2026-12-30T04:00Z",
-   "arrived": "",
-   "due": "2026-12-31T03:40Z",
-   "engine": {
-    "haulier": "Own truck",
-    "time": "2026-12-31T00:00Z"
-   },
-   "rule": {
-    "haulier": "Own truck",
     "time": "2026-12-30T13:00Z"
    }
   },
