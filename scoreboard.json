@@ -1,24 +1,24 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-29T18:01Z",
- "runs": 54,
+ "updated": "2026-12-29T19:01Z",
+ "runs": 55,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-29T18:01Z",
-   "arrivals": 48,
-   "in_range": 0.146,
-   "loss_announced": 158.8,
-   "loss_forecast": 137.0,
-   "median_miss": 175,
+   "last": "2026-12-29T19:01Z",
+   "arrivals": 49,
+   "in_range": 0.163,
+   "loss_announced": 156.3,
+   "loss_forecast": 134.6,
+   "median_miss": 170,
    "change": null,
    "local": {
-    "arrivals": 0,
+    "arrivals": 1,
     "starts_after": 30,
-    "in_range": null,
-    "loss": null,
-    "loss_forecast": null,
+    "in_range": 1.0,
+    "loss": 31.2,
+    "loss_forecast": 18.3,
     "change": null
    },
    "dropped": {
@@ -26,14 +26,8 @@
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 73,
+   "on_the_way": 76,
    "next": [
-    {
-     "ship": "NORDIC SUND",
-     "announced": "2026-12-29T19:01Z",
-     "low": "2026-12-29T18:35Z",
-     "high": "2026-12-29T20:16Z"
-    },
     {
      "ship": "VOLHARDING 1",
      "announced": "2026-12-29T19:23Z",
@@ -75,9 +69,23 @@
      "announced": "2026-12-29T22:00Z",
      "low": "2026-12-29T21:25Z",
      "high": "2026-12-29T23:27Z"
+    },
+    {
+     "ship": "GREEN MOUNTAIN",
+     "announced": "2026-12-29T22:00Z",
+     "low": "2026-12-29T21:25Z",
+     "high": "2026-12-29T23:27Z"
     }
    ],
    "latest": [
+    {
+     "ship": "SONGA TRITON",
+     "arrived": "2026-12-29T17:14Z",
+     "announced": "2026-12-29T16:00Z",
+     "p10": "2026-12-29T15:25Z",
+     "p90": "2026-12-29T17:27Z",
+     "in_range": "1"
+    },
     {
      "ship": "REINOD  14",
      "arrived": "2026-12-29T13:32Z",
@@ -133,31 +141,23 @@
      "p10": "2026-12-28T22:10Z",
      "p90": "2026-12-29T02:21Z",
      "in_range": "0"
-    },
-    {
-     "ship": "STENA FORETELLER",
-     "arrived": "2026-12-29T08:34Z",
-     "announced": "2026-12-29T07:15Z",
-     "p10": "2026-12-29T06:10Z",
-     "p90": "2026-12-29T09:15Z",
-     "in_range": "1"
     }
    ]
   },
   "Singapore": {
-   "last": "2026-12-29T18:01Z",
-   "arrivals": 72,
-   "in_range": 0.194,
-   "loss_announced": 112.1,
-   "loss_forecast": 94.0,
-   "median_miss": 131,
+   "last": "2026-12-29T19:01Z",
+   "arrivals": 73,
+   "in_range": 0.205,
+   "loss_announced": 111.1,
+   "loss_forecast": 93.0,
+   "median_miss": 127,
    "change": null,
    "local": {
-    "arrivals": 11,
+    "arrivals": 12,
     "starts_after": 30,
-    "in_range": 0.818,
-    "loss": 65.9,
-    "loss_forecast": 80.7,
+    "in_range": 0.833,
+    "loss": 62.4,
+    "loss_forecast": 75.5,
     "change": null
    },
    "dropped": {
@@ -165,58 +165,66 @@
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 183,
+   "on_the_way": 189,
    "next": [
-    {
-     "ship": "SVENJA",
-     "announced": "2026-12-29T18:30Z",
-     "low": "2026-12-29T17:40Z",
-     "high": "2026-12-29T20:20Z"
-    },
-    {
-     "ship": "VSC POLLUX",
-     "announced": "2026-12-29T18:45Z",
-     "low": "2026-12-29T18:19Z",
-     "high": "2026-12-29T20:00Z"
-    },
-    {
-     "ship": "XIN HONG BAO SHI",
-     "announced": "2026-12-29T19:00Z",
-     "low": "2026-12-29T17:55Z",
-     "high": "2026-12-29T21:00Z"
-    },
-    {
-     "ship": "KOTA RANCAK",
-     "announced": "2026-12-29T19:00Z",
-     "low": "2026-12-29T18:10Z",
-     "high": "2026-12-29T20:50Z"
-    },
-    {
-     "ship": "KMTC HOCHIMINH",
-     "announced": "2026-12-29T19:00Z",
-     "low": "2026-12-29T18:34Z",
-     "high": "2026-12-29T20:15Z"
-    },
-    {
-     "ship": "EVER OBEY",
-     "announced": "2026-12-29T19:00Z",
-     "low": "2026-12-29T18:25Z",
-     "high": "2026-12-29T20:27Z"
-    },
-    {
-     "ship": "CAPE PROGRESS I",
-     "announced": "2026-12-29T19:00Z",
-     "low": "2026-12-29T18:34Z",
-     "high": "2026-12-29T20:15Z"
-    },
     {
      "ship": "KIRAN AFRICA",
      "announced": "2026-12-29T19:15Z",
      "low": "2026-12-29T17:25Z",
      "high": "2026-12-29T21:36Z"
+    },
+    {
+     "ship": "ELEONORA MAERSK",
+     "announced": "2026-12-29T19:30Z",
+     "low": "2026-12-29T18:40Z",
+     "high": "2026-12-29T21:20Z"
+    },
+    {
+     "ship": "BITUMEN HIKARI",
+     "announced": "2026-12-29T19:45Z",
+     "low": "2026-12-29T18:55Z",
+     "high": "2026-12-29T21:36Z"
+    },
+    {
+     "ship": "GENCO TIGER",
+     "announced": "2026-12-29T20:00Z",
+     "low": "2026-12-29T18:55Z",
+     "high": "2026-12-29T22:00Z"
+    },
+    {
+     "ship": "WAN HAI 355",
+     "announced": "2026-12-29T20:00Z",
+     "low": "2026-12-29T19:10Z",
+     "high": "2026-12-29T21:50Z"
+    },
+    {
+     "ship": "CMA CGM KRYPTON",
+     "announced": "2026-12-29T20:15Z",
+     "low": "2026-12-29T19:49Z",
+     "high": "2026-12-29T21:30Z"
+    },
+    {
+     "ship": "BALTIC",
+     "announced": "2026-12-29T20:30Z",
+     "low": "2026-12-29T19:55Z",
+     "high": "2026-12-29T21:57Z"
+    },
+    {
+     "ship": "GAS ROSEA",
+     "announced": "2026-12-29T20:30Z",
+     "low": "2026-12-29T19:55Z",
+     "high": "2026-12-29T21:57Z"
     }
    ],
    "latest": [
+    {
+     "ship": "EAGLE ASIA 10",
+     "arrived": "2026-12-29T13:16Z",
+     "announced": "2026-12-29T12:00Z",
+     "p10": "2026-12-29T11:10Z",
+     "p90": "2026-12-29T13:50Z",
+     "in_range": "1"
+    },
     {
      "ship": "WIDE INDIA",
      "arrived": "2026-12-29T11:31Z",
@@ -271,14 +279,6 @@
      "announced": "2026-12-29T07:00Z",
      "p10": "2026-12-29T06:10Z",
      "p90": "2026-12-29T08:50Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "MSC FAIRFIELD",
-     "arrived": "2026-12-29T07:32Z",
-     "announced": "2026-12-29T06:00Z",
-     "p10": "2026-12-29T05:25Z",
-     "p90": "2026-12-29T07:27Z",
      "in_range": "0"
     }
    ]
