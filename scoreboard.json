@@ -1,16 +1,16 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-28T23:02Z",
- "runs": 33,
+ "updated": "2026-12-29T00:02Z",
+ "runs": 34,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-28T23:02Z",
-   "arrivals": 23,
-   "in_range": 0.13,
-   "loss_announced": 93.6,
-   "loss_forecast": 72.5,
+   "last": "2026-12-29T00:02Z",
+   "arrivals": 25,
+   "in_range": 0.12,
+   "loss_announced": 91.4,
+   "loss_forecast": 70.5,
    "median_miss": 150,
    "change": null,
    "local": {
@@ -26,20 +26,8 @@
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 66,
+   "on_the_way": 67,
    "next": [
-    {
-     "ship": "AL SAFAT",
-     "announced": "2026-12-28T23:30Z",
-     "low": "2026-12-28T22:25Z",
-     "high": "2026-12-29T01:30Z"
-    },
-    {
-     "ship": "EMEK-S",
-     "announced": "2026-12-29T00:00Z",
-     "low": "2026-12-28T22:10Z",
-     "high": "2026-12-29T02:21Z"
-    },
     {
      "ship": "SAMSKIP KVITNOS",
      "announced": "2026-12-29T00:30Z",
@@ -65,6 +53,12 @@
      "high": "2026-12-29T05:00Z"
     },
     {
+     "ship": "DARMIK",
+     "announced": "2026-12-29T03:00Z",
+     "low": "2026-12-29T02:34Z",
+     "high": "2026-12-29T04:15Z"
+    },
+    {
      "ship": "BRENTHOLMEN",
      "announced": "2026-12-29T04:00Z",
      "low": "2026-12-29T02:55Z",
@@ -75,9 +69,31 @@
      "announced": "2026-12-29T05:00Z",
      "low": "2026-12-29T03:55Z",
      "high": "2026-12-29T07:00Z"
+    },
+    {
+     "ship": "SONGA TRITON",
+     "announced": "2026-12-29T05:00Z",
+     "low": "2026-12-29T04:10Z",
+     "high": "2026-12-29T06:50Z"
     }
    ],
    "latest": [
+    {
+     "ship": "COOLWATER",
+     "arrived": "2026-12-28T22:16Z",
+     "announced": "2026-12-28T19:45Z",
+     "p10": "2026-12-28T19:19Z",
+     "p90": "2026-12-28T21:00Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "MAERSK BULAN",
+     "arrived": "2026-12-28T22:05Z",
+     "announced": "2026-12-28T20:15Z",
+     "p10": "2026-12-28T19:49Z",
+     "p90": "2026-12-28T21:30Z",
+     "in_range": "0"
+    },
     {
      "ship": "RLO MERCHANT",
      "arrived": "2026-12-28T20:35Z",
@@ -125,31 +141,15 @@
      "p10": "2026-12-28T04:10Z",
      "p90": "2026-12-28T06:50Z",
      "in_range": "0"
-    },
-    {
-     "ship": "FRI PORSGRUNN",
-     "arrived": "2026-12-28T15:11Z",
-     "announced": "2026-12-28T07:00Z",
-     "p10": "2026-12-28T06:10Z",
-     "p90": "2026-12-28T08:50Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "SEAWAY ALBATROSS",
-     "arrived": "2026-12-28T15:26Z",
-     "announced": "2026-12-28T11:00Z",
-     "p10": "2026-12-28T09:55Z",
-     "p90": "2026-12-28T13:00Z",
-     "in_range": "0"
     }
    ]
   },
   "Singapore": {
-   "last": "2026-12-28T23:02Z",
-   "arrivals": 37,
-   "in_range": 0.243,
-   "loss_announced": 92.8,
-   "loss_forecast": 75.5,
+   "last": "2026-12-29T00:02Z",
+   "arrivals": 39,
+   "in_range": 0.231,
+   "loss_announced": 99.1,
+   "loss_forecast": 81.7,
    "median_miss": 135,
    "change": null,
    "local": {
@@ -161,62 +161,78 @@
     "change": null
    },
    "dropped": {
-    "changed destination": 33,
+    "changed destination": 36,
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 159,
+   "on_the_way": 158,
    "next": [
     {
-     "ship": "SHANG YUAN MEN",
-     "announced": "2026-12-28T23:15Z",
-     "low": "2026-12-28T22:25Z",
-     "high": "2026-12-29T01:06Z"
+     "ship": "EIBE OLDENDORFF",
+     "announced": "2026-12-29T00:15Z",
+     "low": "2026-12-28T23:49Z",
+     "high": "2026-12-29T01:30Z"
     },
     {
-     "ship": "YOUNG HARMONY",
-     "announced": "2026-12-28T23:15Z",
-     "low": "2026-12-28T22:49Z",
-     "high": "2026-12-29T00:30Z"
+     "ship": "ONE REPUTATION",
+     "announced": "2026-12-29T00:30Z",
+     "low": "2026-12-28T23:55Z",
+     "high": "2026-12-29T01:57Z"
     },
     {
-     "ship": "UNI ACCORD",
-     "announced": "2026-12-28T23:30Z",
-     "low": "2026-12-28T23:04Z",
-     "high": "2026-12-29T00:45Z"
+     "ship": "KAVO ALKYON",
+     "announced": "2026-12-29T00:30Z",
+     "low": "2026-12-28T23:55Z",
+     "high": "2026-12-29T01:57Z"
     },
     {
-     "ship": "PISSIOTIS",
-     "announced": "2026-12-28T23:30Z",
-     "low": "2026-12-28T22:55Z",
-     "high": "2026-12-29T00:57Z"
+     "ship": "HLS BLUE SAPPHIRE",
+     "announced": "2026-12-29T00:30Z",
+     "low": "2026-12-28T23:55Z",
+     "high": "2026-12-29T01:57Z"
     },
     {
-     "ship": "SUNNY ROUTE",
-     "announced": "2026-12-29T00:00Z",
-     "low": "2026-12-28T23:10Z",
-     "high": "2026-12-29T01:50Z"
+     "ship": "SUNNY BEYLA",
+     "announced": "2026-12-29T00:30Z",
+     "low": "2026-12-29T00:04Z",
+     "high": "2026-12-29T01:45Z"
     },
     {
-     "ship": "BULK GREECE",
-     "announced": "2026-12-29T00:00Z",
-     "low": "2026-12-28T23:34Z",
-     "high": "2026-12-29T01:15Z"
+     "ship": "USANEE NAREE",
+     "announced": "2026-12-29T00:30Z",
+     "low": "2026-12-29T00:04Z",
+     "high": "2026-12-29T01:45Z"
     },
     {
-     "ship": "ALEXANDRA KPN",
-     "announced": "2026-12-29T00:00Z",
-     "low": "2026-12-28T23:34Z",
-     "high": "2026-12-29T01:15Z"
+     "ship": "DARYA HEERA",
+     "announced": "2026-12-29T00:45Z",
+     "low": "2026-12-29T00:10Z",
+     "high": "2026-12-29T02:12Z"
     },
     {
-     "ship": "DEVBULK BEGUM",
-     "announced": "2026-12-29T00:01Z",
-     "low": "2026-12-28T22:56Z",
-     "high": "2026-12-29T02:01Z"
+     "ship": "GAS UNITED",
+     "announced": "2026-12-29T01:00Z",
+     "low": "2026-12-28T23:55Z",
+     "high": "2026-12-29T03:00Z"
     }
    ],
    "latest": [
+    {
+     "ship": "ELEKTRA",
+     "arrived": "2026-12-28T19:20Z",
+     "announced": "2026-12-28T07:00Z",
+     "p10": "2026-12-28T06:34Z",
+     "p90": "2026-12-28T08:15Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "EVER GLOBE",
+     "arrived": "2026-12-28T19:29Z",
+     "announced": "2026-12-28T17:30Z",
+     "p10": "2026-12-28T17:04Z",
+     "p90": "2026-12-28T18:45Z",
+     "in_range": "0"
+    },
     {
      "ship": "GSL MAREN",
      "arrived": "2026-12-28T18:33Z",
@@ -264,22 +280,6 @@
      "p10": "2026-12-28T14:40Z",
      "p90": "2026-12-28T17:20Z",
      "in_range": "1"
-    },
-    {
-     "ship": "MAERSK SINGAPORE",
-     "arrived": "2026-12-28T16:28Z",
-     "announced": "2026-12-28T13:00Z",
-     "p10": "2026-12-28T12:10Z",
-     "p90": "2026-12-28T14:50Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "ITAL BONNY",
-     "arrived": "2026-12-28T15:47Z",
-     "announced": "2026-12-28T13:30Z",
-     "p10": "2026-12-28T13:04Z",
-     "p90": "2026-12-28T14:45Z",
-     "in_range": "0"
     }
    ]
   }
