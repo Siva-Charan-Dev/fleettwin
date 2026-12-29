@@ -1,17 +1,17 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-29T14:01Z",
- "runs": 50,
+ "updated": "2026-12-29T15:02Z",
+ "runs": 51,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-29T14:01Z",
-   "arrivals": 47,
-   "in_range": 0.149,
-   "loss_announced": 159.9,
-   "loss_forecast": 138.1,
-   "median_miss": 170,
+   "last": "2026-12-29T15:02Z",
+   "arrivals": 48,
+   "in_range": 0.146,
+   "loss_announced": 158.8,
+   "loss_forecast": 137.0,
+   "median_miss": 175,
    "change": null,
    "local": {
     "arrivals": 0,
@@ -26,20 +26,8 @@
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 67,
+   "on_the_way": 69,
    "next": [
-    {
-     "ship": "PLUTO",
-     "announced": "2026-12-29T14:48Z",
-     "low": "2026-12-29T13:58Z",
-     "high": "2026-12-29T16:38Z"
-    },
-    {
-     "ship": "SEFARINA",
-     "announced": "2026-12-29T15:00Z",
-     "low": "2026-12-29T13:55Z",
-     "high": "2026-12-29T17:00Z"
-    },
     {
      "ship": "SONGA TRITON",
      "announced": "2026-12-29T16:00Z",
@@ -59,12 +47,6 @@
      "high": "2026-12-29T18:12Z"
     },
     {
-     "ship": "REINOD  14",
-     "announced": "2026-12-29T17:00Z",
-     "low": "2026-12-29T15:10Z",
-     "high": "2026-12-29T19:21Z"
-    },
-    {
      "ship": "STEN MOSTER",
      "announced": "2026-12-29T18:00Z",
      "low": "2026-12-29T17:25Z",
@@ -75,9 +57,35 @@
      "announced": "2026-12-29T20:00Z",
      "low": "2026-12-29T19:10Z",
      "high": "2026-12-29T21:50Z"
+    },
+    {
+     "ship": "MARILIE",
+     "announced": "2026-12-29T20:00Z",
+     "low": "2026-12-29T18:55Z",
+     "high": "2026-12-29T22:00Z"
+    },
+    {
+     "ship": "JOHANN ESSBERGER",
+     "announced": "2026-12-29T21:00Z",
+     "low": "2026-12-29T20:10Z",
+     "high": "2026-12-29T22:50Z"
+    },
+    {
+     "ship": "SAMSKIP INNOVATOR",
+     "announced": "2026-12-29T21:00Z",
+     "low": "2026-12-29T19:55Z",
+     "high": "2026-12-29T23:00Z"
     }
    ],
    "latest": [
+    {
+     "ship": "REINOD  14",
+     "arrived": "2026-12-29T13:32Z",
+     "announced": "2026-12-29T17:00Z",
+     "p10": "2026-12-29T15:10Z",
+     "p90": "2026-12-29T19:21Z",
+     "in_range": "0"
+    },
     {
      "ship": "VIKSTRAUM",
      "arrived": "2026-12-29T12:36Z",
@@ -133,70 +141,32 @@
      "p10": "2026-12-29T06:10Z",
      "p90": "2026-12-29T09:15Z",
      "in_range": "1"
-    },
-    {
-     "ship": "SEA DESTINY",
-     "arrived": "2026-12-29T07:37Z",
-     "announced": "2026-12-29T05:30Z",
-     "p10": "2026-12-29T05:04Z",
-     "p90": "2026-12-29T06:45Z",
-     "in_range": "0"
     }
    ]
   },
   "Singapore": {
-   "last": "2026-12-29T14:01Z",
-   "arrivals": 70,
-   "in_range": 0.186,
-   "loss_announced": 114.0,
-   "loss_forecast": 95.9,
+   "last": "2026-12-29T15:02Z",
+   "arrivals": 71,
+   "in_range": 0.197,
+   "loss_announced": 112.8,
+   "loss_forecast": 94.7,
    "median_miss": 131,
    "change": null,
    "local": {
-    "arrivals": 9,
+    "arrivals": 10,
     "starts_after": 30,
-    "in_range": 0.778,
-    "loss": 75.8,
-    "loss_forecast": 92.3,
+    "in_range": 0.8,
+    "loss": 70.8,
+    "loss_forecast": 84.5,
     "change": null
    },
    "dropped": {
-    "changed destination": 92,
+    "changed destination": 94,
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 173,
+   "on_the_way": 176,
    "next": [
-    {
-     "ship": "DDELPHINUS 12",
-     "announced": "2026-12-29T14:30Z",
-     "low": "2026-12-29T13:40Z",
-     "high": "2026-12-29T16:20Z"
-    },
-    {
-     "ship": "UNI PHOENIX",
-     "announced": "2026-12-29T15:00Z",
-     "low": "2026-12-29T13:55Z",
-     "high": "2026-12-29T17:00Z"
-    },
-    {
-     "ship": "ARCHANGELOS MICHAEL",
-     "announced": "2026-12-29T15:00Z",
-     "low": "2026-12-29T14:10Z",
-     "high": "2026-12-29T16:50Z"
-    },
-    {
-     "ship": "SILK JAKARTA",
-     "announced": "2026-12-29T15:00Z",
-     "low": "2026-12-29T14:25Z",
-     "high": "2026-12-29T16:27Z"
-    },
-    {
-     "ship": "MSC ARIA III",
-     "announced": "2026-12-29T15:00Z",
-     "low": "2026-12-29T14:34Z",
-     "high": "2026-12-29T16:15Z"
-    },
     {
      "ship": "YM HAWK",
      "announced": "2026-12-29T15:30Z",
@@ -214,9 +184,47 @@
      "announced": "2026-12-29T16:00Z",
      "low": "2026-12-29T15:25Z",
      "high": "2026-12-29T17:27Z"
+    },
+    {
+     "ship": "BANGKOK",
+     "announced": "2026-12-29T16:00Z",
+     "low": "2026-12-29T15:10Z",
+     "high": "2026-12-29T17:50Z"
+    },
+    {
+     "ship": "SMF IXORA",
+     "announced": "2026-12-29T16:00Z",
+     "low": "2026-12-29T15:10Z",
+     "high": "2026-12-29T17:50Z"
+    },
+    {
+     "ship": "MSC BREMERHAVEN V",
+     "announced": "2026-12-29T16:00Z",
+     "low": "2026-12-29T15:25Z",
+     "high": "2026-12-29T17:27Z"
+    },
+    {
+     "ship": "OOCL HAMBURG",
+     "announced": "2026-12-29T16:15Z",
+     "low": "2026-12-29T15:40Z",
+     "high": "2026-12-29T17:42Z"
+    },
+    {
+     "ship": "AURORA",
+     "announced": "2026-12-29T16:30Z",
+     "low": "2026-12-29T15:25Z",
+     "high": "2026-12-29T18:30Z"
     }
    ],
    "latest": [
+    {
+     "ship": "ANDROMEDA SPIRIT",
+     "arrived": "2026-12-29T10:59Z",
+     "announced": "2026-12-29T10:00Z",
+     "p10": "2026-12-29T09:34Z",
+     "p90": "2026-12-29T11:15Z",
+     "in_range": "1"
+    },
     {
      "ship": "MAERSK VALLVIK",
      "arrived": "2026-12-29T09:29Z",
@@ -271,14 +279,6 @@
      "announced": "2026-12-29T14:00Z",
      "p10": "2026-12-29T13:10Z",
      "p90": "2026-12-29T15:50Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "OOCL LE HAVRE",
-     "arrived": "2026-12-29T05:57Z",
-     "announced": "2026-12-29T04:00Z",
-     "p10": "2026-12-29T03:34Z",
-     "p90": "2026-12-29T05:15Z",
      "in_range": "0"
     }
    ]
