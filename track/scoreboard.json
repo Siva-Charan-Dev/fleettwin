@@ -1,7 +1,7 @@
 {
  "started": "2026-12-27T13:36Z",
- "updated": "2026-12-29T16:01Z",
- "runs": 57,
+ "updated": "2026-12-29T17:01Z",
+ "runs": 58,
  "missed_hours": 2,
  "cancelled": 0,
  "versions": 1,
@@ -31,7 +31,7 @@
    "port": "Kotka Mussalo",
    "city": "Oulu",
    "announced": "2026-12-29T16:30Z",
-   "arrived": "",
+   "arrived": "2026-12-29T17:00Z",
    "due": "2026-12-31T01:57Z",
    "engine": {
     "haulier": "Own truck",
@@ -48,7 +48,7 @@
    "port": "Kotka Mussalo",
    "city": "Oulu",
    "announced": "2026-12-29T16:30Z",
-   "arrived": "",
+   "arrived": "2026-12-29T17:00Z",
    "due": "2026-12-30T22:58Z",
    "engine": {
     "haulier": "Own truck",
@@ -65,7 +65,7 @@
    "port": "Kotka Mussalo",
    "city": "Vaasa",
    "announced": "2026-12-29T16:30Z",
-   "arrived": "",
+   "arrived": "2026-12-29T17:00Z",
    "due": "2026-12-31T02:05Z",
    "engine": {
     "haulier": "Contract",
