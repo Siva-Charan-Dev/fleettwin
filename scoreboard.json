@@ -1,16 +1,16 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-29T07:02Z",
- "runs": 42,
+ "updated": "2026-12-29T08:01Z",
+ "runs": 43,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-29T07:02Z",
-   "arrivals": 37,
-   "in_range": 0.135,
-   "loss_announced": 130.8,
-   "loss_forecast": 109.1,
+   "last": "2026-12-29T08:01Z",
+   "arrivals": 38,
+   "in_range": 0.158,
+   "loss_announced": 127.4,
+   "loss_forecast": 106.4,
    "median_miss": 151,
    "change": null,
    "local": {
@@ -28,18 +28,6 @@
    },
    "on_the_way": 66,
    "next": [
-    {
-     "ship": "STENA FORETELLER",
-     "announced": "2026-12-29T07:15Z",
-     "low": "2026-12-29T06:10Z",
-     "high": "2026-12-29T09:15Z"
-    },
-    {
-     "ship": "BERNSTEIN",
-     "announced": "2026-12-29T08:00Z",
-     "low": "2026-12-29T06:55Z",
-     "high": "2026-12-29T10:00Z"
-    },
     {
      "ship": "MSC LE HAVRE",
      "announced": "2026-12-29T09:00Z",
@@ -75,9 +63,29 @@
      "announced": "2026-12-29T12:00Z",
      "low": "2026-12-29T10:55Z",
      "high": "2026-12-29T14:00Z"
+    },
+    {
+     "ship": "SONGA TRITON",
+     "announced": "2026-12-29T12:00Z",
+     "low": "2026-12-29T11:25Z",
+     "high": "2026-12-29T13:27Z"
+    },
+    {
+     "ship": "SEYCHELLES PATRIOT",
+     "announced": "2026-12-29T12:00Z",
+     "low": "2026-12-29T10:55Z",
+     "high": "2026-12-29T14:00Z"
     }
    ],
    "latest": [
+    {
+     "ship": "MAXINE",
+     "arrived": "2026-12-29T06:07Z",
+     "announced": "2026-12-29T06:00Z",
+     "p10": "2026-12-29T05:10Z",
+     "p90": "2026-12-29T07:50Z",
+     "in_range": "1"
+    },
     {
      "ship": "SAMSKIP SKAFTAFELL",
      "arrived": "2026-12-29T04:55Z",
@@ -133,90 +141,98 @@
      "p10": "2026-12-28T23:40Z",
      "p90": "2026-12-29T02:20Z",
      "in_range": "1"
-    },
-    {
-     "ship": "AL SAFAT",
-     "arrived": "2026-12-29T01:32Z",
-     "announced": "2026-12-28T23:30Z",
-     "p10": "2026-12-28T22:25Z",
-     "p90": "2026-12-29T01:30Z",
-     "in_range": "0"
     }
    ]
   },
   "Singapore": {
-   "last": "2026-12-29T07:02Z",
-   "arrivals": 53,
-   "in_range": 0.208,
+   "last": "2026-12-29T08:01Z",
+   "arrivals": 55,
+   "in_range": 0.2,
    "loss_announced": 102.7,
-   "loss_forecast": 84.5,
+   "loss_forecast": 84.4,
    "median_miss": 137,
    "change": null,
    "local": {
-    "arrivals": 0,
+    "arrivals": 1,
     "starts_after": 30,
-    "in_range": null,
-    "loss": null,
-    "loss_forecast": null,
+    "in_range": 1.0,
+    "loss": 17.8,
+    "loss_forecast": 37.1,
     "change": null
    },
    "dropped": {
-    "changed destination": 60,
+    "changed destination": 64,
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 171,
+   "on_the_way": 169,
    "next": [
-    {
-     "ship": "MINERAL KWANGYANG",
-     "announced": "2026-12-29T07:15Z",
-     "low": "2026-12-29T06:49Z",
-     "high": "2026-12-29T08:30Z"
-    },
-    {
-     "ship": "GHAT",
-     "announced": "2026-12-29T07:30Z",
-     "low": "2026-12-29T07:04Z",
-     "high": "2026-12-29T08:45Z"
-    },
-    {
-     "ship": "MAERSK VALLVIK",
-     "announced": "2026-12-29T07:45Z",
-     "low": "2026-12-29T07:10Z",
-     "high": "2026-12-29T09:12Z"
-    },
-    {
-     "ship": "CANOPUS",
-     "announced": "2026-12-29T08:00Z",
-     "low": "2026-12-29T06:55Z",
-     "high": "2026-12-29T10:00Z"
-    },
-    {
-     "ship": "LONG PEACE",
-     "announced": "2026-12-29T08:00Z",
-     "low": "2026-12-29T07:34Z",
-     "high": "2026-12-29T09:15Z"
-    },
-    {
-     "ship": "OCEAN PRINCESS",
-     "announced": "2026-12-29T08:00Z",
-     "low": "2026-12-29T07:34Z",
-     "high": "2026-12-29T09:15Z"
-    },
-    {
-     "ship": "MAETIGA",
-     "announced": "2026-12-29T08:00Z",
-     "low": "2026-12-29T07:34Z",
-     "high": "2026-12-29T09:15Z"
-    },
     {
      "ship": "BERGE ODEL",
      "announced": "2026-12-29T08:45Z",
      "low": "2026-12-29T08:19Z",
      "high": "2026-12-29T10:00Z"
+    },
+    {
+     "ship": "LONDRA",
+     "announced": "2026-12-29T09:00Z",
+     "low": "2026-12-29T08:34Z",
+     "high": "2026-12-29T10:15Z"
+    },
+    {
+     "ship": "WIDE INDIA",
+     "announced": "2026-12-29T09:30Z",
+     "low": "2026-12-29T09:04Z",
+     "high": "2026-12-29T10:45Z"
+    },
+    {
+     "ship": "CHINA ACE",
+     "announced": "2026-12-29T09:45Z",
+     "low": "2026-12-29T09:19Z",
+     "high": "2026-12-29T11:00Z"
+    },
+    {
+     "ship": "GUO HENG AN HANG",
+     "announced": "2026-12-29T10:00Z",
+     "low": "2026-12-29T08:55Z",
+     "high": "2026-12-29T12:00Z"
+    },
+    {
+     "ship": "SEA ELLA",
+     "announced": "2026-12-29T10:00Z",
+     "low": "2026-12-29T09:10Z",
+     "high": "2026-12-29T11:50Z"
+    },
+    {
+     "ship": "IMARI",
+     "announced": "2026-12-29T10:00Z",
+     "low": "2026-12-29T09:34Z",
+     "high": "2026-12-29T11:15Z"
+    },
+    {
+     "ship": "ANDROMEDA SPIRIT",
+     "announced": "2026-12-29T10:00Z",
+     "low": "2026-12-29T09:34Z",
+     "high": "2026-12-29T11:15Z"
     }
    ],
    "latest": [
+    {
+     "ship": "USANEE NAREE",
+     "arrived": "2026-12-29T02:20Z",
+     "announced": "2026-12-29T00:30Z",
+     "p10": "2026-12-29T00:04Z",
+     "p90": "2026-12-29T01:45Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "MSC LETIZIA",
+     "arrived": "2026-12-29T00:33Z",
+     "announced": "2026-12-28T19:30Z",
+     "p10": "2026-12-28T18:55Z",
+     "p90": "2026-12-28T20:57Z",
+     "in_range": "0"
+    },
     {
      "ship": "KAVO ALKYON",
      "arrived": "2026-12-29T02:15Z",
@@ -263,22 +279,6 @@
      "announced": "2026-12-28T23:00Z",
      "p10": "2026-12-28T22:25Z",
      "p90": "2026-12-29T00:27Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "HMM JAKARTA",
-     "arrived": "2026-12-29T00:03Z",
-     "announced": "2026-12-28T21:00Z",
-     "p10": "2026-12-28T20:10Z",
-     "p90": "2026-12-28T22:50Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "DERBY D",
-     "arrived": "2026-12-29T02:14Z",
-     "announced": "2026-12-28T21:30Z",
-     "p10": "2026-12-28T21:04Z",
-     "p90": "2026-12-28T22:45Z",
      "in_range": "0"
     }
    ]
