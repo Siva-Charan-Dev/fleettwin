@@ -1,7 +1,7 @@
 {
  "started": "2026-12-27T13:36Z",
- "updated": "2026-12-29T01:01Z",
- "runs": 40,
+ "updated": "2026-12-29T02:01Z",
+ "runs": 41,
  "missed_hours": 2,
  "cancelled": 0,
  "versions": 1,
@@ -86,7 +86,7 @@
    "due": "2026-12-31T01:57Z",
    "engine": {
     "haulier": "Own truck",
-    "time": "2026-12-29T10:00Z"
+    "time": "2026-12-29T11:00Z"
    },
    "rule": {
     "haulier": "Own truck",
@@ -133,7 +133,7 @@
    "port": "Helsinki Vuosaari",
    "city": "Lahti",
    "announced": "2026-12-29T04:15Z",
-   "arrived": "",
+   "arrived": "2026-12-29T02:00Z",
    "due": "2026-12-30T07:16Z",
    "engine": {
     "haulier": "Own truck",
