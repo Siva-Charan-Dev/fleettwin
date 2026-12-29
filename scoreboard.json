@@ -1,17 +1,17 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-29T01:01Z",
- "runs": 35,
+ "updated": "2026-12-29T02:02Z",
+ "runs": 36,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-29T01:01Z",
-   "arrivals": 27,
-   "in_range": 0.111,
-   "loss_announced": 90.5,
-   "loss_forecast": 69.3,
-   "median_miss": 150,
+   "last": "2026-12-29T02:02Z",
+   "arrivals": 28,
+   "in_range": 0.107,
+   "loss_announced": 106.9,
+   "loss_forecast": 85.5,
+   "median_miss": 151,
    "change": null,
    "local": {
     "arrivals": 0,
@@ -28,12 +28,6 @@
    },
    "on_the_way": 66,
    "next": [
-    {
-     "ship": "SAMSKIP SKAFTAFELL",
-     "announced": "2026-12-29T02:00Z",
-     "low": "2026-12-29T00:55Z",
-     "high": "2026-12-29T04:00Z"
-    },
     {
      "ship": "AQUARIUS",
      "announced": "2026-12-29T03:00Z",
@@ -75,9 +69,23 @@
      "announced": "2026-12-29T05:30Z",
      "low": "2026-12-29T04:25Z",
      "high": "2026-12-29T07:30Z"
+    },
+    {
+     "ship": "LOULOULIGHT II",
+     "announced": "2026-12-29T06:00Z",
+     "low": "2026-12-29T05:10Z",
+     "high": "2026-12-29T07:50Z"
     }
    ],
    "latest": [
+    {
+     "ship": "RIVERSIDE",
+     "arrived": "2026-12-29T00:18Z",
+     "announced": "2026-12-28T06:00Z",
+     "p10": "2026-12-28T05:10Z",
+     "p90": "2026-12-28T07:50Z",
+     "in_range": "0"
+    },
     {
      "ship": "MH GLADIATOR",
      "arrived": "2026-12-28T23:12Z",
@@ -133,19 +141,11 @@
      "p10": "2026-12-28T14:55Z",
      "p90": "2026-12-28T18:00Z",
      "in_range": "0"
-    },
-    {
-     "ship": "MYKINES",
-     "arrived": "2026-12-28T17:48Z",
-     "announced": "2026-12-28T16:00Z",
-     "p10": "2026-12-28T15:34Z",
-     "p90": "2026-12-28T17:15Z",
-     "in_range": "0"
     }
    ]
   },
   "Singapore": {
-   "last": "2026-12-29T01:01Z",
+   "last": "2026-12-29T02:02Z",
    "arrivals": 40,
    "in_range": 0.25,
    "loss_announced": 97.5,
@@ -161,59 +161,59 @@
     "change": null
    },
    "dropped": {
-    "changed destination": 39,
+    "changed destination": 41,
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 163,
+   "on_the_way": 169,
    "next": [
     {
-     "ship": "NEW HORIZON",
-     "announced": "2026-12-29T01:30Z",
-     "low": "2026-12-29T01:04Z",
-     "high": "2026-12-29T02:45Z"
+     "ship": "KOTA DUTA",
+     "announced": "2026-12-29T02:30Z",
+     "low": "2026-12-29T01:25Z",
+     "high": "2026-12-29T04:30Z"
     },
     {
-     "ship": "XIN YI HAI 16",
-     "announced": "2026-12-29T01:30Z",
-     "low": "2026-12-29T01:04Z",
-     "high": "2026-12-29T02:45Z"
+     "ship": "LONDON VOYAGER",
+     "announced": "2026-12-29T02:30Z",
+     "low": "2026-12-29T02:04Z",
+     "high": "2026-12-29T03:45Z"
     },
     {
-     "ship": "PENINSULA XIII",
-     "announced": "2026-12-29T01:45Z",
-     "low": "2026-12-29T00:55Z",
-     "high": "2026-12-29T03:36Z"
+     "ship": "XIN HUI YANG",
+     "announced": "2026-12-29T02:30Z",
+     "low": "2026-12-29T02:04Z",
+     "high": "2026-12-29T03:45Z"
     },
     {
-     "ship": "UNION GROW",
-     "announced": "2026-12-29T02:00Z",
-     "low": "2026-12-29T00:55Z",
-     "high": "2026-12-29T04:00Z"
+     "ship": "RABIGH SUNSHINE",
+     "announced": "2026-12-29T02:45Z",
+     "low": "2026-12-29T01:55Z",
+     "high": "2026-12-29T04:36Z"
     },
     {
-     "ship": "SERENE OCEAN",
-     "announced": "2026-12-29T02:00Z",
-     "low": "2026-12-29T00:55Z",
-     "high": "2026-12-29T04:00Z"
+     "ship": "GREAT JIN",
+     "announced": "2026-12-29T03:00Z",
+     "low": "2026-12-29T01:55Z",
+     "high": "2026-12-29T05:00Z"
     },
     {
-     "ship": "HUA DA 609",
-     "announced": "2026-12-29T02:00Z",
-     "low": "2026-12-29T00:55Z",
-     "high": "2026-12-29T04:00Z"
+     "ship": "CMA CGM KINABALU",
+     "announced": "2026-12-29T03:00Z",
+     "low": "2026-12-29T02:10Z",
+     "high": "2026-12-29T04:50Z"
     },
     {
-     "ship": "MSC VIOLA",
-     "announced": "2026-12-29T02:00Z",
-     "low": "2026-12-29T01:10Z",
-     "high": "2026-12-29T03:50Z"
+     "ship": "ANGELIA",
+     "announced": "2026-12-29T03:00Z",
+     "low": "2026-12-29T02:34Z",
+     "high": "2026-12-29T04:15Z"
     },
     {
-     "ship": "TOKI MARU",
-     "announced": "2026-12-29T02:00Z",
-     "low": "2026-12-29T01:34Z",
-     "high": "2026-12-29T03:15Z"
+     "ship": "DUHAIL",
+     "announced": "2026-12-29T03:00Z",
+     "low": "2026-12-29T02:34Z",
+     "high": "2026-12-29T04:15Z"
     }
    ],
    "latest": [
