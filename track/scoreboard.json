@@ -1,66 +1,30 @@
 {
  "started": "2026-12-27T13:36Z",
- "updated": "2026-12-29T13:01Z",
- "runs": 54,
+ "updated": "2026-12-29T14:01Z",
+ "runs": 55,
  "missed_hours": 2,
  "cancelled": 0,
  "versions": 1,
- "tanks": 5,
- "ships": 2,
- "by_position": 5,
+ "tanks": 7,
+ "ships": 4,
+ "by_position": 7,
  "engine_cheaper": 3,
- "same": 2,
+ "same": 4,
  "rule_cheaper": 0,
  "change": null,
  "planners": {
   "engine": {
-   "cost": 338.0,
+   "cost": 327.0,
    "late": 0.0,
-   "bookings": 1.4
+   "bookings": 1.43
   },
   "rule": {
-   "cost": 379.6,
+   "cost": 356.7,
    "late": 0.0,
-   "bookings": 1.4
+   "bookings": 1.29
   }
  },
  "open": [
-  {
-   "tank": "3425328-1",
-   "ship": "Samskip Express",
-   "port": "Helsinki Vuosaari",
-   "city": "Lahti",
-   "announced": "2026-12-29T04:15Z",
-   "arrived": "2026-12-29T02:00Z",
-   "due": "2026-12-30T07:16Z",
-   "engine": {
-    "haulier": "Own truck",
-    "time": "2026-12-29T11:00Z",
-    "collected": true
-   },
-   "rule": {
-    "haulier": "Own truck",
-    "time": "2026-12-29T14:00Z"
-   }
-  },
-  {
-   "tank": "3425351-1",
-   "ship": "South",
-   "port": "Rauma",
-   "city": "Espoo",
-   "announced": "2026-12-29T05:00Z",
-   "arrived": "2026-12-29T05:00Z",
-   "due": "2026-12-30T01:21Z",
-   "engine": {
-    "haulier": "Own truck",
-    "time": "2026-12-29T12:00Z",
-    "collected": true
-   },
-   "rule": {
-    "haulier": "Own truck",
-    "time": "2026-12-29T14:00Z"
-   }
-  },
   {
    "tank": "3425381-1",
    "ship": "Expert",
@@ -318,6 +282,34 @@
   }
  ],
  "latest": [
+  {
+   "tank": "3425351-1",
+   "ship": "South",
+   "city": "Espoo",
+   "arrival": "2026-12-29T05:00Z",
+   "engine": {
+    "haulier": "Own truck",
+    "cost": 373.0
+   },
+   "rule": {
+    "haulier": "Own truck",
+    "cost": 373.0
+   }
+  },
+  {
+   "tank": "3425328-1",
+   "ship": "Samskip Express",
+   "city": "Lahti",
+   "arrival": "2026-12-29T02:00Z",
+   "engine": {
+    "haulier": "Own truck",
+    "cost": 226.0
+   },
+   "rule": {
+    "haulier": "Own truck",
+    "cost": 226.0
+   }
+  },
   {
    "tank": "3425138-2",
    "ship": "Eco Khamsin",
