@@ -1,7 +1,7 @@
 {
  "started": "2026-12-27T13:36Z",
- "updated": "2026-12-29T04:01Z",
- "runs": 44,
+ "updated": "2026-12-29T05:01Z",
+ "runs": 45,
  "missed_hours": 2,
  "cancelled": 0,
  "versions": 1,
@@ -31,7 +31,7 @@
    "port": "Kotka Mussalo",
    "city": "Porvoo",
    "announced": "2026-12-29T03:00Z",
-   "arrived": "",
+   "arrived": "2026-12-29T05:00Z",
    "due": "2026-12-30T04:08Z",
    "engine": {
     "haulier": "Contract",
@@ -48,7 +48,7 @@
    "port": "Kotka Mussalo",
    "city": "Porvoo",
    "announced": "2026-12-29T03:00Z",
-   "arrived": "",
+   "arrived": "2026-12-29T05:00Z",
    "due": "2026-12-30T12:11Z",
    "engine": {
     "haulier": "Contract",
@@ -65,7 +65,7 @@
    "port": "Kotka Mussalo",
    "city": "Kouvola",
    "announced": "2026-12-29T03:00Z",
-   "arrived": "",
+   "arrived": "2026-12-29T05:00Z",
    "due": "2026-12-29T14:57Z",
    "engine": {
     "haulier": "Contract",
@@ -86,7 +86,7 @@
    "due": "2026-12-31T01:57Z",
    "engine": {
     "haulier": "Own truck",
-    "time": "2026-12-29T13:00Z"
+    "time": "2026-12-29T14:00Z"
    },
    "rule": {
     "haulier": "Own truck",
@@ -150,7 +150,7 @@
    "port": "Rauma",
    "city": "Espoo",
    "announced": "2026-12-29T05:00Z",
-   "arrived": "",
+   "arrived": "2026-12-29T05:00Z",
    "due": "2026-12-30T01:21Z",
    "engine": {
     "haulier": "Own truck",
