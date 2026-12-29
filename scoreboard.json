@@ -1,12 +1,12 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-29T21:01Z",
- "runs": 58,
+ "updated": "2026-12-29T22:01Z",
+ "runs": 59,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-29T21:01Z",
+   "last": "2026-12-29T22:01Z",
    "arrivals": 56,
    "in_range": 0.179,
    "loss_announced": 158.2,
@@ -26,14 +26,8 @@
     "not seen at a quay": 1,
     "more than 48 h off": 0
    },
-   "on_the_way": 70,
+   "on_the_way": 71,
    "next": [
-    {
-     "ship": "GREEN MOUNTAIN",
-     "announced": "2026-12-29T22:00Z",
-     "low": "2026-12-29T21:25Z",
-     "high": "2026-12-29T23:27Z"
-    },
     {
      "ship": "ESKE",
      "announced": "2026-12-29T22:30Z",
@@ -51,6 +45,12 @@
      "announced": "2026-12-29T23:30Z",
      "low": "2026-12-29T22:25Z",
      "high": "2026-12-30T01:30Z"
+    },
+    {
+     "ship": "SAN FELIPE",
+     "announced": "2026-12-30T00:00Z",
+     "low": "2026-12-29T23:34Z",
+     "high": "2026-12-30T01:15Z"
     },
     {
      "ship": "CMA CGM TOKYO",
@@ -145,78 +145,94 @@
    ]
   },
   "Singapore": {
-   "last": "2026-12-29T21:01Z",
-   "arrivals": 78,
-   "in_range": 0.218,
-   "loss_announced": 108.5,
-   "loss_forecast": 90.3,
+   "last": "2026-12-29T22:01Z",
+   "arrivals": 80,
+   "in_range": 0.225,
+   "loss_announced": 107.0,
+   "loss_forecast": 88.7,
    "median_miss": 127,
    "change": null,
    "local": {
-    "arrivals": 16,
+    "arrivals": 18,
     "starts_after": 30,
-    "in_range": 0.875,
-    "loss": 53.7,
-    "loss_forecast": 70.9,
+    "in_range": 0.889,
+    "loss": 49.9,
+    "loss_forecast": 66.0,
     "change": null
    },
    "dropped": {
-    "changed destination": 109,
+    "changed destination": 111,
     "not seen at a quay": 0,
     "more than 48 h off": 0
    },
-   "on_the_way": 190,
+   "on_the_way": 192,
    "next": [
     {
-     "ship": "AROSA",
-     "announced": "2026-12-29T21:30Z",
-     "low": "2026-12-29T20:55Z",
-     "high": "2026-12-29T22:57Z"
+     "ship": "XIN HAI TONG 63",
+     "announced": "2026-12-29T22:30Z",
+     "low": "2026-12-29T21:40Z",
+     "high": "2026-12-30T00:20Z"
     },
     {
-     "ship": "CHLOE",
-     "announced": "2026-12-29T21:45Z",
-     "low": "2026-12-29T20:55Z",
-     "high": "2026-12-29T23:36Z"
+     "ship": "MTT SANDAKAN",
+     "announced": "2026-12-29T22:30Z",
+     "low": "2026-12-29T21:55Z",
+     "high": "2026-12-29T23:57Z"
     },
     {
-     "ship": "CORNEILLE",
-     "announced": "2026-12-29T21:45Z",
-     "low": "2026-12-29T21:19Z",
-     "high": "2026-12-29T23:00Z"
+     "ship": "CARL SCHULTE",
+     "announced": "2026-12-29T22:30Z",
+     "low": "2026-12-29T22:04Z",
+     "high": "2026-12-29T23:45Z"
     },
     {
-     "ship": "MH GREEN",
-     "announced": "2026-12-29T22:00Z",
-     "low": "2026-12-29T21:34Z",
-     "high": "2026-12-29T23:15Z"
+     "ship": "KOPER EXPRESS",
+     "announced": "2026-12-29T22:45Z",
+     "low": "2026-12-29T22:10Z",
+     "high": "2026-12-30T00:12Z"
     },
     {
-     "ship": "GRANDE ORIENTE",
-     "announced": "2026-12-29T22:00Z",
-     "low": "2026-12-29T21:10Z",
-     "high": "2026-12-29T23:50Z"
+     "ship": "FORTUNE HORIZON",
+     "announced": "2026-12-29T23:00Z",
+     "low": "2026-12-29T21:55Z",
+     "high": "2026-12-30T01:00Z"
     },
     {
-     "ship": "PARANA EXPRESS",
-     "announced": "2026-12-29T22:00Z",
-     "low": "2026-12-29T21:34Z",
-     "high": "2026-12-29T23:15Z"
+     "ship": "EAGLE DIAMOND",
+     "announced": "2026-12-29T23:00Z",
+     "low": "2026-12-29T22:10Z",
+     "high": "2026-12-30T00:50Z"
     },
     {
-     "ship": "CMA CGM BIANCA",
-     "announced": "2026-12-29T22:00Z",
-     "low": "2026-12-29T21:10Z",
-     "high": "2026-12-29T23:50Z"
+     "ship": "MINERVA BALTICA",
+     "announced": "2026-12-29T23:00Z",
+     "low": "2026-12-29T22:25Z",
+     "high": "2026-12-30T00:27Z"
     },
     {
-     "ship": "STL YANGTZE",
-     "announced": "2026-12-29T22:00Z",
-     "low": "2026-12-29T21:25Z",
-     "high": "2026-12-29T23:27Z"
+     "ship": "KOTA OASIS",
+     "announced": "2026-12-29T23:00Z",
+     "low": "2026-12-29T22:34Z",
+     "high": "2026-12-30T00:15Z"
     }
    ],
    "latest": [
+    {
+     "ship": "BANGKOK",
+     "arrived": "2026-12-29T18:06Z",
+     "announced": "2026-12-29T16:00Z",
+     "p10": "2026-12-29T15:10Z",
+     "p90": "2026-12-29T17:50Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "EVER CHASTE",
+     "arrived": "2026-12-29T17:14Z",
+     "announced": "2026-12-29T16:00Z",
+     "p10": "2026-12-29T15:25Z",
+     "p90": "2026-12-29T17:27Z",
+     "in_range": "1"
+    },
     {
      "ship": "SINAR SIGLI",
      "arrived": "2026-12-29T16:58Z",
@@ -263,22 +279,6 @@
      "announced": "2026-12-29T12:00Z",
      "p10": "2026-12-29T11:10Z",
      "p90": "2026-12-29T13:50Z",
-     "in_range": "1"
-    },
-    {
-     "ship": "WIDE INDIA",
-     "arrived": "2026-12-29T11:31Z",
-     "announced": "2026-12-29T09:30Z",
-     "p10": "2026-12-29T09:04Z",
-     "p90": "2026-12-29T10:45Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "ANDROMEDA SPIRIT",
-     "arrived": "2026-12-29T10:59Z",
-     "announced": "2026-12-29T10:00Z",
-     "p10": "2026-12-29T09:34Z",
-     "p90": "2026-12-29T11:15Z",
      "in_range": "1"
     }
    ]
