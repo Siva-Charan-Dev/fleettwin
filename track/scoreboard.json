@@ -1,7 +1,7 @@
 {
  "started": "2026-12-27T13:36Z",
- "updated": "2026-12-30T00:01Z",
- "runs": 66,
+ "updated": "2026-12-30T01:01Z",
+ "runs": 67,
  "missed_hours": 2,
  "cancelled": 0,
  "versions": 1,
@@ -53,7 +53,8 @@
    "due": "2026-12-30T22:58Z",
    "engine": {
     "haulier": "Own truck",
-    "time": "2026-12-30T01:00Z"
+    "time": "2026-12-30T01:00Z",
+    "collected": true
    },
    "rule": {
     "haulier": "Regional",
