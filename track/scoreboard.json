@@ -1,48 +1,30 @@
 {
  "started": "2026-12-27T13:36Z",
- "updated": "2026-12-30T08:01Z",
- "runs": 75,
+ "updated": "2026-12-30T09:01Z",
+ "runs": 76,
  "missed_hours": 2,
  "cancelled": 0,
  "versions": 1,
- "tanks": 10,
- "ships": 5,
- "by_position": 10,
+ "tanks": 14,
+ "ships": 7,
+ "by_position": 13,
  "engine_cheaper": 6,
- "same": 4,
- "rule_cheaper": 0,
+ "same": 7,
+ "rule_cheaper": 1,
  "change": null,
  "planners": {
   "engine": {
-   "cost": 460.6,
+   "cost": 408.5,
    "late": 0.0,
-   "bookings": 2.2
+   "bookings": 2.0
   },
   "rule": {
-   "cost": 582.7,
+   "cost": 493.9,
    "late": 0.0,
-   "bookings": 1.5
+   "bookings": 1.43
   }
  },
  "open": [
-  {
-   "tank": "3425149-1",
-   "ship": "Sonderborg",
-   "port": "Kotka Mussalo",
-   "city": "Espoo",
-   "announced": "2026-12-29T21:00Z",
-   "arrived": "2026-12-29T21:40Z",
-   "due": "2026-12-31T03:40Z",
-   "engine": {
-    "haulier": "Contract",
-    "time": "2026-12-30T09:00Z"
-   },
-   "rule": {
-    "haulier": "Own truck",
-    "time": "2026-12-30T06:00Z",
-    "collected": true
-   }
-  },
   {
    "tank": "3425146-1",
    "ship": "Alexander B",
@@ -58,60 +40,6 @@
    "rule": {
     "haulier": "Own truck",
     "time": "2026-12-31T00:00Z"
-   }
-  },
-  {
-   "tank": "3425380-1",
-   "ship": "Elbwind",
-   "port": "Helsinki Vuosaari",
-   "city": "Hämeenlinna",
-   "announced": "2026-12-30T00:00Z",
-   "arrived": "2026-12-30T03:00Z",
-   "due": "2026-12-30T17:59Z",
-   "engine": {
-    "haulier": "Contract",
-    "time": "2026-12-30T06:00Z",
-    "collected": true
-   },
-   "rule": {
-    "haulier": "Contract",
-    "time": "2026-12-30T09:00Z"
-   }
-  },
-  {
-   "tank": "3425380-2",
-   "ship": "Elbwind",
-   "port": "Helsinki Vuosaari",
-   "city": "Kouvola",
-   "announced": "2026-12-30T00:00Z",
-   "arrived": "2026-12-30T03:00Z",
-   "due": "2026-12-31T00:09Z",
-   "engine": {
-    "haulier": "Contract",
-    "time": "2026-12-30T06:00Z",
-    "collected": true
-   },
-   "rule": {
-    "haulier": "Contract",
-    "time": "2026-12-30T09:00Z"
-   }
-  },
-  {
-   "tank": "3425380-3",
-   "ship": "Elbwind",
-   "port": "Helsinki Vuosaari",
-   "city": "Kouvola",
-   "announced": "2026-12-30T00:00Z",
-   "arrived": "2026-12-30T03:00Z",
-   "due": "2026-12-30T16:59Z",
-   "engine": {
-    "haulier": "Contract",
-    "time": "2026-12-30T06:00Z",
-    "collected": true
-   },
-   "rule": {
-    "haulier": "Contract",
-    "time": "2026-12-30T09:00Z"
    }
   },
   {
@@ -235,6 +163,62 @@
   }
  ],
  "latest": [
+  {
+   "tank": "3425149-1",
+   "ship": "Sonderborg",
+   "city": "Espoo",
+   "arrival": "2026-12-29T21:40Z",
+   "engine": {
+    "haulier": "Contract",
+    "cost": 299.3
+   },
+   "rule": {
+    "haulier": "Own truck",
+    "cost": 273.0
+   }
+  },
+  {
+   "tank": "3425380-3",
+   "ship": "Elbwind",
+   "city": "Kouvola",
+   "arrival": "2026-12-30T03:00Z",
+   "engine": {
+    "haulier": "Contract",
+    "cost": 278.4
+   },
+   "rule": {
+    "haulier": "Contract",
+    "cost": 278.4
+   }
+  },
+  {
+   "tank": "3425380-2",
+   "ship": "Elbwind",
+   "city": "Kouvola",
+   "arrival": "2026-12-30T03:00Z",
+   "engine": {
+    "haulier": "Contract",
+    "cost": 278.4
+   },
+   "rule": {
+    "haulier": "Contract",
+    "cost": 278.4
+   }
+  },
+  {
+   "tank": "3425380-1",
+   "ship": "Elbwind",
+   "city": "Hämeenlinna",
+   "arrival": "2026-12-30T03:00Z",
+   "engine": {
+    "haulier": "Contract",
+    "cost": 257.5
+   },
+   "rule": {
+    "haulier": "Contract",
+    "cost": 257.5
+   }
+  },
   {
    "tank": "3425381-2",
    "ship": "Expert",
