@@ -1,24 +1,24 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-30T14:01Z",
- "runs": 77,
+ "updated": "2026-12-30T15:01Z",
+ "runs": 78,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-30T14:01Z",
-   "arrivals": 88,
-   "in_range": 0.227,
-   "loss_announced": 165.9,
-   "loss_forecast": 146.0,
-   "median_miss": 165,
+   "last": "2026-12-30T15:01Z",
+   "arrivals": 89,
+   "in_range": 0.225,
+   "loss_announced": 164.6,
+   "loss_forecast": 144.7,
+   "median_miss": 158,
    "change": null,
    "local": {
-    "arrivals": 31,
+    "arrivals": 32,
     "starts_after": 30,
-    "in_range": 0.645,
-    "loss": 46.1,
-    "loss_forecast": 49.9,
+    "in_range": 0.656,
+    "loss": 45.6,
+    "loss_forecast": 49.4,
     "change": null
    },
    "dropped": {
@@ -26,7 +26,7 @@
     "not seen at a quay": 6,
     "more than 48 h off": 0
    },
-   "on_the_way": 56,
+   "on_the_way": 60,
    "next": [
     {
      "ship": "ECO PAMPERO",
@@ -78,6 +78,14 @@
     }
    ],
    "latest": [
+    {
+     "ship": "MSC VITA",
+     "arrived": "2026-12-30T13:45Z",
+     "announced": "2026-12-30T12:00Z",
+     "p10": "2026-12-30T11:34Z",
+     "p90": "2026-12-30T13:15Z",
+     "in_range": "0"
+    },
     {
      "ship": "NORTHERN OSPREY",
      "arrived": "2026-12-30T11:41Z",
@@ -133,19 +141,11 @@
      "p10": "2026-12-30T07:55Z",
      "p90": "2026-12-30T11:00Z",
      "in_range": "1"
-    },
-    {
-     "ship": "YSALINE",
-     "arrived": "2026-12-30T07:38Z",
-     "announced": "2026-12-30T08:00Z",
-     "p10": "2026-12-30T06:55Z",
-     "p90": "2026-12-30T10:00Z",
-     "in_range": "1"
     }
    ]
   },
   "Singapore": {
-   "last": "2026-12-30T14:01Z",
+   "last": "2026-12-30T15:01Z",
    "arrivals": 125,
    "in_range": 0.248,
    "loss_announced": 110.0,
@@ -161,42 +161,12 @@
     "change": null
    },
    "dropped": {
-    "changed destination": 162,
-    "not seen at a quay": 11,
+    "changed destination": 167,
+    "not seen at a quay": 12,
     "more than 48 h off": 0
    },
-   "on_the_way": 187,
+   "on_the_way": 189,
    "next": [
-    {
-     "ship": "RUI NING 20",
-     "announced": "2026-12-30T14:30Z",
-     "low": "2026-12-30T13:25Z",
-     "high": "2026-12-30T16:30Z"
-    },
-    {
-     "ship": "IVS ISOGO",
-     "announced": "2026-12-30T14:30Z",
-     "low": "2026-12-30T14:04Z",
-     "high": "2026-12-30T15:45Z"
-    },
-    {
-     "ship": "DAS",
-     "announced": "2026-12-30T15:00Z",
-     "low": "2026-12-30T14:10Z",
-     "high": "2026-12-30T16:50Z"
-    },
-    {
-     "ship": "SEAGULL",
-     "announced": "2026-12-30T15:00Z",
-     "low": "2026-12-30T14:10Z",
-     "high": "2026-12-30T16:50Z"
-    },
-    {
-     "ship": "JOGELA",
-     "announced": "2026-12-30T15:00Z",
-     "low": "2026-12-30T14:34Z",
-     "high": "2026-12-30T16:15Z"
-    },
     {
      "ship": "SHUO LONG 618",
      "announced": "2026-12-30T15:30Z",
@@ -214,6 +184,36 @@
      "announced": "2026-12-30T15:30Z",
      "low": "2026-12-30T14:40Z",
      "high": "2026-12-30T17:20Z"
+    },
+    {
+     "ship": "ABUNDANT WARRIOR",
+     "announced": "2026-12-30T15:30Z",
+     "low": "2026-12-30T15:04Z",
+     "high": "2026-12-30T16:45Z"
+    },
+    {
+     "ship": "EVER ALLY",
+     "announced": "2026-12-30T16:00Z",
+     "low": "2026-12-30T15:10Z",
+     "high": "2026-12-30T17:50Z"
+    },
+    {
+     "ship": "MSC DUBAI VII",
+     "announced": "2026-12-30T16:00Z",
+     "low": "2026-12-30T15:10Z",
+     "high": "2026-12-30T17:50Z"
+    },
+    {
+     "ship": "EVER ORIGIN",
+     "announced": "2026-12-30T16:00Z",
+     "low": "2026-12-30T15:34Z",
+     "high": "2026-12-30T17:15Z"
+    },
+    {
+     "ship": "CMA CGM NINGBO",
+     "announced": "2026-12-30T16:00Z",
+     "low": "2026-12-30T15:34Z",
+     "high": "2026-12-30T17:15Z"
     }
    ],
    "latest": [
