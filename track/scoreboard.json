@@ -1,7 +1,7 @@
 {
  "started": "2026-12-27T13:36Z",
- "updated": "2026-12-30T02:01Z",
- "runs": 69,
+ "updated": "2026-12-30T03:01Z",
+ "runs": 70,
  "missed_hours": 2,
  "cancelled": 0,
  "versions": 1,
@@ -119,7 +119,7 @@
    "port": "Helsinki Vuosaari",
    "city": "Hämeenlinna",
    "announced": "2026-12-30T00:00Z",
-   "arrived": "",
+   "arrived": "2026-12-30T03:00Z",
    "due": "2026-12-30T17:59Z",
    "engine": {
     "haulier": "Contract",
@@ -136,7 +136,7 @@
    "port": "Helsinki Vuosaari",
    "city": "Kouvola",
    "announced": "2026-12-30T00:00Z",
-   "arrived": "",
+   "arrived": "2026-12-30T03:00Z",
    "due": "2026-12-31T00:09Z",
    "engine": {
     "haulier": "Contract",
@@ -153,7 +153,7 @@
    "port": "Helsinki Vuosaari",
    "city": "Kouvola",
    "announced": "2026-12-30T00:00Z",
-   "arrived": "",
+   "arrived": "2026-12-30T03:00Z",
    "due": "2026-12-30T16:59Z",
    "engine": {
     "haulier": "Contract",
