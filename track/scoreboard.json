@@ -1,84 +1,30 @@
 {
  "started": "2026-12-27T13:36Z",
- "updated": "2026-12-30T03:01Z",
- "runs": 70,
+ "updated": "2026-12-30T04:01Z",
+ "runs": 71,
  "missed_hours": 2,
  "cancelled": 0,
  "versions": 1,
- "tanks": 7,
- "ships": 4,
- "by_position": 7,
- "engine_cheaper": 3,
+ "tanks": 10,
+ "ships": 5,
+ "by_position": 10,
+ "engine_cheaper": 6,
  "same": 4,
  "rule_cheaper": 0,
  "change": null,
  "planners": {
   "engine": {
-   "cost": 327.0,
+   "cost": 460.6,
    "late": 0.0,
-   "bookings": 1.43
+   "bookings": 2.2
   },
   "rule": {
-   "cost": 356.7,
+   "cost": 582.7,
    "late": 0.0,
-   "bookings": 1.29
+   "bookings": 1.5
   }
  },
  "open": [
-  {
-   "tank": "3425381-1",
-   "ship": "Expert",
-   "port": "Kotka Mussalo",
-   "city": "Oulu",
-   "announced": "2026-12-29T16:30Z",
-   "arrived": "2026-12-29T17:00Z",
-   "due": "2026-12-31T01:57Z",
-   "engine": {
-    "haulier": "Own truck",
-    "time": "2026-12-29T23:00Z",
-    "collected": true
-   },
-   "rule": {
-    "haulier": "Regional",
-    "time": "2026-12-30T04:00Z"
-   }
-  },
-  {
-   "tank": "3425381-2",
-   "ship": "Expert",
-   "port": "Kotka Mussalo",
-   "city": "Oulu",
-   "announced": "2026-12-29T16:30Z",
-   "arrived": "2026-12-29T17:00Z",
-   "due": "2026-12-30T22:58Z",
-   "engine": {
-    "haulier": "Own truck",
-    "time": "2026-12-30T01:00Z",
-    "collected": true
-   },
-   "rule": {
-    "haulier": "Regional",
-    "time": "2026-12-30T04:00Z"
-   }
-  },
-  {
-   "tank": "3425381-3",
-   "ship": "Expert",
-   "port": "Kotka Mussalo",
-   "city": "Vaasa",
-   "announced": "2026-12-29T16:30Z",
-   "arrived": "2026-12-29T17:00Z",
-   "due": "2026-12-31T02:05Z",
-   "engine": {
-    "haulier": "Contract",
-    "time": "2026-12-30T00:00Z",
-    "collected": true
-   },
-   "rule": {
-    "haulier": "Regional",
-    "time": "2026-12-30T04:00Z"
-   }
-  },
   {
    "tank": "3425149-1",
    "ship": "Sonderborg",
@@ -285,6 +231,48 @@
   }
  ],
  "latest": [
+  {
+   "tank": "3425381-2",
+   "ship": "Expert",
+   "city": "Oulu",
+   "arrival": "2026-12-29T17:00Z",
+   "engine": {
+    "haulier": "Own truck",
+    "cost": 778.0
+   },
+   "rule": {
+    "haulier": "Regional",
+    "cost": 1195.2
+   }
+  },
+  {
+   "tank": "3425381-3",
+   "ship": "Expert",
+   "city": "Vaasa",
+   "arrival": "2026-12-29T17:00Z",
+   "engine": {
+    "haulier": "Contract",
+    "cost": 700.8
+   },
+   "rule": {
+    "haulier": "Regional",
+    "cost": 999.2
+   }
+  },
+  {
+   "tank": "3425381-1",
+   "ship": "Expert",
+   "city": "Oulu",
+   "arrival": "2026-12-29T17:00Z",
+   "engine": {
+    "haulier": "Own truck",
+    "cost": 838.0
+   },
+   "rule": {
+    "haulier": "Regional",
+    "cost": 1135.2
+   }
+  },
   {
    "tank": "3425351-1",
    "ship": "South",
