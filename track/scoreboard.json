@@ -1,27 +1,27 @@
 {
  "started": "2026-12-27T13:36Z",
- "updated": "2026-12-30T20:01Z",
- "runs": 89,
+ "updated": "2026-12-30T21:01Z",
+ "runs": 90,
  "missed_hours": 2,
  "cancelled": 0,
  "versions": 1,
- "tanks": 14,
- "ships": 7,
+ "tanks": 15,
+ "ships": 8,
  "by_position": 13,
  "engine_cheaper": 6,
  "same": 7,
- "rule_cheaper": 1,
+ "rule_cheaper": 2,
  "change": null,
  "planners": {
   "engine": {
-   "cost": 408.5,
-   "late": 0.0,
-   "bookings": 2.0
+   "cost": 442.3,
+   "late": 0.0667,
+   "bookings": 2.13
   },
   "rule": {
-   "cost": 493.9,
-   "late": 0.0,
-   "bookings": 1.43
+   "cost": 520.6,
+   "late": 0.0667,
+   "bookings": 1.53
   }
  },
  "open": [
@@ -52,29 +52,12 @@
    "due": "2026-12-31T13:23Z",
    "engine": {
     "haulier": "Contract",
-    "time": "2026-12-30T21:00Z"
+    "time": "2026-12-30T21:00Z",
+    "collected": true
    },
    "rule": {
     "haulier": "Contract",
     "time": "2026-12-30T23:00Z"
-   }
-  },
-  {
-   "tank": "3424810-2",
-   "ship": "MSC Violetta II",
-   "port": "Rauma",
-   "city": "Kokkola",
-   "announced": "2026-12-30T11:20Z",
-   "arrived": "2026-12-30T12:15Z",
-   "due": "2026-12-30T22:28Z",
-   "engine": {
-    "haulier": "Own truck",
-    "time": "2026-12-30T20:00Z",
-    "collected": true
-   },
-   "rule": {
-    "haulier": "Own truck",
-    "time": "2026-12-30T21:00Z"
    }
   },
   {
@@ -165,6 +148,20 @@
   }
  ],
  "latest": [
+  {
+   "tank": "3424810-2",
+   "ship": "MSC Violetta II",
+   "city": "Kokkola",
+   "arrival": "2026-12-30T12:15Z",
+   "engine": {
+    "haulier": "Own truck",
+    "cost": 914.99
+   },
+   "rule": {
+    "haulier": "Own truck",
+    "cost": 894.99
+   }
+  },
   {
    "tank": "3425149-1",
    "ship": "Sonderborg",
