@@ -1,24 +1,24 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-30T01:02Z",
- "runs": 62,
+ "updated": "2026-12-30T01:53Z",
+ "runs": 63,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-30T01:02Z",
-   "arrivals": 60,
-   "in_range": 0.167,
-   "loss_announced": 163.5,
-   "loss_forecast": 142.2,
-   "median_miss": 170,
+   "last": "2026-12-30T01:53Z",
+   "arrivals": 61,
+   "in_range": 0.164,
+   "loss_announced": 161.7,
+   "loss_forecast": 140.4,
+   "median_miss": 158,
    "change": null,
    "local": {
-    "arrivals": 8,
+    "arrivals": 9,
     "starts_after": 30,
-    "in_range": 0.75,
-    "loss": 38.0,
-    "loss_forecast": 41.8,
+    "in_range": 0.778,
+    "loss": 36.4,
+    "loss_forecast": 40.9,
     "change": null
    },
    "dropped": {
@@ -26,14 +26,8 @@
     "not seen at a quay": 1,
     "more than 48 h off": 0
    },
-   "on_the_way": 69,
+   "on_the_way": 71,
    "next": [
-    {
-     "ship": "BITFJORD",
-     "announced": "2026-12-30T01:30Z",
-     "low": "2026-12-30T00:25Z",
-     "high": "2026-12-30T03:30Z"
-    },
     {
      "ship": "WESTERN DAHLIA",
      "announced": "2026-12-30T02:00Z",
@@ -71,13 +65,27 @@
      "high": "2026-12-30T05:50Z"
     },
     {
-     "ship": "GEM DIANA",
+     "ship": "JOHN T. ESSBERGER",
      "announced": "2026-12-30T04:00Z",
-     "low": "2026-12-30T03:10Z",
-     "high": "2026-12-30T05:50Z"
+     "low": "2026-12-30T03:34Z",
+     "high": "2026-12-30T05:15Z"
+    },
+    {
+     "ship": "GEM DIANA",
+     "announced": "2026-12-30T04:30Z",
+     "low": "2026-12-30T04:04Z",
+     "high": "2026-12-30T05:45Z"
     }
    ],
    "latest": [
+    {
+     "ship": "ESKE",
+     "arrived": "2026-12-30T00:13Z",
+     "announced": "2026-12-29T22:30Z",
+     "p10": "2026-12-29T22:04Z",
+     "p90": "2026-12-29T23:45Z",
+     "in_range": "0"
+    },
     {
      "ship": "JOHANN ESSBERGER",
      "arrived": "2026-12-29T23:38Z",
@@ -133,58 +141,32 @@
      "p10": "2026-12-29T18:35Z",
      "p90": "2026-12-29T20:16Z",
      "in_range": "1"
-    },
-    {
-     "ship": "HAFNIA AZURITE",
-     "arrived": "2026-12-29T19:25Z",
-     "announced": "2026-12-28T13:00Z",
-     "p10": "2026-12-28T11:55Z",
-     "p90": "2026-12-28T15:00Z",
-     "in_range": "0"
     }
    ]
   },
   "Singapore": {
-   "last": "2026-12-30T01:02Z",
-   "arrivals": 87,
-   "in_range": 0.23,
-   "loss_announced": 118.0,
-   "loss_forecast": 100.1,
+   "last": "2026-12-30T01:53Z",
+   "arrivals": 89,
+   "in_range": 0.225,
+   "loss_announced": 117.9,
+   "loss_forecast": 99.9,
    "median_miss": 127,
    "change": null,
    "local": {
-    "arrivals": 23,
+    "arrivals": 25,
     "starts_after": 30,
-    "in_range": 0.826,
-    "loss": 65.0,
-    "loss_forecast": 80.5,
+    "in_range": 0.8,
+    "loss": 63.5,
+    "loss_forecast": 81.3,
     "change": null
    },
    "dropped": {
-    "changed destination": 120,
+    "changed destination": 121,
     "not seen at a quay": 1,
     "more than 48 h off": 0
    },
-   "on_the_way": 192,
+   "on_the_way": 194,
    "next": [
-    {
-     "ship": "OOCL YOKOHAMA",
-     "announced": "2026-12-30T01:30Z",
-     "low": "2026-12-30T01:04Z",
-     "high": "2026-12-30T02:45Z"
-    },
-    {
-     "ship": "SUDETY",
-     "announced": "2026-12-30T01:30Z",
-     "low": "2026-12-30T01:04Z",
-     "high": "2026-12-30T02:45Z"
-    },
-    {
-     "ship": "ELANDRA K2",
-     "announced": "2026-12-30T01:30Z",
-     "low": "2026-12-30T01:04Z",
-     "high": "2026-12-30T02:45Z"
-    },
     {
      "ship": "HMM NARAE",
      "announced": "2026-12-30T02:00Z",
@@ -214,9 +196,43 @@
      "announced": "2026-12-30T02:30Z",
      "low": "2026-12-30T01:55Z",
      "high": "2026-12-30T03:57Z"
+    },
+    {
+     "ship": "OCEAN ADORE",
+     "announced": "2026-12-30T02:30Z",
+     "low": "2026-12-30T01:25Z",
+     "high": "2026-12-30T04:30Z"
+    },
+    {
+     "ship": "YU XIAO 2",
+     "announced": "2026-12-30T02:30Z",
+     "low": "2026-12-30T01:40Z",
+     "high": "2026-12-30T04:20Z"
+    },
+    {
+     "ship": "ZHONG GU SHEN YANG",
+     "announced": "2026-12-30T02:30Z",
+     "low": "2026-12-30T02:04Z",
+     "high": "2026-12-30T03:45Z"
     }
    ],
    "latest": [
+    {
+     "ship": "MSC MADHU B",
+     "arrived": "2026-12-29T19:45Z",
+     "announced": "2026-12-29T17:30Z",
+     "p10": "2026-12-29T16:55Z",
+     "p90": "2026-12-29T18:57Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "SEASPAN DUBAI",
+     "arrived": "2026-12-29T19:30Z",
+     "announced": "2026-12-29T14:00Z",
+     "p10": "2026-12-29T12:55Z",
+     "p90": "2026-12-29T16:00Z",
+     "in_range": "0"
+    },
     {
      "ship": "STI MAGNETIC",
      "arrived": "2026-12-29T19:40Z",
@@ -263,22 +279,6 @@
      "announced": "2026-12-28T14:30Z",
      "p10": "2026-12-28T13:40Z",
      "p90": "2026-12-28T16:20Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "MSC BREMERHAVEN V",
-     "arrived": "2026-12-29T17:04Z",
-     "announced": "2026-12-29T16:00Z",
-     "p10": "2026-12-29T15:25Z",
-     "p90": "2026-12-29T17:27Z",
-     "in_range": "1"
-    },
-    {
-     "ship": "BANGKOK",
-     "arrived": "2026-12-29T18:06Z",
-     "announced": "2026-12-29T16:00Z",
-     "p10": "2026-12-29T15:10Z",
-     "p90": "2026-12-29T17:50Z",
      "in_range": "0"
     }
    ]
