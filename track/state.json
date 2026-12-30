@@ -1,8 +1,8 @@
 {
  "meta": {
   "started": 1571856.0,
-  "last": 1576201.0,
-  "runs": 82,
+  "last": 1576261.0,
+  "runs": 83,
   "missed_hours": 2,
   "cancelled": 0,
   "codes": [
@@ -185,12 +185,12 @@
     96.2
    ],
    "start": 1571856.0,
-   "arrival": null,
+   "arrival": 1576258.8333333333,
    "real_drive": 84.27259266102571,
    "due": 1577470.4271002896,
    "first_eta": 1575600.0,
    "at_sea": 1576199.9666666666,
-   "arrival_from": ""
+   "arrival_from": "position"
   },
   {
    "id": "3425150-2",
@@ -209,12 +209,12 @@
     96.2
    ],
    "start": 1571856.0,
-   "arrival": null,
+   "arrival": 1576258.8333333333,
    "real_drive": 644.2822334136665,
    "due": 1576644.344225311,
    "first_eta": 1575600.0,
    "at_sea": 1576199.9666666666,
-   "arrival_from": ""
+   "arrival_from": "position"
   }
  ],
  "desks": {
@@ -444,16 +444,12 @@
      "waiting": 0.0,
      "wasted": 0.0,
      "changes": 0.0,
-     "bookings": 2
+     "bookings": 3
     }
    },
    "booked": {
     "3425150-1": [
      "Regional",
-     1576740.0
-    ],
-    "3425150-2": [
-     "Own truck",
      1576740.0
     ],
     "3424810-1": [
@@ -479,6 +475,10 @@
     "3424810-2": [
      "Own truck",
      1576620.0
+    ],
+    "3425150-2": [
+     "Own truck",
+     1576680.0
     ]
    },
    "used": [
