@@ -1,24 +1,24 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-30T10:02Z",
- "runs": 73,
+ "updated": "2026-12-30T11:02Z",
+ "runs": 74,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-30T10:02Z",
-   "arrivals": 82,
-   "in_range": 0.22,
-   "loss_announced": 159.2,
-   "loss_forecast": 139.0,
-   "median_miss": 158,
+   "last": "2026-12-30T11:02Z",
+   "arrivals": 83,
+   "in_range": 0.229,
+   "loss_announced": 157.5,
+   "loss_forecast": 137.5,
+   "median_miss": 155,
    "change": null,
    "local": {
-    "arrivals": 26,
+    "arrivals": 27,
     "starts_after": 30,
-    "in_range": 0.654,
-    "loss": 46.7,
-    "loss_forecast": 48.8,
+    "in_range": 0.63,
+    "loss": 47.9,
+    "loss_forecast": 47.5,
     "change": null
    },
    "dropped": {
@@ -26,20 +26,8 @@
     "not seen at a quay": 6,
     "more than 48 h off": 0
    },
-   "on_the_way": 56,
+   "on_the_way": 58,
    "next": [
-    {
-     "ship": "MAERSK ADRIATIC",
-     "announced": "2026-12-30T11:00Z",
-     "low": "2026-12-30T08:05Z",
-     "high": "2026-12-30T13:55Z"
-    },
-    {
-     "ship": "ANTJE K",
-     "announced": "2026-12-30T11:00Z",
-     "low": "2026-12-30T10:34Z",
-     "high": "2026-12-30T12:15Z"
-    },
     {
      "ship": "CMA CGM THAMES",
      "announced": "2026-12-30T11:30Z",
@@ -75,9 +63,29 @@
      "announced": "2026-12-30T14:00Z",
      "low": "2026-12-30T12:55Z",
      "high": "2026-12-30T16:00Z"
+    },
+    {
+     "ship": "CONTAINERSHIPSAURORA",
+     "announced": "2026-12-30T15:00Z",
+     "low": "2026-12-30T14:10Z",
+     "high": "2026-12-30T16:50Z"
+    },
+    {
+     "ship": "EXPRESS SPAIN",
+     "announced": "2026-12-30T16:00Z",
+     "low": "2026-12-30T14:10Z",
+     "high": "2026-12-30T18:21Z"
     }
    ],
    "latest": [
+    {
+     "ship": "ANNE D",
+     "arrived": "2026-12-30T09:32Z",
+     "announced": "2026-12-30T10:00Z",
+     "p10": "2026-12-30T08:55Z",
+     "p90": "2026-12-30T12:00Z",
+     "in_range": "1"
+    },
     {
      "ship": "A2B ENERGY",
      "arrived": "2026-12-30T08:41Z",
@@ -133,19 +141,11 @@
      "p10": "2026-12-30T05:40Z",
      "p90": "2026-12-30T09:51Z",
      "in_range": "1"
-    },
-    {
-     "ship": "RANGER",
-     "arrived": "2026-12-30T05:16Z",
-     "announced": "2026-12-30T03:15Z",
-     "p10": "2026-12-30T02:25Z",
-     "p90": "2026-12-30T05:06Z",
-     "in_range": "0"
     }
    ]
   },
   "Singapore": {
-   "last": "2026-12-30T10:02Z",
+   "last": "2026-12-30T11:02Z",
    "arrivals": 122,
    "in_range": 0.246,
    "loss_announced": 109.8,
@@ -161,59 +161,59 @@
     "change": null
    },
    "dropped": {
-    "changed destination": 147,
+    "changed destination": 154,
     "not seen at a quay": 9,
     "more than 48 h off": 0
    },
-   "on_the_way": 181,
+   "on_the_way": 178,
    "next": [
     {
-     "ship": "BW MINDORO",
-     "announced": "2026-12-30T10:30Z",
-     "low": "2026-12-30T09:40Z",
-     "high": "2026-12-30T12:20Z"
+     "ship": "PS ROMA",
+     "announced": "2026-12-30T11:30Z",
+     "low": "2026-12-30T10:25Z",
+     "high": "2026-12-30T13:30Z"
+    },
+    {
+     "ship": "ODYSSEAS L",
+     "announced": "2026-12-30T11:30Z",
+     "low": "2026-12-30T11:04Z",
+     "high": "2026-12-30T12:45Z"
+    },
+    {
+     "ship": "SSF TANIA",
+     "announced": "2026-12-30T12:00Z",
+     "low": "2026-12-30T11:34Z",
+     "high": "2026-12-30T13:15Z"
+    },
+    {
+     "ship": "PVT NOVA",
+     "announced": "2026-12-30T12:00Z",
+     "low": "2026-12-30T11:10Z",
+     "high": "2026-12-30T13:50Z"
+    },
+    {
+     "ship": "TIAN DU FENG",
+     "announced": "2026-12-30T12:00Z",
+     "low": "2026-12-30T11:34Z",
+     "high": "2026-12-30T13:15Z"
+    },
+    {
+     "ship": "T CLEVER",
+     "announced": "2026-12-30T12:00Z",
+     "low": "2026-12-30T11:34Z",
+     "high": "2026-12-30T13:15Z"
     },
     {
      "ship": "BONN EXPRESS",
-     "announced": "2026-12-30T10:30Z",
-     "low": "2026-12-30T09:40Z",
-     "high": "2026-12-30T12:20Z"
+     "announced": "2026-12-30T12:30Z",
+     "low": "2026-12-30T12:04Z",
+     "high": "2026-12-30T13:45Z"
     },
     {
-     "ship": "KOTA LOCENG",
-     "announced": "2026-12-30T10:30Z",
-     "low": "2026-12-30T09:40Z",
-     "high": "2026-12-30T12:20Z"
-    },
-    {
-     "ship": "HOLSATIA",
-     "announced": "2026-12-30T10:30Z",
-     "low": "2026-12-30T10:04Z",
-     "high": "2026-12-30T11:45Z"
-    },
-    {
-     "ship": "MANAVAI",
-     "announced": "2026-12-30T10:30Z",
-     "low": "2026-12-30T10:04Z",
-     "high": "2026-12-30T11:45Z"
-    },
-    {
-     "ship": "DHT BRONCO",
-     "announced": "2026-12-30T10:45Z",
-     "low": "2026-12-30T10:19Z",
-     "high": "2026-12-30T12:00Z"
-    },
-    {
-     "ship": "MALENA",
-     "announced": "2026-12-30T11:00Z",
-     "low": "2026-12-30T09:10Z",
-     "high": "2026-12-30T13:21Z"
-    },
-    {
-     "ship": "ASL OTSL 3",
-     "announced": "2026-12-30T11:00Z",
-     "low": "2026-12-30T10:10Z",
-     "high": "2026-12-30T12:50Z"
+     "ship": "LEONIDAS",
+     "announced": "2026-12-30T12:40Z",
+     "low": "2026-12-30T11:50Z",
+     "high": "2026-12-30T14:30Z"
     }
    ],
    "latest": [
