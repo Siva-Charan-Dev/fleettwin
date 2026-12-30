@@ -1,57 +1,33 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-30T15:01Z",
- "runs": 78,
+ "updated": "2026-12-30T16:02Z",
+ "runs": 79,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-30T15:01Z",
-   "arrivals": 89,
-   "in_range": 0.225,
-   "loss_announced": 164.6,
-   "loss_forecast": 144.7,
-   "median_miss": 158,
+   "last": "2026-12-30T16:02Z",
+   "arrivals": 92,
+   "in_range": 0.217,
+   "loss_announced": 166.0,
+   "loss_forecast": 145.8,
+   "median_miss": 165,
    "change": null,
    "local": {
-    "arrivals": 32,
+    "arrivals": 34,
     "starts_after": 30,
-    "in_range": 0.656,
-    "loss": 45.6,
-    "loss_forecast": 49.4,
+    "in_range": 0.676,
+    "loss": 45.0,
+    "loss_forecast": 52.3,
     "change": null
    },
    "dropped": {
-    "changed destination": 8,
+    "changed destination": 9,
     "not seen at a quay": 6,
-    "more than 48 h off": 0
+    "more than 48 h off": 1
    },
-   "on_the_way": 60,
+   "on_the_way": 57,
    "next": [
-    {
-     "ship": "ECO PAMPERO",
-     "announced": "2026-12-30T15:30Z",
-     "low": "2026-12-30T15:04Z",
-     "high": "2026-12-30T16:45Z"
-    },
-    {
-     "ship": "EXPRESS SPAIN",
-     "announced": "2026-12-30T16:00Z",
-     "low": "2026-12-30T14:10Z",
-     "high": "2026-12-30T18:21Z"
-    },
-    {
-     "ship": "CONTAINERSHIPSAURORA",
-     "announced": "2026-12-30T16:00Z",
-     "low": "2026-12-30T15:25Z",
-     "high": "2026-12-30T17:27Z"
-    },
-    {
-     "ship": "PACIFIC NAFSIKA",
-     "announced": "2026-12-30T16:00Z",
-     "low": "2026-12-30T15:25Z",
-     "high": "2026-12-30T17:27Z"
-    },
     {
      "ship": "CAROLE M",
      "announced": "2026-12-30T18:00Z",
@@ -75,9 +51,57 @@
      "announced": "2026-12-30T19:00Z",
      "low": "2026-12-30T17:55Z",
      "high": "2026-12-30T21:00Z"
+    },
+    {
+     "ship": "KIVALLIQ W.",
+     "announced": "2026-12-30T19:00Z",
+     "low": "2026-12-30T17:55Z",
+     "high": "2026-12-30T21:00Z"
+    },
+    {
+     "ship": "SFL TRINITY",
+     "announced": "2026-12-30T20:00Z",
+     "low": "2026-12-30T18:55Z",
+     "high": "2026-12-30T22:00Z"
+    },
+    {
+     "ship": "SINAR BUKITTINGGI",
+     "announced": "2026-12-30T21:00Z",
+     "low": "2026-12-30T19:10Z",
+     "high": "2026-12-30T23:21Z"
+    },
+    {
+     "ship": "ZHUANG YUAN AO",
+     "announced": "2026-12-30T22:00Z",
+     "low": "2026-12-30T19:05Z",
+     "high": "2026-12-31T00:55Z"
     }
    ],
    "latest": [
+    {
+     "ship": "STOLT AUK",
+     "arrived": "2026-12-30T14:38Z",
+     "announced": "2026-12-30T09:00Z",
+     "p10": "2026-12-30T07:55Z",
+     "p90": "2026-12-30T11:00Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "CMA CGM THAMES",
+     "arrived": "2026-12-30T14:01Z",
+     "announced": "2026-12-30T11:30Z",
+     "p10": "2026-12-30T11:04Z",
+     "p90": "2026-12-30T12:45Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "WESTERN DAHLIA",
+     "arrived": "2026-12-30T14:27Z",
+     "announced": "2026-12-30T02:00Z",
+     "p10": "2026-12-29T23:05Z",
+     "p90": "2026-12-30T04:55Z",
+     "in_range": "0"
+    },
     {
      "ship": "MSC VITA",
      "arrived": "2026-12-30T13:45Z",
@@ -117,106 +141,98 @@
      "p10": "2026-12-30T07:04Z",
      "p90": "2026-12-30T08:45Z",
      "in_range": "0"
-    },
-    {
-     "ship": "AGUIMES",
-     "arrived": "2026-12-30T10:58Z",
-     "announced": "2026-12-28T19:00Z",
-     "p10": "2026-12-28T18:10Z",
-     "p90": "2026-12-28T20:50Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "ANNE D",
-     "arrived": "2026-12-30T09:32Z",
-     "announced": "2026-12-30T10:00Z",
-     "p10": "2026-12-30T08:55Z",
-     "p90": "2026-12-30T12:00Z",
-     "in_range": "1"
-    },
-    {
-     "ship": "A2B ENERGY",
-     "arrived": "2026-12-30T08:41Z",
-     "announced": "2026-12-30T09:00Z",
-     "p10": "2026-12-30T07:55Z",
-     "p90": "2026-12-30T11:00Z",
-     "in_range": "1"
     }
    ]
   },
   "Singapore": {
-   "last": "2026-12-30T15:01Z",
-   "arrivals": 125,
-   "in_range": 0.248,
-   "loss_announced": 110.0,
-   "loss_forecast": 92.2,
-   "median_miss": 126,
+   "last": "2026-12-30T16:02Z",
+   "arrivals": 127,
+   "in_range": 0.244,
+   "loss_announced": 110.3,
+   "loss_forecast": 92.6,
+   "median_miss": 127,
    "change": null,
    "local": {
-    "arrivals": 60,
+    "arrivals": 62,
     "starts_after": 30,
-    "in_range": 0.867,
-    "loss": 50.9,
-    "loss_forecast": 66.0,
+    "in_range": 0.871,
+    "loss": 52.0,
+    "loss_forecast": 67.6,
     "change": null
    },
    "dropped": {
-    "changed destination": 167,
+    "changed destination": 169,
     "not seen at a quay": 12,
     "more than 48 h off": 0
    },
-   "on_the_way": 189,
+   "on_the_way": 191,
    "next": [
     {
-     "ship": "SHUO LONG 618",
-     "announced": "2026-12-30T15:30Z",
-     "low": "2026-12-30T14:40Z",
-     "high": "2026-12-30T17:20Z"
+     "ship": "KOTA HAKIM",
+     "announced": "2026-12-30T16:15Z",
+     "low": "2026-12-30T15:25Z",
+     "high": "2026-12-30T18:06Z"
     },
     {
-     "ship": "MSC CORINNA III",
-     "announced": "2026-12-30T15:30Z",
-     "low": "2026-12-30T14:40Z",
-     "high": "2026-12-30T17:20Z"
+     "ship": "CMA CGM BRAZIL",
+     "announced": "2026-12-30T16:15Z",
+     "low": "2026-12-30T15:49Z",
+     "high": "2026-12-30T17:30Z"
     },
     {
-     "ship": "ALS FIDES",
-     "announced": "2026-12-30T15:30Z",
-     "low": "2026-12-30T14:40Z",
-     "high": "2026-12-30T17:20Z"
+     "ship": "OMISHIMA",
+     "announced": "2026-12-30T16:30Z",
+     "low": "2026-12-30T15:25Z",
+     "high": "2026-12-30T18:30Z"
     },
     {
-     "ship": "ABUNDANT WARRIOR",
-     "announced": "2026-12-30T15:30Z",
-     "low": "2026-12-30T15:04Z",
-     "high": "2026-12-30T16:45Z"
+     "ship": "OLYMPIC LUCK",
+     "announced": "2026-12-30T16:30Z",
+     "low": "2026-12-30T15:55Z",
+     "high": "2026-12-30T17:57Z"
     },
     {
-     "ship": "EVER ALLY",
-     "announced": "2026-12-30T16:00Z",
-     "low": "2026-12-30T15:10Z",
-     "high": "2026-12-30T17:50Z"
+     "ship": "NEW HOPE",
+     "announced": "2026-12-30T17:00Z",
+     "low": "2026-12-30T15:55Z",
+     "high": "2026-12-30T19:00Z"
     },
     {
-     "ship": "MSC DUBAI VII",
-     "announced": "2026-12-30T16:00Z",
-     "low": "2026-12-30T15:10Z",
-     "high": "2026-12-30T17:50Z"
+     "ship": "BAO TONG HAI",
+     "announced": "2026-12-30T17:00Z",
+     "low": "2026-12-30T16:34Z",
+     "high": "2026-12-30T18:15Z"
     },
     {
-     "ship": "EVER ORIGIN",
-     "announced": "2026-12-30T16:00Z",
-     "low": "2026-12-30T15:34Z",
-     "high": "2026-12-30T17:15Z"
+     "ship": "SARITA NAREE",
+     "announced": "2026-12-30T17:00Z",
+     "low": "2026-12-30T16:34Z",
+     "high": "2026-12-30T18:15Z"
     },
     {
-     "ship": "CMA CGM NINGBO",
-     "announced": "2026-12-30T16:00Z",
-     "low": "2026-12-30T15:34Z",
-     "high": "2026-12-30T17:15Z"
+     "ship": "STARLIGHT",
+     "announced": "2026-12-30T17:00Z",
+     "low": "2026-12-30T16:34Z",
+     "high": "2026-12-30T18:15Z"
     }
    ],
    "latest": [
+    {
+     "ship": "SANTA LORETTA",
+     "arrived": "2026-12-30T10:35Z",
+     "announced": "2026-12-30T07:00Z",
+     "p10": "2026-12-30T06:10Z",
+     "p90": "2026-12-30T08:50Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "PEARL LEGO",
+     "arrived": "2026-12-30T12:55Z",
+     "announced": "2026-12-30T18:00Z",
+     "p10": "2026-12-30T17:10Z",
+     "p90": "2026-12-30T19:50Z",
+     "in_range": "0"
+    },
     {
      "ship": "YM MODESTY",
      "arrived": "2026-12-30T09:01Z",
@@ -264,22 +280,6 @@
      "p10": "2026-12-30T02:34Z",
      "p90": "2026-12-30T04:15Z",
      "in_range": "1"
-    },
-    {
-     "ship": "OOCL YOKOHAMA",
-     "arrived": "2026-12-30T03:31Z",
-     "announced": "2026-12-30T01:30Z",
-     "p10": "2026-12-30T01:04Z",
-     "p90": "2026-12-30T02:45Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "SPLENDOR",
-     "arrived": "2026-12-30T03:10Z",
-     "announced": "2026-12-30T01:00Z",
-     "p10": "2026-12-30T00:34Z",
-     "p90": "2026-12-30T02:15Z",
-     "in_range": "0"
     }
    ]
   }
