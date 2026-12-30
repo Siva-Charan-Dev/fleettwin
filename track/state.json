@@ -1,8 +1,8 @@
 {
  "meta": {
   "started": 1571856.0,
-  "last": 1576141.0,
-  "runs": 81,
+  "last": 1576201.0,
+  "runs": 82,
   "missed_hours": 2,
   "cancelled": 0,
   "codes": [
@@ -41,12 +41,12 @@
     96.2
    ],
    "start": 1571856.0,
-   "arrival": null,
+   "arrival": 1576095.0,
    "real_drive": 310.34061239942406,
    "due": 1577603.380013808,
    "first_eta": 1575600.0,
    "at_sea": -Infinity,
-   "arrival_from": ""
+   "arrival_from": "port"
   },
   {
    "id": "3424810-2",
@@ -65,12 +65,12 @@
     96.2
    ],
    "start": 1571856.0,
-   "arrival": null,
+   "arrival": 1576095.0,
    "real_drive": 428.90334354502477,
    "due": 1576708.4169546678,
    "first_eta": 1575600.0,
    "at_sea": -Infinity,
-   "arrival_from": ""
+   "arrival_from": "port"
   },
   {
    "id": "3424810-3",
@@ -89,12 +89,12 @@
     96.2
    ],
    "start": 1571856.0,
-   "arrival": null,
+   "arrival": 1576095.0,
    "real_drive": 624.4238095502632,
    "due": 1577743.191109049,
    "first_eta": 1575600.0,
    "at_sea": -Infinity,
-   "arrival_from": ""
+   "arrival_from": "port"
   },
   {
    "id": "3424811-1",
@@ -189,7 +189,7 @@
    "real_drive": 84.27259266102571,
    "due": 1577470.4271002896,
    "first_eta": 1575600.0,
-   "at_sea": 1576140.85,
+   "at_sea": 1576199.9666666666,
    "arrival_from": ""
   },
   {
@@ -213,7 +213,7 @@
    "real_drive": 644.2822334136665,
    "due": 1576644.344225311,
    "first_eta": 1575600.0,
-   "at_sea": 1576140.85,
+   "at_sea": 1576199.9666666666,
    "arrival_from": ""
   }
  ],
@@ -402,7 +402,7 @@
      "waiting": 0.0,
      "wasted": 0.0,
      "changes": 0.0,
-     "bookings": 2
+     "bookings": 3
     },
     "3424810-3": {
      "price": 0.0,
@@ -460,10 +460,6 @@
      "Contract",
      1576740.0
     ],
-    "3424810-2": [
-     "Own truck",
-     1576740.0
-    ],
     "3424810-3": [
      "Contract",
      1576740.0
@@ -479,6 +475,10 @@
     "3425146-1": [
      "Own truck",
      1576800.0
+    ],
+    "3424810-2": [
+     "Own truck",
+     1576620.0
     ]
    },
    "used": [
