@@ -1,27 +1,27 @@
 {
  "started": "2026-12-27T13:36Z",
- "updated": "2026-12-30T22:01Z",
- "runs": 91,
+ "updated": "2026-12-30T23:01Z",
+ "runs": 92,
  "missed_hours": 2,
  "cancelled": 0,
  "versions": 1,
- "tanks": 16,
+ "tanks": 17,
  "ships": 9,
  "by_position": 14,
  "engine_cheaper": 7,
- "same": 7,
+ "same": 8,
  "rule_cheaper": 2,
  "change": null,
  "planners": {
   "engine": {
-   "cost": 482.0,
-   "late": 0.125,
-   "bookings": 2.25
+   "cost": 477.7,
+   "late": 0.1176,
+   "bookings": 2.24
   },
   "rule": {
-   "cost": 562.9,
-   "late": 0.125,
-   "bookings": 1.62
+   "cost": 553.9,
+   "late": 0.1176,
+   "bookings": 1.65
   }
  },
  "open": [
@@ -43,24 +43,6 @@
    }
   },
   {
-   "tank": "3424810-1",
-   "ship": "MSC Violetta II",
-   "port": "Rauma",
-   "city": "Espoo",
-   "announced": "2026-12-30T11:20Z",
-   "arrived": "2026-12-30T12:15Z",
-   "due": "2026-12-31T13:23Z",
-   "engine": {
-    "haulier": "Contract",
-    "time": "2026-12-30T21:00Z",
-    "collected": true
-   },
-   "rule": {
-    "haulier": "Contract",
-    "time": "2026-12-30T23:00Z"
-   }
-  },
-  {
    "tank": "3424810-3",
    "ship": "MSC Violetta II",
    "port": "Rauma",
@@ -74,7 +56,8 @@
    },
    "rule": {
     "haulier": "Contract",
-    "time": "2026-12-30T23:00Z"
+    "time": "2026-12-30T23:00Z",
+    "collected": true
    }
   },
   {
@@ -91,7 +74,8 @@
    },
    "rule": {
     "haulier": "Regional",
-    "time": "2026-12-30T23:00Z"
+    "time": "2026-12-30T23:00Z",
+    "collected": true
    }
   },
   {
@@ -130,6 +114,20 @@
   }
  ],
  "latest": [
+  {
+   "tank": "3424810-1",
+   "ship": "MSC Violetta II",
+   "city": "Espoo",
+   "arrival": "2026-12-30T12:15Z",
+   "engine": {
+    "haulier": "Contract",
+    "cost": 409.3
+   },
+   "rule": {
+    "haulier": "Contract",
+    "cost": 409.3
+   }
+  },
   {
    "tank": "3425150-2",
    "ship": "Nordic Istria",
