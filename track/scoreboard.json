@@ -1,7 +1,7 @@
 {
  "started": "2026-12-27T13:36Z",
- "updated": "2026-12-29T23:01Z",
- "runs": 65,
+ "updated": "2026-12-30T00:01Z",
+ "runs": 66,
  "missed_hours": 2,
  "cancelled": 0,
  "versions": 1,
@@ -70,7 +70,8 @@
    "due": "2026-12-31T02:05Z",
    "engine": {
     "haulier": "Contract",
-    "time": "2026-12-30T00:00Z"
+    "time": "2026-12-30T00:00Z",
+    "collected": true
    },
    "rule": {
     "haulier": "Regional",
