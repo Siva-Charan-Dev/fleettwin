@@ -1,24 +1,24 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-30T12:02Z",
- "runs": 75,
+ "updated": "2026-12-30T13:01Z",
+ "runs": 76,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-30T12:02Z",
-   "arrivals": 84,
-   "in_range": 0.226,
-   "loss_announced": 169.9,
-   "loss_forecast": 149.8,
-   "median_miss": 158,
+   "last": "2026-12-30T13:01Z",
+   "arrivals": 88,
+   "in_range": 0.227,
+   "loss_announced": 165.9,
+   "loss_forecast": 146.0,
+   "median_miss": 165,
    "change": null,
    "local": {
-    "arrivals": 27,
+    "arrivals": 31,
     "starts_after": 30,
-    "in_range": 0.63,
-    "loss": 47.9,
-    "loss_forecast": 47.5,
+    "in_range": 0.645,
+    "loss": 46.1,
+    "loss_forecast": 49.9,
     "change": null
    },
    "dropped": {
@@ -26,7 +26,7 @@
     "not seen at a quay": 6,
     "more than 48 h off": 0
    },
-   "on_the_way": 59,
+   "on_the_way": 56,
    "next": [
     {
      "ship": "GEM DIANA",
@@ -79,6 +79,38 @@
    ],
    "latest": [
     {
+     "ship": "NORTHERN OSPREY",
+     "arrived": "2026-12-30T11:41Z",
+     "announced": "2026-12-30T11:30Z",
+     "p10": "2026-12-30T11:04Z",
+     "p90": "2026-12-30T12:45Z",
+     "in_range": "1"
+    },
+    {
+     "ship": "CADWELL",
+     "arrived": "2026-12-30T11:41Z",
+     "announced": "2026-12-30T08:45Z",
+     "p10": "2026-12-30T08:19Z",
+     "p90": "2026-12-30T10:00Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "HODAKA GALAXY",
+     "arrived": "2026-12-30T11:01Z",
+     "announced": "2026-12-30T06:45Z",
+     "p10": "2026-12-30T05:40Z",
+     "p90": "2026-12-30T08:45Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "KISO",
+     "arrived": "2026-12-30T11:06Z",
+     "announced": "2026-12-30T07:30Z",
+     "p10": "2026-12-30T07:04Z",
+     "p90": "2026-12-30T08:45Z",
+     "in_range": "0"
+    },
+    {
      "ship": "AGUIMES",
      "arrived": "2026-12-30T10:58Z",
      "announced": "2026-12-28T19:00Z",
@@ -109,114 +141,90 @@
      "p10": "2026-12-30T06:55Z",
      "p90": "2026-12-30T10:00Z",
      "in_range": "1"
-    },
-    {
-     "ship": "ATLANTIS ARKI",
-     "arrived": "2026-12-30T07:36Z",
-     "announced": "2026-12-30T06:00Z",
-     "p10": "2026-12-30T04:55Z",
-     "p90": "2026-12-30T08:00Z",
-     "in_range": "1"
-    },
-    {
-     "ship": "ANDROMEDA J",
-     "arrived": "2026-12-30T08:00Z",
-     "announced": "2026-12-30T05:15Z",
-     "p10": "2026-12-30T02:20Z",
-     "p90": "2026-12-30T08:10Z",
-     "in_range": "1"
-    },
-    {
-     "ship": "WILD PEONY",
-     "arrived": "2026-12-30T06:45Z",
-     "announced": "2026-12-30T04:00Z",
-     "p10": "2026-12-30T03:10Z",
-     "p90": "2026-12-30T05:50Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "MAZARINE",
-     "arrived": "2026-12-30T06:12Z",
-     "announced": "2026-12-30T07:00Z",
-     "p10": "2026-12-30T05:55Z",
-     "p90": "2026-12-30T09:00Z",
-     "in_range": "1"
     }
    ]
   },
   "Singapore": {
-   "last": "2026-12-30T12:02Z",
-   "arrivals": 123,
-   "in_range": 0.252,
-   "loss_announced": 109.3,
-   "loss_forecast": 91.5,
-   "median_miss": 122,
+   "last": "2026-12-30T13:01Z",
+   "arrivals": 124,
+   "in_range": 0.25,
+   "loss_announced": 110.1,
+   "loss_forecast": 92.4,
+   "median_miss": 126,
    "change": null,
    "local": {
-    "arrivals": 58,
+    "arrivals": 59,
     "starts_after": 30,
-    "in_range": 0.879,
-    "loss": 49.0,
-    "loss_forecast": 63.6,
+    "in_range": 0.864,
+    "loss": 51.3,
+    "loss_forecast": 65.9,
     "change": null
    },
    "dropped": {
-    "changed destination": 156,
-    "not seen at a quay": 9,
+    "changed destination": 162,
+    "not seen at a quay": 10,
     "more than 48 h off": 0
    },
-   "on_the_way": 182,
+   "on_the_way": 180,
    "next": [
-    {
-     "ship": "BONN EXPRESS",
-     "announced": "2026-12-30T12:30Z",
-     "low": "2026-12-30T12:04Z",
-     "high": "2026-12-30T13:45Z"
-    },
-    {
-     "ship": "LEONIDAS",
-     "announced": "2026-12-30T12:40Z",
-     "low": "2026-12-30T11:50Z",
-     "high": "2026-12-30T14:30Z"
-    },
-    {
-     "ship": "KARIYUSHI LEADER",
-     "announced": "2026-12-30T12:45Z",
-     "low": "2026-12-30T12:19Z",
-     "high": "2026-12-30T14:00Z"
-    },
-    {
-     "ship": "PEARL ORION",
-     "announced": "2026-12-30T13:00Z",
-     "low": "2026-12-30T11:10Z",
-     "high": "2026-12-30T15:21Z"
-    },
-    {
-     "ship": "SOUTHERN VENTURE",
-     "announced": "2026-12-30T13:00Z",
-     "low": "2026-12-30T11:55Z",
-     "high": "2026-12-30T15:00Z"
-    },
-    {
-     "ship": "MSC ROSA M",
-     "announced": "2026-12-30T13:00Z",
-     "low": "2026-12-30T12:10Z",
-     "high": "2026-12-30T14:50Z"
-    },
-    {
-     "ship": "ATLANTIC QUEEN",
-     "announced": "2026-12-30T13:00Z",
-     "low": "2026-12-30T12:25Z",
-     "high": "2026-12-30T14:27Z"
-    },
     {
      "ship": "SUNNY LIGER",
      "announced": "2026-12-30T13:30Z",
      "low": "2026-12-30T12:40Z",
      "high": "2026-12-30T15:20Z"
+    },
+    {
+     "ship": "ATLANTIC DRAGON",
+     "announced": "2026-12-30T13:45Z",
+     "low": "2026-12-30T13:19Z",
+     "high": "2026-12-30T15:00Z"
+    },
+    {
+     "ship": "KOMODO PARK",
+     "announced": "2026-12-30T14:00Z",
+     "low": "2026-12-30T13:25Z",
+     "high": "2026-12-30T15:27Z"
+    },
+    {
+     "ship": "SPATHI",
+     "announced": "2026-12-30T14:00Z",
+     "low": "2026-12-30T13:25Z",
+     "high": "2026-12-30T15:27Z"
+    },
+    {
+     "ship": "LH ANTHEA",
+     "announced": "2026-12-30T14:00Z",
+     "low": "2026-12-30T13:34Z",
+     "high": "2026-12-30T15:15Z"
+    },
+    {
+     "ship": "LADY THALASSA",
+     "announced": "2026-12-30T14:00Z",
+     "low": "2026-12-30T13:34Z",
+     "high": "2026-12-30T15:15Z"
+    },
+    {
+     "ship": "KUDURO",
+     "announced": "2026-12-30T14:00Z",
+     "low": "2026-12-30T13:34Z",
+     "high": "2026-12-30T15:15Z"
+    },
+    {
+     "ship": "RUI NING 20",
+     "announced": "2026-12-30T14:30Z",
+     "low": "2026-12-30T13:25Z",
+     "high": "2026-12-30T16:30Z"
     }
    ],
    "latest": [
+    {
+     "ship": "HOLLY EXPLORER",
+     "arrived": "2026-12-30T07:20Z",
+     "announced": "2026-12-30T14:20Z",
+     "p10": "2026-12-30T13:30Z",
+     "p90": "2026-12-30T16:10Z",
+     "in_range": "0"
+    },
     {
      "ship": "DURBAN HIGHWAY",
      "arrived": "2026-12-30T04:36Z",
@@ -271,14 +279,6 @@
      "announced": "2026-12-30T02:15Z",
      "p10": "2026-12-30T01:49Z",
      "p90": "2026-12-30T03:30Z",
-     "in_range": "1"
-    },
-    {
-     "ship": "HMM NARAE",
-     "arrived": "2026-12-30T02:40Z",
-     "announced": "2026-12-30T02:00Z",
-     "p10": "2026-12-30T01:10Z",
-     "p90": "2026-12-30T03:50Z",
      "in_range": "1"
     }
    ]
