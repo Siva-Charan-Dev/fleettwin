@@ -1,24 +1,24 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-31T09:02Z",
- "runs": 99,
+ "updated": "2026-12-31T10:01Z",
+ "runs": 100,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-31T09:02Z",
-   "arrivals": 113,
-   "in_range": 0.204,
-   "loss_announced": 183.6,
-   "loss_forecast": 163.3,
+   "last": "2026-12-31T10:01Z",
+   "arrivals": 116,
+   "in_range": 0.207,
+   "loss_announced": 186.3,
+   "loss_forecast": 165.8,
    "median_miss": 165,
    "change": null,
    "local": {
-    "arrivals": 53,
+    "arrivals": 56,
     "starts_after": 30,
-    "in_range": 0.717,
-    "loss": 88.0,
-    "loss_forecast": 106.2,
+    "in_range": 0.714,
+    "loss": 94.4,
+    "loss_forecast": 114.5,
     "change": null
    },
    "dropped": {
@@ -26,20 +26,8 @@
     "not seen at a quay": 10,
     "more than 48 h off": 1
    },
-   "on_the_way": 59,
+   "on_the_way": 56,
    "next": [
-    {
-     "ship": "CMA CGM PARANAGUA",
-     "announced": "2026-12-31T10:00Z",
-     "low": "2026-12-31T08:55Z",
-     "high": "2026-12-31T12:00Z"
-    },
-    {
-     "ship": "RAGNA",
-     "announced": "2026-12-31T10:00Z",
-     "low": "2026-12-31T08:55Z",
-     "high": "2026-12-31T12:00Z"
-    },
     {
      "ship": "ORANESS",
      "announced": "2026-12-31T11:00Z",
@@ -75,9 +63,45 @@
      "announced": "2026-12-31T12:00Z",
      "low": "2026-12-31T11:34Z",
      "high": "2026-12-31T13:15Z"
+    },
+    {
+     "ship": "ODYSSEAS",
+     "announced": "2026-12-31T12:00Z",
+     "low": "2026-12-31T10:55Z",
+     "high": "2026-12-31T14:00Z"
+    },
+    {
+     "ship": "PAROSHIP",
+     "announced": "2026-12-31T12:00Z",
+     "low": "2026-12-31T11:25Z",
+     "high": "2026-12-31T13:27Z"
     }
    ],
    "latest": [
+    {
+     "ship": "EDITH MAERSK",
+     "arrived": "2026-12-31T08:15Z",
+     "announced": "2026-12-31T06:00Z",
+     "p10": "2026-12-31T04:55Z",
+     "p90": "2026-12-31T08:00Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "CHARLOTTE ESSBERGER",
+     "arrived": "2026-12-31T07:58Z",
+     "announced": "2026-12-31T06:00Z",
+     "p10": "2026-12-31T04:55Z",
+     "p90": "2026-12-31T08:00Z",
+     "in_range": "1"
+    },
+    {
+     "ship": "STENA FORETELLER",
+     "arrived": "2026-12-31T08:44Z",
+     "announced": "2026-12-30T08:00Z",
+     "p10": "2026-12-30T06:55Z",
+     "p90": "2026-12-30T10:00Z",
+     "in_range": "0"
+    },
     {
      "ship": "CHEM ALTAMIRA",
      "arrived": "2026-12-31T07:49Z",
@@ -117,86 +141,32 @@
      "p10": "2026-12-31T03:10Z",
      "p90": "2026-12-31T07:21Z",
      "in_range": "1"
-    },
-    {
-     "ship": "STEN MOSTER",
-     "arrived": "2026-12-31T04:40Z",
-     "announced": "2026-12-29T18:00Z",
-     "p10": "2026-12-29T17:25Z",
-     "p90": "2026-12-29T19:27Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "PIS SUMBAWA",
-     "arrived": "2026-12-31T02:46Z",
-     "announced": "2026-12-31T02:00Z",
-     "p10": "2026-12-31T00:55Z",
-     "p90": "2026-12-31T04:00Z",
-     "in_range": "1"
-    },
-    {
-     "ship": "LION",
-     "arrived": "2026-12-31T02:26Z",
-     "announced": "2026-12-31T00:10Z",
-     "p10": "2026-12-30T23:05Z",
-     "p90": "2026-12-31T02:10Z",
-     "in_range": "0"
     }
    ]
   },
   "Singapore": {
-   "last": "2026-12-31T09:02Z",
-   "arrivals": 170,
-   "in_range": 0.241,
-   "loss_announced": 110.0,
-   "loss_forecast": 92.3,
+   "last": "2026-12-31T10:01Z",
+   "arrivals": 172,
+   "in_range": 0.244,
+   "loss_announced": 109.4,
+   "loss_forecast": 91.5,
    "median_miss": 122,
    "change": null,
    "local": {
-    "arrivals": 104,
+    "arrivals": 106,
     "starts_after": 30,
-    "in_range": 0.856,
-    "loss": 49.1,
-    "loss_forecast": 65.9,
+    "in_range": 0.858,
+    "loss": 48.6,
+    "loss_forecast": 65.2,
     "change": null
    },
    "dropped": {
-    "changed destination": 230,
-    "not seen at a quay": 20,
+    "changed destination": 234,
+    "not seen at a quay": 21,
     "more than 48 h off": 0
    },
-   "on_the_way": 196,
+   "on_the_way": 198,
    "next": [
-    {
-     "ship": "JOSCO DEZHOU",
-     "announced": "2026-12-31T09:30Z",
-     "low": "2026-12-31T08:40Z",
-     "high": "2026-12-31T11:20Z"
-    },
-    {
-     "ship": "ORION TRADER",
-     "announced": "2026-12-31T09:30Z",
-     "low": "2026-12-31T09:04Z",
-     "high": "2026-12-31T10:45Z"
-    },
-    {
-     "ship": "OTSL APHRODITE",
-     "announced": "2026-12-31T09:45Z",
-     "low": "2026-12-31T09:10Z",
-     "high": "2026-12-31T11:12Z"
-    },
-    {
-     "ship": "INTEGRA",
-     "announced": "2026-12-31T10:00Z",
-     "low": "2026-12-31T09:34Z",
-     "high": "2026-12-31T11:15Z"
-    },
-    {
-     "ship": "BARNACLE",
-     "announced": "2026-12-31T10:00Z",
-     "low": "2026-12-31T09:34Z",
-     "high": "2026-12-31T11:15Z"
-    },
     {
      "ship": "MINERVA PISCES",
      "announced": "2026-12-31T10:15Z",
@@ -214,9 +184,55 @@
      "announced": "2026-12-31T10:30Z",
      "low": "2026-12-31T09:55Z",
      "high": "2026-12-31T11:57Z"
+    },
+    {
+     "ship": "DESERT LEOPARD",
+     "announced": "2026-12-31T10:45Z",
+     "low": "2026-12-31T10:19Z",
+     "high": "2026-12-31T12:00Z"
+    },
+    {
+     "ship": "POLAR STAR",
+     "announced": "2026-12-31T11:00Z",
+     "low": "2026-12-31T10:25Z",
+     "high": "2026-12-31T12:27Z"
+    },
+    {
+     "ship": "ANEMON",
+     "announced": "2026-12-31T11:00Z",
+     "low": "2026-12-31T10:10Z",
+     "high": "2026-12-31T12:50Z"
+    },
+    {
+     "ship": "ROTTERDAM",
+     "announced": "2026-12-31T11:00Z",
+     "low": "2026-12-31T10:10Z",
+     "high": "2026-12-31T12:50Z"
+    },
+    {
+     "ship": "AUREA GLORY",
+     "announced": "2026-12-31T11:15Z",
+     "low": "2026-12-31T10:49Z",
+     "high": "2026-12-31T12:30Z"
     }
    ],
    "latest": [
+    {
+     "ship": "WORLD SPIRIT",
+     "arrived": "2026-12-31T04:08Z",
+     "announced": "2026-12-31T03:00Z",
+     "p10": "2026-12-31T02:34Z",
+     "p90": "2026-12-31T04:15Z",
+     "in_range": "1"
+    },
+    {
+     "ship": "APNOIA",
+     "arrived": "2026-12-31T04:15Z",
+     "announced": "2026-12-31T02:00Z",
+     "p10": "2026-12-31T01:10Z",
+     "p90": "2026-12-31T03:50Z",
+     "in_range": "0"
+    },
     {
      "ship": "AS ANNE",
      "arrived": "2026-12-31T03:46Z",
@@ -263,22 +279,6 @@
      "announced": "2026-12-31T00:01Z",
      "p10": "2026-12-30T23:35Z",
      "p90": "2026-12-31T01:16Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "WOODY",
-     "arrived": "2026-12-31T00:15Z",
-     "announced": "2026-12-30T23:00Z",
-     "p10": "2026-12-30T22:25Z",
-     "p90": "2026-12-31T00:27Z",
-     "in_range": "1"
-    },
-    {
-     "ship": "EVER FAITH",
-     "arrived": "2026-12-31T00:35Z",
-     "announced": "2026-12-30T22:30Z",
-     "p10": "2026-12-30T21:40Z",
-     "p90": "2026-12-31T00:20Z",
      "in_range": "0"
     }
    ]
