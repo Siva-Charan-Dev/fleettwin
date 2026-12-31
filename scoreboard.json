@@ -1,24 +1,24 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-31T00:02Z",
- "runs": 89,
+ "updated": "2026-12-31T01:01Z",
+ "runs": 90,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-31T00:02Z",
-   "arrivals": 102,
-   "in_range": 0.196,
-   "loss_announced": 175.5,
-   "loss_forecast": 154.9,
-   "median_miss": 165,
+   "last": "2026-12-31T01:01Z",
+   "arrivals": 104,
+   "in_range": 0.192,
+   "loss_announced": 183.5,
+   "loss_forecast": 162.9,
+   "median_miss": 170,
    "change": null,
    "local": {
-    "arrivals": 42,
+    "arrivals": 44,
     "starts_after": 30,
-    "in_range": 0.714,
-    "loss": 58.2,
-    "loss_forecast": 71.0,
+    "in_range": 0.705,
+    "loss": 76.7,
+    "loss_forecast": 93.5,
     "change": null
    },
    "dropped": {
@@ -26,14 +26,8 @@
     "not seen at a quay": 7,
     "more than 48 h off": 1
    },
-   "on_the_way": 62,
+   "on_the_way": 63,
    "next": [
-    {
-     "ship": "LION",
-     "announced": "2026-12-31T00:10Z",
-     "low": "2026-12-30T23:05Z",
-     "high": "2026-12-31T02:10Z"
-    },
     {
      "ship": "PIS SUMBAWA",
      "announced": "2026-12-31T02:00Z",
@@ -47,22 +41,28 @@
      "high": "2026-12-31T05:00Z"
     },
     {
-     "ship": "ATHENIAN HARMONY",
-     "announced": "2026-12-31T04:00Z",
-     "low": "2026-12-31T02:55Z",
-     "high": "2026-12-31T06:00Z"
-    },
-    {
      "ship": "MERONAS",
      "announced": "2026-12-31T04:00Z",
      "low": "2026-12-31T03:25Z",
      "high": "2026-12-31T05:27Z"
     },
     {
+     "ship": "ATHENIAN HARMONY",
+     "announced": "2026-12-31T04:10Z",
+     "low": "2026-12-31T03:35Z",
+     "high": "2026-12-31T05:37Z"
+    },
+    {
      "ship": "LURO",
      "announced": "2026-12-31T05:00Z",
      "low": "2026-12-31T03:10Z",
      "high": "2026-12-31T07:21Z"
+    },
+    {
+     "ship": "MARCILIO DIAS",
+     "announced": "2026-12-31T05:00Z",
+     "low": "2026-12-31T04:25Z",
+     "high": "2026-12-31T06:27Z"
     },
     {
      "ship": "STENA FREIGHTER",
@@ -78,6 +78,22 @@
     }
    ],
    "latest": [
+    {
+     "ship": "ELLEN ESSBERGER",
+     "arrived": "2026-12-30T23:04Z",
+     "announced": "2026-12-29T12:00Z",
+     "p10": "2026-12-29T11:34Z",
+     "p90": "2026-12-29T13:15Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "RMS CUXHAVEN",
+     "arrived": "2026-12-30T23:19Z",
+     "announced": "2026-12-30T19:00Z",
+     "p10": "2026-12-30T17:10Z",
+     "p90": "2026-12-30T21:21Z",
+     "in_range": "0"
+    },
     {
      "ship": "FURE SKAGEN",
      "arrived": "2026-12-30T22:53Z",
@@ -125,77 +141,37 @@
      "p10": "2026-12-29T13:58Z",
      "p90": "2026-12-29T16:38Z",
      "in_range": "0"
-    },
-    {
-     "ship": "EXPRESS SPAIN",
-     "arrived": "2026-12-30T19:51Z",
-     "announced": "2026-12-30T16:00Z",
-     "p10": "2026-12-30T14:10Z",
-     "p90": "2026-12-30T18:21Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "CONTAINERSHIPSAURORA",
-     "arrived": "2026-12-30T18:50Z",
-     "announced": "2026-12-30T16:00Z",
-     "p10": "2026-12-30T15:25Z",
-     "p90": "2026-12-30T17:27Z",
-     "in_range": "0"
     }
    ]
   },
   "Singapore": {
-   "last": "2026-12-31T00:02Z",
-   "arrivals": 151,
-   "in_range": 0.245,
-   "loss_announced": 113.8,
-   "loss_forecast": 96.2,
+   "last": "2026-12-31T01:01Z",
+   "arrivals": 153,
+   "in_range": 0.248,
+   "loss_announced": 113.3,
+   "loss_forecast": 95.7,
    "median_miss": 122,
    "change": null,
    "local": {
-    "arrivals": 85,
+    "arrivals": 87,
     "starts_after": 30,
-    "in_range": 0.859,
-    "loss": 50.8,
-    "loss_forecast": 67.0,
+    "in_range": 0.862,
+    "loss": 51.3,
+    "loss_forecast": 66.9,
     "change": null
    },
    "dropped": {
-    "changed destination": 208,
+    "changed destination": 211,
     "not seen at a quay": 16,
     "more than 48 h off": 0
    },
-   "on_the_way": 184,
+   "on_the_way": 185,
    "next": [
     {
-     "ship": "CAN0PUS",
-     "announced": "2026-12-31T00:45Z",
-     "low": "2026-12-31T00:19Z",
-     "high": "2026-12-31T02:00Z"
-    },
-    {
-     "ship": "AS PENELOPE",
-     "announced": "2026-12-31T01:00Z",
-     "low": "2026-12-31T00:34Z",
-     "high": "2026-12-31T02:15Z"
-    },
-    {
-     "ship": "RICHMOND",
-     "announced": "2026-12-31T01:00Z",
-     "low": "2026-12-30T23:55Z",
-     "high": "2026-12-31T03:00Z"
-    },
-    {
-     "ship": "PROMINENT ACE",
-     "announced": "2026-12-31T01:00Z",
-     "low": "2026-12-31T00:10Z",
-     "high": "2026-12-31T02:50Z"
-    },
-    {
-     "ship": "ONE SOLIDARITY",
-     "announced": "2026-12-31T01:00Z",
-     "low": "2026-12-31T00:34Z",
-     "high": "2026-12-31T02:15Z"
+     "ship": "BRIDGE",
+     "announced": "2026-12-31T01:30Z",
+     "low": "2026-12-31T01:04Z",
+     "high": "2026-12-31T02:45Z"
     },
     {
      "ship": "ANGLO MARIMAR",
@@ -214,9 +190,49 @@
      "announced": "2026-12-31T02:00Z",
      "low": "2026-12-31T01:10Z",
      "high": "2026-12-31T03:50Z"
+    },
+    {
+     "ship": "APNOIA",
+     "announced": "2026-12-31T02:00Z",
+     "low": "2026-12-31T01:10Z",
+     "high": "2026-12-31T03:50Z"
+    },
+    {
+     "ship": "AH SHIN",
+     "announced": "2026-12-31T02:00Z",
+     "low": "2026-12-31T01:25Z",
+     "high": "2026-12-31T03:27Z"
+    },
+    {
+     "ship": "THEOSKEPASTI S",
+     "announced": "2026-12-31T02:00Z",
+     "low": "2026-12-31T01:34Z",
+     "high": "2026-12-31T03:15Z"
+    },
+    {
+     "ship": "STAR JEANNETTE",
+     "announced": "2026-12-31T02:00Z",
+     "low": "2026-12-31T01:34Z",
+     "high": "2026-12-31T03:15Z"
     }
    ],
    "latest": [
+    {
+     "ship": "CAPE SYROS",
+     "arrived": "2026-12-30T20:20Z",
+     "announced": "2026-12-30T19:30Z",
+     "p10": "2026-12-30T18:25Z",
+     "p90": "2026-12-30T21:30Z",
+     "in_range": "1"
+    },
+    {
+     "ship": "BZ CHONGFU",
+     "arrived": "2026-12-30T20:05Z",
+     "announced": "2026-12-31T00:01Z",
+     "p10": "2026-12-30T23:11Z",
+     "p90": "2026-12-31T01:52Z",
+     "in_range": "0"
+    },
     {
      "ship": "ANBIEN BAY",
      "arrived": "2026-12-30T19:46Z",
@@ -263,22 +279,6 @@
      "announced": "2026-12-30T15:30Z",
      "p10": "2026-12-30T14:40Z",
      "p90": "2026-12-30T17:20Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "KOTA HAKIM",
-     "arrived": "2026-12-30T17:25Z",
-     "announced": "2026-12-30T16:15Z",
-     "p10": "2026-12-30T15:25Z",
-     "p90": "2026-12-30T18:06Z",
-     "in_range": "1"
-    },
-    {
-     "ship": "JOGELA",
-     "arrived": "2026-12-30T18:03Z",
-     "announced": "2026-12-30T15:00Z",
-     "p10": "2026-12-30T14:34Z",
-     "p90": "2026-12-30T16:15Z",
      "in_range": "0"
     }
    ]
