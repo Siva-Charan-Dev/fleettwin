@@ -95,3 +95,4 @@ decided_at,planner,tank,ship,announced,arrived,from_haulier,from_time,to_haulier
 2026-12-30T17:01Z,engine,3424811-2,MSC Suederoog F,2026-12-31T19:58Z,,Own truck,2026-12-31T10:00Z,Own truck,2027-01-01T00:00Z,50fa44de
 2026-12-30T17:01Z,rule,3424811-1,MSC Suederoog F,2026-12-31T19:58Z,,Contract,2026-12-31T16:00Z,Contract,2027-01-01T05:00Z,50fa44de
 2026-12-30T17:01Z,rule,3424811-2,MSC Suederoog F,2026-12-31T19:58Z,,Own truck,2026-12-31T16:00Z,Own truck,2027-01-01T05:00Z,50fa44de
+2026-12-31T23:01Z,engine,3424811-2,MSC Suederoog F,2026-12-31T19:58Z,,Own truck,2027-01-01T00:00Z,Own truck,2027-01-01T06:00Z,50fa44de
