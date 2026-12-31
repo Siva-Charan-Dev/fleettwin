@@ -1,24 +1,24 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-31T08:02Z",
- "runs": 98,
+ "updated": "2026-12-31T09:02Z",
+ "runs": 99,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-31T08:02Z",
-   "arrivals": 110,
-   "in_range": 0.2,
-   "loss_announced": 185.3,
-   "loss_forecast": 164.9,
+   "last": "2026-12-31T09:02Z",
+   "arrivals": 113,
+   "in_range": 0.204,
+   "loss_announced": 183.6,
+   "loss_forecast": 163.3,
    "median_miss": 165,
    "change": null,
    "local": {
-    "arrivals": 50,
+    "arrivals": 53,
     "starts_after": 30,
-    "in_range": 0.72,
-    "loss": 88.5,
-    "loss_forecast": 106.3,
+    "in_range": 0.717,
+    "loss": 88.0,
+    "loss_forecast": 106.2,
     "change": null
    },
    "dropped": {
@@ -26,7 +26,7 @@
     "not seen at a quay": 10,
     "more than 48 h off": 1
    },
-   "on_the_way": 61,
+   "on_the_way": 59,
    "next": [
     {
      "ship": "CMA CGM PARANAGUA",
@@ -39,12 +39,6 @@
      "announced": "2026-12-31T10:00Z",
      "low": "2026-12-31T08:55Z",
      "high": "2026-12-31T12:00Z"
-    },
-    {
-     "ship": "COSCOSHIPPING GALAXY",
-     "announced": "2026-12-31T10:00Z",
-     "low": "2026-12-31T09:34Z",
-     "high": "2026-12-31T11:15Z"
     },
     {
      "ship": "ORANESS",
@@ -75,9 +69,39 @@
      "announced": "2026-12-31T12:00Z",
      "low": "2026-12-31T11:10Z",
      "high": "2026-12-31T13:50Z"
+    },
+    {
+     "ship": "COSCOSHIPPING GALAXY",
+     "announced": "2026-12-31T12:00Z",
+     "low": "2026-12-31T11:34Z",
+     "high": "2026-12-31T13:15Z"
     }
    ],
    "latest": [
+    {
+     "ship": "CHEM ALTAMIRA",
+     "arrived": "2026-12-31T07:49Z",
+     "announced": "2026-12-30T22:45Z",
+     "p10": "2026-12-30T22:19Z",
+     "p90": "2026-12-31T00:00Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "MARCILIO DIAS",
+     "arrived": "2026-12-31T07:10Z",
+     "announced": "2026-12-31T05:00Z",
+     "p10": "2026-12-31T04:25Z",
+     "p90": "2026-12-31T06:27Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "HERMINE",
+     "arrived": "2026-12-31T07:18Z",
+     "announced": "2026-12-31T08:00Z",
+     "p10": "2026-12-31T06:55Z",
+     "p90": "2026-12-31T10:00Z",
+     "in_range": "1"
+    },
     {
      "ship": "MERONAS",
      "arrived": "2026-12-31T06:18Z",
@@ -117,106 +141,90 @@
      "p10": "2026-12-30T23:05Z",
      "p90": "2026-12-31T02:10Z",
      "in_range": "0"
-    },
-    {
-     "ship": "MAERSK ADRIATIC",
-     "arrived": "2026-12-31T01:00Z",
-     "announced": "2026-12-30T22:00Z",
-     "p10": "2026-12-30T21:25Z",
-     "p90": "2026-12-30T23:27Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "ELLEN ESSBERGER",
-     "arrived": "2026-12-30T23:04Z",
-     "announced": "2026-12-29T12:00Z",
-     "p10": "2026-12-29T11:34Z",
-     "p90": "2026-12-29T13:15Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "RMS CUXHAVEN",
-     "arrived": "2026-12-30T23:19Z",
-     "announced": "2026-12-30T19:00Z",
-     "p10": "2026-12-30T17:10Z",
-     "p90": "2026-12-30T21:21Z",
-     "in_range": "0"
     }
    ]
   },
   "Singapore": {
-   "last": "2026-12-31T08:02Z",
-   "arrivals": 169,
-   "in_range": 0.243,
-   "loss_announced": 110.5,
-   "loss_forecast": 92.7,
+   "last": "2026-12-31T09:02Z",
+   "arrivals": 170,
+   "in_range": 0.241,
+   "loss_announced": 110.0,
+   "loss_forecast": 92.3,
    "median_miss": 122,
    "change": null,
    "local": {
-    "arrivals": 103,
+    "arrivals": 104,
     "starts_after": 30,
-    "in_range": 0.854,
-    "loss": 49.4,
-    "loss_forecast": 66.4,
+    "in_range": 0.856,
+    "loss": 49.1,
+    "loss_forecast": 65.9,
     "change": null
    },
    "dropped": {
-    "changed destination": 227,
+    "changed destination": 230,
     "not seen at a quay": 20,
     "more than 48 h off": 0
    },
-   "on_the_way": 192,
+   "on_the_way": 196,
    "next": [
-    {
-     "ship": "PACIFIC JET",
-     "announced": "2026-12-31T08:30Z",
-     "low": "2026-12-31T08:04Z",
-     "high": "2026-12-31T09:45Z"
-    },
-    {
-     "ship": "SOFRANA SURVILLE",
-     "announced": "2026-12-31T08:30Z",
-     "low": "2026-12-31T08:04Z",
-     "high": "2026-12-31T09:45Z"
-    },
-    {
-     "ship": "BH QINHUANGDAO",
-     "announced": "2026-12-31T08:45Z",
-     "low": "2026-12-31T08:19Z",
-     "high": "2026-12-31T10:00Z"
-    },
-    {
-     "ship": "YIDA 8",
-     "announced": "2026-12-31T09:00Z",
-     "low": "2026-12-31T08:25Z",
-     "high": "2026-12-31T10:27Z"
-    },
-    {
-     "ship": "AL DAFNA",
-     "announced": "2026-12-31T09:00Z",
-     "low": "2026-12-31T08:34Z",
-     "high": "2026-12-31T10:15Z"
-    },
-    {
-     "ship": "RODOS",
-     "announced": "2026-12-31T09:00Z",
-     "low": "2026-12-31T08:34Z",
-     "high": "2026-12-31T10:15Z"
-    },
-    {
-     "ship": "MINERAL CIRRUS",
-     "announced": "2026-12-31T09:00Z",
-     "low": "2026-12-31T08:34Z",
-     "high": "2026-12-31T10:15Z"
-    },
     {
      "ship": "JOSCO DEZHOU",
      "announced": "2026-12-31T09:30Z",
      "low": "2026-12-31T08:40Z",
      "high": "2026-12-31T11:20Z"
+    },
+    {
+     "ship": "ORION TRADER",
+     "announced": "2026-12-31T09:30Z",
+     "low": "2026-12-31T09:04Z",
+     "high": "2026-12-31T10:45Z"
+    },
+    {
+     "ship": "OTSL APHRODITE",
+     "announced": "2026-12-31T09:45Z",
+     "low": "2026-12-31T09:10Z",
+     "high": "2026-12-31T11:12Z"
+    },
+    {
+     "ship": "INTEGRA",
+     "announced": "2026-12-31T10:00Z",
+     "low": "2026-12-31T09:34Z",
+     "high": "2026-12-31T11:15Z"
+    },
+    {
+     "ship": "BARNACLE",
+     "announced": "2026-12-31T10:00Z",
+     "low": "2026-12-31T09:34Z",
+     "high": "2026-12-31T11:15Z"
+    },
+    {
+     "ship": "MINERVA PISCES",
+     "announced": "2026-12-31T10:15Z",
+     "low": "2026-12-31T09:40Z",
+     "high": "2026-12-31T11:42Z"
+    },
+    {
+     "ship": "KOTA NABIL",
+     "announced": "2026-12-31T10:30Z",
+     "low": "2026-12-31T10:04Z",
+     "high": "2026-12-31T11:45Z"
+    },
+    {
+     "ship": "LOWLANDS SHARK",
+     "announced": "2026-12-31T10:30Z",
+     "low": "2026-12-31T09:55Z",
+     "high": "2026-12-31T11:57Z"
     }
    ],
    "latest": [
+    {
+     "ship": "AS ANNE",
+     "arrived": "2026-12-31T03:46Z",
+     "announced": "2026-12-31T02:30Z",
+     "p10": "2026-12-31T02:04Z",
+     "p90": "2026-12-31T03:45Z",
+     "in_range": "0"
+    },
     {
      "ship": "AS PENELOPE",
      "arrived": "2026-12-31T03:48Z",
@@ -271,14 +279,6 @@
      "announced": "2026-12-30T22:30Z",
      "p10": "2026-12-30T21:40Z",
      "p90": "2026-12-31T00:20Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "DING HENG 38",
-     "arrived": "2026-12-31T00:55Z",
-     "announced": "2026-12-30T22:00Z",
-     "p10": "2026-12-30T21:10Z",
-     "p90": "2026-12-30T23:50Z",
      "in_range": "0"
     }
    ]
