@@ -1,8 +1,8 @@
 {
  "meta": {
   "started": 1571856.0,
-  "last": 1576777.0,
-  "runs": 93,
+  "last": 1576801.0,
+  "runs": 94,
   "missed_hours": 2,
   "cancelled": 0,
   "codes": [
@@ -22,69 +22,8 @@
   "3425380",
   "3425381"
  ],
- "done": {
-  "3424810-3": {
-   "rule": {
-    "price": 525.9000000000001,
-    "waiting": 0.0,
-    "wasted": 0.0,
-    "changes": 0.0,
-    "bookings": 2,
-    "id": "3424810-3",
-    "ship": "3424810",
-    "eta": 1576040.0,
-    "haulier": "Contract",
-    "pickup": 1576740.0,
-    "late_h": 0.0,
-    "late": 0.0,
-    "cost": 525.9000000000001,
-    "finished": 1576741.0
-   }
-  },
-  "3425150-1": {
-   "rule": {
-    "price": 200.2,
-    "waiting": 0.0,
-    "wasted": 0.0,
-    "changes": 0.0,
-    "bookings": 2,
-    "id": "3425150-1",
-    "ship": "3425150",
-    "eta": 1576290.0,
-    "haulier": "Regional",
-    "pickup": 1576740.0,
-    "late_h": 0.0,
-    "late": 0.0,
-    "cost": 200.2,
-    "finished": 1576741.0
-   }
-  }
- },
+ "done": {},
  "tanks": [
-  {
-   "id": "3424810-3",
-   "ship": "3424810",
-   "name": "MSC Violetta II",
-   "port": "Rauma",
-   "city": "Kouvola",
-   "km": 369,
-   "drive": 430.63711003466426,
-   "eta": 1576040.0,
-   "q": [
-    -18.2,
-    -5.0,
-    10.0,
-    43.8,
-    96.2
-   ],
-   "start": 1571856.0,
-   "arrival": 1576095.0,
-   "real_drive": 624.4238095502632,
-   "due": 1577743.191109049,
-   "first_eta": 1575600.0,
-   "at_sea": -Infinity,
-   "arrival_from": "port"
-  },
   {
    "id": "3424811-1",
    "ship": "3424811",
@@ -132,73 +71,15 @@
    "first_eta": 1574160.0,
    "at_sea": -Infinity,
    "arrival_from": ""
-  },
-  {
-   "id": "3425146-1",
-   "ship": "3425146",
-   "name": "Alexander B",
-   "port": "Helsinki Vuosaari",
-   "city": "Lahti",
-   "km": 116,
-   "drive": 152.258110075677,
-   "eta": 1575330.0,
-   "q": [
-    -42.1,
-    -15.0,
-    11.0,
-    60.0,
-    128.1
-   ],
-   "start": 1571856.0,
-   "arrival": 1575299.0666666667,
-   "real_drive": 140.07746126962283,
-   "due": 1577254.0757409357,
-   "first_eta": 1575600.0,
-   "at_sea": 1575180.5166666666,
-   "arrival_from": "position"
-  },
-  {
-   "id": "3425150-1",
-   "ship": "3425150",
-   "name": "Nordic Istria",
-   "port": "Helsinki Vuosaari",
-   "city": "Porvoo",
-   "km": 43,
-   "drive": 84.27259266102571,
-   "eta": 1576290.0,
-   "q": [
-    -18.2,
-    -5.0,
-    10.0,
-    43.8,
-    96.2
-   ],
-   "start": 1571856.0,
-   "arrival": 1576258.8333333333,
-   "real_drive": 84.27259266102571,
-   "due": 1577470.4271002896,
-   "first_eta": 1575600.0,
-   "at_sea": 1576199.9666666666,
-   "arrival_from": "position"
   }
  ],
  "desks": {
   "engine": {
    "open": [
-    "3424810-3",
     "3424811-1",
-    "3424811-2",
-    "3425146-1",
-    "3425150-1"
+    "3424811-2"
    ],
    "bill": {
-    "3424810-3": {
-     "price": 0.0,
-     "waiting": 0.0,
-     "wasted": 0.0,
-     "changes": 0.0,
-     "bookings": 1
-    },
     "3424811-1": {
      "price": 0.0,
      "waiting": 0.0,
@@ -212,35 +93,9 @@
      "wasted": 0.0,
      "changes": 0.0,
      "bookings": 5
-    },
-    "3425146-1": {
-     "price": 0.0,
-     "waiting": 0.0,
-     "wasted": 0.0,
-     "changes": 0.0,
-     "bookings": 1
-    },
-    "3425150-1": {
-     "price": 0.0,
-     "waiting": 0.0,
-     "wasted": 0.0,
-     "changes": 0.0,
-     "bookings": 1
     }
    },
    "booked": {
-    "3424810-3": [
-     "Own truck",
-     1576800.0
-    ],
-    "3425146-1": [
-     "Own truck",
-     1576800.0
-    ],
-    "3425150-1": [
-     "Contract",
-     1576800.0
-    ],
     "3424811-1": [
      "Own truck",
      1578180.0
@@ -322,14 +177,31 @@
      "Rauma",
      1094,
      1
+    ],
+    [
+     "Own truck",
+     "Rauma",
+     1095,
+     1
+    ],
+    [
+     "Own truck",
+     "Helsinki Vuosaari",
+     1095,
+     1
+    ],
+    [
+     "Contract",
+     "Helsinki Vuosaari",
+     1095,
+     1
     ]
    ]
   },
   "rule": {
    "open": [
     "3424811-1",
-    "3424811-2",
-    "3425146-1"
+    "3424811-2"
    ],
    "bill": {
     "3424811-1": {
@@ -345,20 +217,9 @@
      "wasted": 0.0,
      "changes": 0.0,
      "bookings": 5
-    },
-    "3425146-1": {
-     "price": 0.0,
-     "waiting": 0.0,
-     "wasted": 0.0,
-     "changes": 0.0,
-     "bookings": 3
     }
    },
    "booked": {
-    "3425146-1": [
-     "Own truck",
-     1576800.0
-    ],
     "3424811-1": [
      "Contract",
      1578540.0
@@ -445,6 +306,12 @@
      "Regional",
      "Helsinki Vuosaari",
      1094,
+     1
+    ],
+    [
+     "Own truck",
+     "Helsinki Vuosaari",
+     1095,
      1
     ]
    ]

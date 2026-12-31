@@ -1,83 +1,30 @@
 {
  "started": "2026-12-27T13:36Z",
- "updated": "2026-12-30T23:37Z",
- "runs": 93,
+ "updated": "2026-12-31T00:01Z",
+ "runs": 94,
  "missed_hours": 2,
  "cancelled": 0,
  "versions": 1,
- "tanks": 17,
- "ships": 9,
- "by_position": 14,
- "engine_cheaper": 7,
- "same": 8,
+ "tanks": 20,
+ "ships": 10,
+ "by_position": 16,
+ "engine_cheaper": 9,
+ "same": 9,
  "rule_cheaper": 2,
  "change": null,
  "planners": {
   "engine": {
-   "cost": 477.7,
-   "late": 0.1176,
-   "bookings": 2.24
+   "cost": 449.7,
+   "late": 0.1,
+   "bookings": 2.05
   },
   "rule": {
-   "cost": 553.9,
-   "late": 0.1176,
-   "bookings": 1.65
+   "cost": 518.4,
+   "late": 0.1,
+   "bookings": 1.75
   }
  },
  "open": [
-  {
-   "tank": "3425146-1",
-   "ship": "Alexander B",
-   "port": "Helsinki Vuosaari",
-   "city": "Lahti",
-   "announced": "2026-12-29T23:30Z",
-   "arrived": "2026-12-29T22:59Z",
-   "due": "2026-12-31T07:34Z",
-   "engine": {
-    "haulier": "Own truck",
-    "time": "2026-12-31T00:00Z"
-   },
-   "rule": {
-    "haulier": "Own truck",
-    "time": "2026-12-31T00:00Z"
-   }
-  },
-  {
-   "tank": "3424810-3",
-   "ship": "MSC Violetta II",
-   "port": "Rauma",
-   "city": "Kouvola",
-   "announced": "2026-12-30T11:20Z",
-   "arrived": "2026-12-30T12:15Z",
-   "due": "2026-12-31T15:43Z",
-   "engine": {
-    "haulier": "Own truck",
-    "time": "2026-12-31T00:00Z"
-   },
-   "rule": {
-    "haulier": "Contract",
-    "time": "2026-12-30T23:00Z",
-    "collected": true
-   }
-  },
-  {
-   "tank": "3425150-1",
-   "ship": "Nordic Istria",
-   "port": "Helsinki Vuosaari",
-   "city": "Porvoo",
-   "announced": "2026-12-30T15:30Z",
-   "arrived": "2026-12-30T14:59Z",
-   "due": "2026-12-31T11:10Z",
-   "engine": {
-    "haulier": "Contract",
-    "time": "2026-12-31T00:00Z"
-   },
-   "rule": {
-    "haulier": "Regional",
-    "time": "2026-12-30T23:00Z",
-    "collected": true
-   }
-  },
   {
    "tank": "3424811-1",
    "ship": "MSC Suederoog F",
@@ -114,6 +61,48 @@
   }
  ],
  "latest": [
+  {
+   "tank": "3425146-1",
+   "ship": "Alexander B",
+   "city": "Lahti",
+   "arrival": "2026-12-29T22:59Z",
+   "engine": {
+    "haulier": "Own truck",
+    "cost": 226.0
+   },
+   "rule": {
+    "haulier": "Own truck",
+    "cost": 226.0
+   }
+  },
+  {
+   "tank": "3425150-1",
+   "ship": "Nordic Istria",
+   "city": "Porvoo",
+   "arrival": "2026-12-30T14:59Z",
+   "engine": {
+    "haulier": "Contract",
+    "cost": 167.3
+   },
+   "rule": {
+    "haulier": "Regional",
+    "cost": 200.2
+   }
+  },
+  {
+   "tank": "3424810-3",
+   "ship": "MSC Violetta II",
+   "city": "Kouvola",
+   "arrival": "2026-12-30T12:15Z",
+   "engine": {
+    "haulier": "Own truck",
+    "cost": 479.0
+   },
+   "rule": {
+    "haulier": "Contract",
+    "cost": 525.9
+   }
+  },
   {
    "tank": "3424810-1",
    "ship": "MSC Violetta II",
