@@ -1,12 +1,12 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-31T14:34Z",
- "runs": 105,
+ "updated": "2026-12-31T15:02Z",
+ "runs": 106,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-31T14:34Z",
+   "last": "2026-12-31T15:02Z",
    "arrivals": 120,
    "in_range": 0.225,
    "loss_announced": 181.5,
@@ -28,24 +28,6 @@
    },
    "on_the_way": 61,
    "next": [
-    {
-     "ship": "ADVANTAGE ATOM",
-     "announced": "2026-12-31T15:00Z",
-     "low": "2026-12-31T13:55Z",
-     "high": "2026-12-31T17:00Z"
-    },
-    {
-     "ship": "PRIMO M",
-     "announced": "2026-12-31T15:00Z",
-     "low": "2026-12-31T13:55Z",
-     "high": "2026-12-31T17:00Z"
-    },
-    {
-     "ship": "ONE COSMOS",
-     "announced": "2026-12-31T15:00Z",
-     "low": "2026-12-31T14:34Z",
-     "high": "2026-12-31T16:15Z"
-    },
     {
      "ship": "SAKURA ADVANCE",
      "announced": "2026-12-31T16:00Z",
@@ -75,6 +57,24 @@
      "announced": "2026-12-31T18:00Z",
      "low": "2026-12-31T17:10Z",
      "high": "2026-12-31T19:50Z"
+    },
+    {
+     "ship": "HELSINKI",
+     "announced": "2026-12-31T18:19Z",
+     "low": "2026-12-31T17:44Z",
+     "high": "2026-12-31T19:46Z"
+    },
+    {
+     "ship": "STEN AURORA",
+     "announced": "2026-12-31T20:00Z",
+     "low": "2026-12-31T19:10Z",
+     "high": "2026-12-31T21:50Z"
+    },
+    {
+     "ship": "BBC LONDON",
+     "announced": "2026-12-31T22:00Z",
+     "low": "2026-12-31T20:55Z",
+     "high": "2027-01-01T00:00Z"
     }
    ],
    "latest": [
@@ -145,34 +145,28 @@
    ]
   },
   "Singapore": {
-   "last": "2026-12-31T14:34Z",
-   "arrivals": 183,
-   "in_range": 0.24,
-   "loss_announced": 109.5,
-   "loss_forecast": 91.6,
+   "last": "2026-12-31T15:02Z",
+   "arrivals": 186,
+   "in_range": 0.247,
+   "loss_announced": 109.1,
+   "loss_forecast": 91.2,
    "median_miss": 122,
    "change": null,
    "local": {
-    "arrivals": 117,
+    "arrivals": 120,
     "starts_after": 30,
-    "in_range": 0.846,
-    "loss": 50.0,
+    "in_range": 0.842,
+    "loss": 50.1,
     "loss_forecast": 67.8,
     "change": null
    },
    "dropped": {
-    "changed destination": 253,
+    "changed destination": 255,
     "not seen at a quay": 26,
     "more than 48 h off": 0
    },
    "on_the_way": 190,
    "next": [
-    {
-     "ship": "GRAECIA NAUTICA",
-     "announced": "2026-12-31T15:00Z",
-     "low": "2026-12-31T14:34Z",
-     "high": "2026-12-31T16:15Z"
-    },
     {
      "ship": "TRUE NAVIGATOR",
      "announced": "2026-12-31T15:15Z",
@@ -190,6 +184,12 @@
      "announced": "2026-12-31T16:00Z",
      "low": "2026-12-31T15:25Z",
      "high": "2026-12-31T17:27Z"
+    },
+    {
+     "ship": "ORKIM EMERALD",
+     "announced": "2026-12-31T16:00Z",
+     "low": "2026-12-31T15:34Z",
+     "high": "2026-12-31T17:15Z"
     },
     {
      "ship": "CASTELLANI",
@@ -217,6 +217,30 @@
     }
    ],
    "latest": [
+    {
+     "ship": "MARIE MAERSK",
+     "arrived": "2026-12-31T10:40Z",
+     "announced": "2026-12-31T04:00Z",
+     "p10": "2026-12-31T03:10Z",
+     "p90": "2026-12-31T05:50Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "SOFRANA SURVILLE",
+     "arrived": "2026-12-31T09:31Z",
+     "announced": "2026-12-31T08:30Z",
+     "p10": "2026-12-31T08:04Z",
+     "p90": "2026-12-31T09:45Z",
+     "in_range": "1"
+    },
+    {
+     "ship": "PACIFIC JET",
+     "arrived": "2026-12-31T09:15Z",
+     "announced": "2026-12-31T08:30Z",
+     "p10": "2026-12-31T08:04Z",
+     "p90": "2026-12-31T09:45Z",
+     "in_range": "1"
+    },
     {
      "ship": "BULK CONCORD",
      "arrived": "2026-12-31T08:35Z",
@@ -255,30 +279,6 @@
      "announced": "2026-12-30T15:00Z",
      "p10": "2026-12-30T14:10Z",
      "p90": "2026-12-30T16:50Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "GREEN CELESTE",
-     "arrived": "2026-12-31T03:52Z",
-     "announced": "2026-12-30T20:00Z",
-     "p10": "2026-12-30T18:10Z",
-     "p90": "2026-12-30T22:21Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "FRIESIAN EXPRESS",
-     "arrived": "2026-12-31T07:05Z",
-     "announced": "2026-12-31T05:00Z",
-     "p10": "2026-12-31T04:10Z",
-     "p90": "2026-12-31T06:50Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "CROSS POWER",
-     "arrived": "2026-12-31T06:55Z",
-     "announced": "2026-12-31T03:30Z",
-     "p10": "2026-12-31T03:04Z",
-     "p90": "2026-12-31T04:45Z",
      "in_range": "0"
     }
    ]
