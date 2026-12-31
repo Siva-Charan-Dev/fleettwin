@@ -1,12 +1,12 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2026-12-31T04:02Z",
- "runs": 93,
+ "updated": "2026-12-31T05:02Z",
+ "runs": 94,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2026-12-31T04:02Z",
+   "last": "2026-12-31T05:02Z",
    "arrivals": 107,
    "in_range": 0.196,
    "loss_announced": 180.0,
@@ -26,32 +26,8 @@
     "not seen at a quay": 8,
     "more than 48 h off": 1
    },
-   "on_the_way": 61,
+   "on_the_way": 62,
    "next": [
-    {
-     "ship": "ATHENIAN HARMONY",
-     "announced": "2026-12-31T04:10Z",
-     "low": "2026-12-31T03:35Z",
-     "high": "2026-12-31T05:37Z"
-    },
-    {
-     "ship": "LURO",
-     "announced": "2026-12-31T05:00Z",
-     "low": "2026-12-31T03:10Z",
-     "high": "2026-12-31T07:21Z"
-    },
-    {
-     "ship": "MARCILIO DIAS",
-     "announced": "2026-12-31T05:00Z",
-     "low": "2026-12-31T04:25Z",
-     "high": "2026-12-31T06:27Z"
-    },
-    {
-     "ship": "STENA FREIGHTER",
-     "announced": "2026-12-31T05:00Z",
-     "low": "2026-12-31T04:10Z",
-     "high": "2026-12-31T06:50Z"
-    },
     {
      "ship": "CHARLOTTE ESSBERGER",
      "announced": "2026-12-31T06:00Z",
@@ -75,6 +51,30 @@
      "announced": "2026-12-31T06:35Z",
      "low": "2026-12-31T04:45Z",
      "high": "2026-12-31T08:56Z"
+    },
+    {
+     "ship": "LADY BERTA",
+     "announced": "2026-12-31T07:00Z",
+     "low": "2026-12-31T05:55Z",
+     "high": "2026-12-31T09:00Z"
+    },
+    {
+     "ship": "JORDY M",
+     "announced": "2026-12-31T07:31Z",
+     "low": "2026-12-31T05:41Z",
+     "high": "2026-12-31T09:52Z"
+    },
+    {
+     "ship": "HERMINE",
+     "announced": "2026-12-31T08:00Z",
+     "low": "2026-12-31T06:55Z",
+     "high": "2026-12-31T10:00Z"
+    },
+    {
+     "ship": "MAZARINE",
+     "announced": "2026-12-31T08:00Z",
+     "low": "2026-12-31T07:10Z",
+     "high": "2026-12-31T09:50Z"
     }
    ],
    "latest": [
@@ -145,52 +145,28 @@
    ]
   },
   "Singapore": {
-   "last": "2026-12-31T04:02Z",
-   "arrivals": 160,
-   "in_range": 0.244,
-   "loss_announced": 113.3,
-   "loss_forecast": 95.7,
+   "last": "2026-12-31T05:02Z",
+   "arrivals": 161,
+   "in_range": 0.242,
+   "loss_announced": 112.9,
+   "loss_forecast": 95.3,
    "median_miss": 122,
    "change": null,
    "local": {
-    "arrivals": 94,
+    "arrivals": 95,
     "starts_after": 30,
-    "in_range": 0.84,
-    "loss": 52.1,
-    "loss_forecast": 69.0,
+    "in_range": 0.842,
+    "loss": 51.8,
+    "loss_forecast": 68.5,
     "change": null
    },
    "dropped": {
-    "changed destination": 220,
+    "changed destination": 222,
     "not seen at a quay": 16,
     "more than 48 h off": 0
    },
-   "on_the_way": 188,
+   "on_the_way": 186,
    "next": [
-    {
-     "ship": "NICOLEMY",
-     "announced": "2026-12-31T04:45Z",
-     "low": "2026-12-31T03:55Z",
-     "high": "2026-12-31T06:36Z"
-    },
-    {
-     "ship": "ERNA OLDENDORFF",
-     "announced": "2026-12-31T05:00Z",
-     "low": "2026-12-31T04:10Z",
-     "high": "2026-12-31T06:50Z"
-    },
-    {
-     "ship": "FRIESIAN EXPRESS",
-     "announced": "2026-12-31T05:00Z",
-     "low": "2026-12-31T04:10Z",
-     "high": "2026-12-31T06:50Z"
-    },
-    {
-     "ship": "BLANCO ACE",
-     "announced": "2026-12-31T05:00Z",
-     "low": "2026-12-31T04:34Z",
-     "high": "2026-12-31T06:15Z"
-    },
     {
      "ship": "EAGLE ASIA 12",
      "announced": "2026-12-31T05:30Z",
@@ -214,9 +190,41 @@
      "announced": "2026-12-31T06:00Z",
      "low": "2026-12-31T04:55Z",
      "high": "2026-12-31T08:00Z"
+    },
+    {
+     "ship": "SSI MAJESTY",
+     "announced": "2026-12-31T06:00Z",
+     "low": "2026-12-31T04:55Z",
+     "high": "2026-12-31T08:00Z"
+    },
+    {
+     "ship": "KYLA FORTUNE",
+     "announced": "2026-12-31T06:00Z",
+     "low": "2026-12-31T05:10Z",
+     "high": "2026-12-31T07:50Z"
+    },
+    {
+     "ship": "HR RHEA",
+     "announced": "2026-12-31T06:00Z",
+     "low": "2026-12-31T04:55Z",
+     "high": "2026-12-31T08:00Z"
+    },
+    {
+     "ship": "HAIAN DELL",
+     "announced": "2026-12-31T06:00Z",
+     "low": "2026-12-31T05:34Z",
+     "high": "2026-12-31T07:15Z"
     }
    ],
    "latest": [
+    {
+     "ship": "KMTC KEELUNG",
+     "arrived": "2026-12-30T23:29Z",
+     "announced": "2026-12-30T22:00Z",
+     "p10": "2026-12-30T21:25Z",
+     "p90": "2026-12-30T23:27Z",
+     "in_range": "0"
+    },
     {
      "ship": "MSC CORINNA III",
      "arrived": "2026-12-30T23:02Z",
@@ -272,14 +280,6 @@
      "p10": "2026-12-30T18:34Z",
      "p90": "2026-12-30T20:15Z",
      "in_range": "0"
-    },
-    {
-     "ship": "CAPE SYROS",
-     "arrived": "2026-12-30T20:20Z",
-     "announced": "2026-12-30T19:30Z",
-     "p10": "2026-12-30T18:25Z",
-     "p90": "2026-12-30T21:30Z",
-     "in_range": "1"
     }
    ]
   }
