@@ -1,12 +1,12 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2027-01-01T04:01Z",
- "runs": 121,
+ "updated": "2027-01-01T05:02Z",
+ "runs": 122,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2027-01-01T04:01Z",
+   "last": "2027-01-01T05:02Z",
    "arrivals": 130,
    "in_range": 0.215,
    "loss_announced": 176.3,
@@ -26,20 +26,8 @@
     "not seen at a quay": 14,
     "more than 48 h off": 1
    },
-   "on_the_way": 62,
+   "on_the_way": 63,
    "next": [
-    {
-     "ship": "GOLDEN CEDAR",
-     "announced": "2027-01-01T05:00Z",
-     "low": "2027-01-01T03:10Z",
-     "high": "2027-01-01T07:21Z"
-    },
-    {
-     "ship": "SEATRADE CHILE",
-     "announced": "2027-01-01T05:00Z",
-     "low": "2027-01-01T03:55Z",
-     "high": "2027-01-01T07:00Z"
-    },
     {
      "ship": "LOTTA",
      "announced": "2027-01-01T06:00Z",
@@ -75,6 +63,18 @@
      "announced": "2027-01-01T12:00Z",
      "low": "2027-01-01T10:55Z",
      "high": "2027-01-01T14:00Z"
+    },
+    {
+     "ship": "JOAN",
+     "announced": "2027-01-01T12:00Z",
+     "low": "2027-01-01T11:10Z",
+     "high": "2027-01-01T13:50Z"
+    },
+    {
+     "ship": "BALTIC STAR",
+     "announced": "2027-01-01T13:00Z",
+     "low": "2027-01-01T11:10Z",
+     "high": "2027-01-01T15:21Z"
     }
    ],
    "latest": [
@@ -145,58 +145,28 @@
    ]
   },
   "Singapore": {
-   "last": "2027-01-01T04:01Z",
-   "arrivals": 220,
-   "in_range": 0.241,
-   "loss_announced": 114.8,
-   "loss_forecast": 96.8,
-   "median_miss": 125,
+   "last": "2027-01-01T05:02Z",
+   "arrivals": 221,
+   "in_range": 0.244,
+   "loss_announced": 114.4,
+   "loss_forecast": 96.4,
+   "median_miss": 122,
    "change": null,
    "local": {
-    "arrivals": 154,
+    "arrivals": 155,
     "starts_after": 30,
-    "in_range": 0.831,
-    "loss": 62.4,
-    "loss_forecast": 81.0,
+    "in_range": 0.832,
+    "loss": 62.1,
+    "loss_forecast": 80.5,
     "change": null
    },
    "dropped": {
-    "changed destination": 305,
-    "not seen at a quay": 33,
+    "changed destination": 306,
+    "not seen at a quay": 34,
     "more than 48 h off": 0
    },
-   "on_the_way": 164,
+   "on_the_way": 161,
    "next": [
-    {
-     "ship": "DUBAI KINDNESS",
-     "announced": "2027-01-01T04:30Z",
-     "low": "2027-01-01T04:04Z",
-     "high": "2027-01-01T05:45Z"
-    },
-    {
-     "ship": "EVER COPE",
-     "announced": "2027-01-01T04:30Z",
-     "low": "2027-01-01T04:04Z",
-     "high": "2027-01-01T05:45Z"
-    },
-    {
-     "ship": "NORTHERN MAJESTIC",
-     "announced": "2027-01-01T05:00Z",
-     "low": "2027-01-01T04:10Z",
-     "high": "2027-01-01T06:50Z"
-    },
-    {
-     "ship": "MSC FLORENTINA",
-     "announced": "2027-01-01T05:00Z",
-     "low": "2027-01-01T04:25Z",
-     "high": "2027-01-01T06:27Z"
-    },
-    {
-     "ship": "MARAN MARS",
-     "announced": "2027-01-01T05:00Z",
-     "low": "2027-01-01T04:34Z",
-     "high": "2027-01-01T06:15Z"
-    },
     {
      "ship": "GASCHEM RHONE",
      "announced": "2027-01-01T05:45Z",
@@ -214,9 +184,47 @@
      "announced": "2027-01-01T06:00Z",
      "low": "2027-01-01T05:34Z",
      "high": "2027-01-01T07:15Z"
+    },
+    {
+     "ship": "SOMNIUM AUSTRALIS",
+     "announced": "2027-01-01T06:00Z",
+     "low": "2027-01-01T04:55Z",
+     "high": "2027-01-01T08:00Z"
+    },
+    {
+     "ship": "SC QINGDAO",
+     "announced": "2027-01-01T06:00Z",
+     "low": "2027-01-01T05:10Z",
+     "high": "2027-01-01T07:50Z"
+    },
+    {
+     "ship": "WAN HAI 366",
+     "announced": "2027-01-01T06:00Z",
+     "low": "2027-01-01T05:10Z",
+     "high": "2027-01-01T07:50Z"
+    },
+    {
+     "ship": "MARINA OCEAN",
+     "announced": "2027-01-01T06:00Z",
+     "low": "2027-01-01T05:10Z",
+     "high": "2027-01-01T07:50Z"
+    },
+    {
+     "ship": "CELSIUS ESSEN",
+     "announced": "2027-01-01T06:30Z",
+     "low": "2027-01-01T05:55Z",
+     "high": "2027-01-01T07:57Z"
     }
    ],
    "latest": [
+    {
+     "ship": "KOTA RUKUN",
+     "arrived": "2027-01-01T00:55Z",
+     "announced": "2027-01-01T00:01Z",
+     "p10": "2026-12-31T22:56Z",
+     "p90": "2027-01-01T02:01Z",
+     "in_range": "1"
+    },
     {
      "ship": "SINAR SUNDA",
      "arrived": "2026-12-31T23:44Z",
@@ -271,14 +279,6 @@
      "announced": "2027-01-01T01:00Z",
      "p10": "2026-12-31T23:55Z",
      "p90": "2027-01-01T03:00Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "ORKIM FORTITUDE",
-     "arrived": "2026-12-31T22:46Z",
-     "announced": "2026-12-31T21:00Z",
-     "p10": "2026-12-31T20:34Z",
-     "p90": "2026-12-31T22:15Z",
      "in_range": "0"
     }
    ]
