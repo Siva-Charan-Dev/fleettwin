@@ -1,12 +1,12 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2027-01-01T09:01Z",
- "runs": 126,
+ "updated": "2027-01-01T10:01Z",
+ "runs": 127,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2027-01-01T09:01Z",
+   "last": "2027-01-01T10:01Z",
    "arrivals": 130,
    "in_range": 0.215,
    "loss_announced": 176.3,
@@ -23,22 +23,16 @@
    },
    "dropped": {
     "changed destination": 11,
-    "not seen at a quay": 16,
+    "not seen at a quay": 17,
     "more than 48 h off": 1
    },
    "on_the_way": 61,
    "next": [
     {
-     "ship": "MSC DORADO VIII",
-     "announced": "2027-01-01T10:00Z",
-     "low": "2027-01-01T08:55Z",
-     "high": "2027-01-01T12:00Z"
-    },
-    {
-     "ship": "ROCAMAR",
-     "announced": "2027-01-01T10:00Z",
-     "low": "2027-01-01T08:55Z",
-     "high": "2027-01-01T12:00Z"
+     "ship": "CUGINI",
+     "announced": "2027-01-01T10:57Z",
+     "low": "2027-01-01T10:31Z",
+     "high": "2027-01-01T12:12Z"
     },
     {
      "ship": "LADY CLARA",
@@ -72,6 +66,12 @@
     },
     {
      "ship": "KAIZENSHIP",
+     "announced": "2027-01-01T14:00Z",
+     "low": "2027-01-01T12:55Z",
+     "high": "2027-01-01T16:00Z"
+    },
+    {
+     "ship": "CYGNI",
      "announced": "2027-01-01T14:00Z",
      "low": "2027-01-01T12:55Z",
      "high": "2027-01-01T16:00Z"
@@ -145,7 +145,7 @@
    ]
   },
   "Singapore": {
-   "last": "2027-01-01T09:01Z",
+   "last": "2027-01-01T10:01Z",
    "arrivals": 226,
    "in_range": 0.243,
    "loss_announced": 113.7,
@@ -161,59 +161,59 @@
     "change": null
    },
    "dropped": {
-    "changed destination": 320,
+    "changed destination": 326,
     "not seen at a quay": 36,
     "more than 48 h off": 0
    },
    "on_the_way": 151,
    "next": [
     {
-     "ship": "CENTENNIAL HARMONY",
-     "announced": "2027-01-01T09:15Z",
-     "low": "2027-01-01T08:40Z",
-     "high": "2027-01-01T10:42Z"
-    },
-    {
-     "ship": "FENG SHOU HAI",
-     "announced": "2027-01-01T09:30Z",
-     "low": "2027-01-01T08:25Z",
+     "ship": "MARIA PRINCESS",
+     "announced": "2027-01-01T10:15Z",
+     "low": "2027-01-01T09:49Z",
      "high": "2027-01-01T11:30Z"
-    },
-    {
-     "ship": "FISCARDO BAY",
-     "announced": "2027-01-01T09:45Z",
-     "low": "2027-01-01T09:19Z",
-     "high": "2027-01-01T11:00Z"
-    },
-    {
-     "ship": "ABIGAIL N",
-     "announced": "2027-01-01T09:45Z",
-     "low": "2027-01-01T09:19Z",
-     "high": "2027-01-01T11:00Z"
-    },
-    {
-     "ship": "FLOURISH",
-     "announced": "2027-01-01T10:00Z",
-     "low": "2027-01-01T09:10Z",
-     "high": "2027-01-01T11:50Z"
-    },
-    {
-     "ship": "IANA MARIS",
-     "announced": "2027-01-01T10:00Z",
-     "low": "2027-01-01T09:10Z",
-     "high": "2027-01-01T11:50Z"
-    },
-    {
-     "ship": "XIN AN YANG",
-     "announced": "2027-01-01T10:00Z",
-     "low": "2027-01-01T09:34Z",
-     "high": "2027-01-01T11:15Z"
     },
     {
      "ship": "GRACE BALI",
      "announced": "2027-01-01T10:15Z",
      "low": "2027-01-01T09:25Z",
      "high": "2027-01-01T12:06Z"
+    },
+    {
+     "ship": "BERGE EVEREST",
+     "announced": "2027-01-01T10:15Z",
+     "low": "2027-01-01T09:49Z",
+     "high": "2027-01-01T11:30Z"
+    },
+    {
+     "ship": "MSC ALICANTE VI",
+     "announced": "2027-01-01T10:30Z",
+     "low": "2027-01-01T10:04Z",
+     "high": "2027-01-01T11:45Z"
+    },
+    {
+     "ship": "USSAMA BHUM",
+     "announced": "2027-01-01T11:00Z",
+     "low": "2027-01-01T10:34Z",
+     "high": "2027-01-01T12:15Z"
+    },
+    {
+     "ship": "EMPOWER",
+     "announced": "2027-01-01T12:00Z",
+     "low": "2027-01-01T11:10Z",
+     "high": "2027-01-01T13:50Z"
+    },
+    {
+     "ship": "ZHONG CHUAN 701",
+     "announced": "2027-01-01T12:00Z",
+     "low": "2027-01-01T11:10Z",
+     "high": "2027-01-01T13:50Z"
+    },
+    {
+     "ship": "SEAODYSSEY",
+     "announced": "2027-01-01T12:00Z",
+     "low": "2027-01-01T11:34Z",
+     "high": "2027-01-01T13:15Z"
     }
    ],
    "latest": [
