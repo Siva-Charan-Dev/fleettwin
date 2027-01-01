@@ -1,12 +1,12 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2027-01-01T17:02Z",
- "runs": 135,
+ "updated": "2027-01-01T18:01Z",
+ "runs": 136,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2027-01-01T17:02Z",
+   "last": "2027-01-01T18:01Z",
    "arrivals": 134,
    "in_range": 0.231,
    "loss_announced": 177.6,
@@ -23,17 +23,11 @@
    },
    "dropped": {
     "changed destination": 11,
-    "not seen at a quay": 20,
+    "not seen at a quay": 21,
     "more than 48 h off": 1
    },
-   "on_the_way": 57,
+   "on_the_way": 56,
    "next": [
-    {
-     "ship": "GOLDEN MAPLE",
-     "announced": "2027-01-01T18:00Z",
-     "low": "2027-01-01T17:25Z",
-     "high": "2027-01-01T19:27Z"
-    },
     {
      "ship": "CHARLESTON EXPRESS",
      "announced": "2027-01-01T19:00Z",
@@ -75,6 +69,12 @@
      "announced": "2027-01-02T07:15Z",
      "low": "2027-01-02T05:25Z",
      "high": "2027-01-02T09:36Z"
+    },
+    {
+     "ship": "CMA CGM PANTHEON",
+     "announced": "2027-01-02T08:00Z",
+     "low": "2027-01-02T03:35Z",
+     "high": "2027-01-02T11:00Z"
     }
    ],
    "latest": [
@@ -145,7 +145,7 @@
    ]
   },
   "Singapore": {
-   "last": "2027-01-01T17:02Z",
+   "last": "2027-01-01T18:01Z",
    "arrivals": 233,
    "in_range": 0.236,
    "loss_announced": 112.1,
@@ -161,24 +161,12 @@
     "change": null
    },
    "dropped": {
-    "changed destination": 347,
+    "changed destination": 351,
     "not seen at a quay": 38,
     "more than 48 h off": 0
    },
-   "on_the_way": 143,
+   "on_the_way": 146,
    "next": [
-    {
-     "ship": "UTE",
-     "announced": "2027-01-01T17:30Z",
-     "low": "2027-01-01T15:40Z",
-     "high": "2027-01-01T19:51Z"
-    },
-    {
-     "ship": "DARYA PREETI",
-     "announced": "2027-01-01T18:00Z",
-     "low": "2027-01-01T17:10Z",
-     "high": "2027-01-01T19:50Z"
-    },
     {
      "ship": "MSC DARLENE",
      "announced": "2027-01-01T18:30Z",
@@ -198,22 +186,34 @@
      "high": "2027-01-01T20:15Z"
     },
     {
-     "ship": "TONG YOUNG",
-     "announced": "2027-01-01T20:30Z",
-     "low": "2027-01-01T19:40Z",
-     "high": "2027-01-01T22:20Z"
+     "ship": "ARCHON",
+     "announced": "2027-01-01T19:00Z",
+     "low": "2027-01-01T18:34Z",
+     "high": "2027-01-01T20:15Z"
     },
     {
-     "ship": "PVT FORTUNE",
-     "announced": "2027-01-01T21:00Z",
-     "low": "2027-01-01T20:10Z",
-     "high": "2027-01-01T22:50Z"
+     "ship": "TS KEELUNG",
+     "announced": "2027-01-01T19:30Z",
+     "low": "2027-01-01T19:04Z",
+     "high": "2027-01-01T20:45Z"
     },
     {
-     "ship": "WAN HAI 353",
-     "announced": "2027-01-01T21:00Z",
-     "low": "2027-01-01T20:25Z",
-     "high": "2027-01-01T22:27Z"
+     "ship": "LAKE D",
+     "announced": "2027-01-01T19:30Z",
+     "low": "2027-01-01T19:04Z",
+     "high": "2027-01-01T20:45Z"
+    },
+    {
+     "ship": "ZHONG GU SHAN DONG",
+     "announced": "2027-01-01T20:00Z",
+     "low": "2027-01-01T19:34Z",
+     "high": "2027-01-01T21:15Z"
+    },
+    {
+     "ship": "ORKIM LEADER",
+     "announced": "2027-01-01T20:00Z",
+     "low": "2027-01-01T19:34Z",
+     "high": "2027-01-01T21:15Z"
     }
    ],
    "latest": [
