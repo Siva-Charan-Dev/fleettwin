@@ -1,12 +1,12 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2027-01-01T21:01Z",
- "runs": 140,
+ "updated": "2027-01-01T22:01Z",
+ "runs": 141,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2027-01-01T21:01Z",
+   "last": "2027-01-01T22:01Z",
    "arrivals": 135,
    "in_range": 0.23,
    "loss_announced": 176.8,
@@ -23,10 +23,10 @@
    },
    "dropped": {
     "changed destination": 11,
-    "not seen at a quay": 23,
+    "not seen at a quay": 24,
     "more than 48 h off": 1
    },
-   "on_the_way": 53,
+   "on_the_way": 52,
    "next": [
     {
      "ship": "BALTIC SHARK",
@@ -145,7 +145,7 @@
    ]
   },
   "Singapore": {
-   "last": "2027-01-01T21:01Z",
+   "last": "2027-01-01T22:01Z",
    "arrivals": 236,
    "in_range": 0.233,
    "loss_announced": 116.4,
@@ -161,30 +161,12 @@
     "change": null
    },
    "dropped": {
-    "changed destination": 355,
+    "changed destination": 358,
     "not seen at a quay": 38,
     "more than 48 h off": 0
    },
-   "on_the_way": 151,
+   "on_the_way": 152,
    "next": [
-    {
-     "ship": "SKY RUNNER",
-     "announced": "2027-01-01T21:45Z",
-     "low": "2027-01-01T20:55Z",
-     "high": "2027-01-01T23:36Z"
-    },
-    {
-     "ship": "SEA DOLPHIN",
-     "announced": "2027-01-01T22:00Z",
-     "low": "2027-01-01T21:25Z",
-     "high": "2027-01-01T23:27Z"
-    },
-    {
-     "ship": "XIN FU HAI",
-     "announced": "2027-01-01T22:00Z",
-     "low": "2027-01-01T21:34Z",
-     "high": "2027-01-01T23:15Z"
-    },
     {
      "ship": "INCEDA",
      "announced": "2027-01-01T22:15Z",
@@ -204,6 +186,12 @@
      "high": "2027-01-02T00:50Z"
     },
     {
+     "ship": "EASTERN QUINCE",
+     "announced": "2027-01-01T23:15Z",
+     "low": "2027-01-01T22:49Z",
+     "high": "2027-01-02T00:30Z"
+    },
+    {
      "ship": "COSMOS LEADER",
      "announced": "2027-01-01T23:30Z",
      "low": "2027-01-01T22:55Z",
@@ -214,6 +202,18 @@
      "announced": "2027-01-01T23:30Z",
      "low": "2027-01-01T23:04Z",
      "high": "2027-01-02T00:45Z"
+    },
+    {
+     "ship": "S.AFRICA PROSPERITY",
+     "announced": "2027-01-02T00:00Z",
+     "low": "2027-01-01T23:10Z",
+     "high": "2027-01-02T01:50Z"
+    },
+    {
+     "ship": "BYD ZHENGZHOU",
+     "announced": "2027-01-02T00:00Z",
+     "low": "2027-01-01T23:34Z",
+     "high": "2027-01-02T01:15Z"
     }
    ],
    "latest": [
