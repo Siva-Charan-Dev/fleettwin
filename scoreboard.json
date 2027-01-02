@@ -1,12 +1,12 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2027-01-02T00:42Z",
- "runs": 144,
+ "updated": "2027-01-02T01:01Z",
+ "runs": 145,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2027-01-02T00:42Z",
+   "last": "2027-01-02T01:01Z",
    "arrivals": 136,
    "in_range": 0.235,
    "loss_announced": 175.6,
@@ -145,40 +145,28 @@
    ]
   },
   "Singapore": {
-   "last": "2027-01-02T00:42Z",
-   "arrivals": 240,
+   "last": "2027-01-02T01:01Z",
+   "arrivals": 241,
    "in_range": 0.237,
-   "loss_announced": 121.7,
-   "loss_forecast": 103.7,
+   "loss_announced": 123.0,
+   "loss_forecast": 104.9,
    "median_miss": 122,
    "change": null,
    "local": {
-    "arrivals": 174,
+    "arrivals": 175,
     "starts_after": 30,
-    "in_range": 0.828,
-    "loss": 73.3,
-    "loss_forecast": 92.2,
+    "in_range": 0.823,
+    "loss": 74.9,
+    "loss_forecast": 94.0,
     "change": null
    },
    "dropped": {
-    "changed destination": 362,
-    "not seen at a quay": 38,
+    "changed destination": 363,
+    "not seen at a quay": 39,
     "more than 48 h off": 0
    },
-   "on_the_way": 153,
+   "on_the_way": 151,
    "next": [
-    {
-     "ship": "EVER GOLDEN",
-     "announced": "2027-01-02T00:45Z",
-     "low": "2027-01-02T00:19Z",
-     "high": "2027-01-02T02:00Z"
-    },
-    {
-     "ship": "HTK NEPTUNE",
-     "announced": "2027-01-02T01:00Z",
-     "low": "2027-01-02T00:10Z",
-     "high": "2027-01-02T02:50Z"
-    },
     {
      "ship": "SHENHUA 802",
      "announced": "2027-01-02T01:20Z",
@@ -214,9 +202,29 @@
      "announced": "2027-01-02T02:30Z",
      "low": "2027-01-02T02:04Z",
      "high": "2027-01-02T03:45Z"
+    },
+    {
+     "ship": "MAGIC PLUTO",
+     "announced": "2027-01-02T03:00Z",
+     "low": "2027-01-02T02:10Z",
+     "high": "2027-01-02T04:50Z"
+    },
+    {
+     "ship": "PEARL LEGO",
+     "announced": "2027-01-02T03:00Z",
+     "low": "2027-01-02T02:25Z",
+     "high": "2027-01-02T04:27Z"
     }
    ],
    "latest": [
+    {
+     "ship": "EVER WILL",
+     "arrived": "2027-01-01T22:08Z",
+     "announced": "2027-01-01T07:30Z",
+     "p10": "2027-01-01T05:40Z",
+     "p90": "2027-01-01T09:51Z",
+     "in_range": "0"
+    },
     {
      "ship": "OOCL WASHINGTON",
      "arrived": "2027-01-01T22:40Z",
@@ -271,14 +279,6 @@
      "announced": "2026-12-30T21:00Z",
      "p10": "2026-12-30T20:10Z",
      "p90": "2026-12-30T22:50Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "USSAMA BHUM",
-     "arrived": "2027-01-01T12:45Z",
-     "announced": "2027-01-01T11:00Z",
-     "p10": "2027-01-01T10:34Z",
-     "p90": "2027-01-01T12:15Z",
      "in_range": "0"
     }
    ]
