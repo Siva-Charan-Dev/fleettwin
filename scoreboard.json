@@ -1,32 +1,32 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2027-01-02T11:02Z",
- "runs": 156,
+ "updated": "2027-01-02T12:01Z",
+ "runs": 157,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2027-01-02T11:02Z",
-   "arrivals": 139,
-   "in_range": 0.23,
-   "loss_announced": 187.9,
-   "loss_forecast": 167.8,
-   "median_miss": 158,
+   "last": "2027-01-02T12:01Z",
+   "arrivals": 140,
+   "in_range": 0.229,
+   "loss_announced": 189.3,
+   "loss_forecast": 169.0,
+   "median_miss": 160,
    "change": null,
    "local": {
-    "arrivals": 79,
+    "arrivals": 80,
     "starts_after": 30,
-    "in_range": 0.747,
-    "loss": 107.6,
-    "loss_forecast": 132.9,
+    "in_range": 0.75,
+    "loss": 108.6,
+    "loss_forecast": 135.5,
     "change": null
    },
    "dropped": {
     "changed destination": 12,
-    "not seen at a quay": 30,
+    "not seen at a quay": 31,
     "more than 48 h off": 1
    },
-   "on_the_way": 47,
+   "on_the_way": 46,
    "next": [
     {
      "ship": "BALTIC SPRING",
@@ -39,6 +39,12 @@
      "announced": "2027-01-02T20:00Z",
      "low": "2027-01-02T18:10Z",
      "high": "2027-01-02T22:21Z"
+    },
+    {
+     "ship": "BG EMERALD",
+     "announced": "2027-01-02T20:30Z",
+     "low": "2027-01-02T19:40Z",
+     "high": "2027-01-02T22:20Z"
     },
     {
      "ship": "MAERSK IOWA",
@@ -69,15 +75,17 @@
      "announced": "2027-01-03T11:00Z",
      "low": "2027-01-03T08:05Z",
      "high": "2027-01-03T13:55Z"
-    },
-    {
-     "ship": "STENA IMMORTAL",
-     "announced": "2027-01-03T12:00Z",
-     "low": "2027-01-03T10:10Z",
-     "high": "2027-01-03T14:21Z"
     }
    ],
    "latest": [
+    {
+     "ship": "CHARLESTON EXPRESS",
+     "arrived": "2027-01-02T07:32Z",
+     "announced": "2027-01-01T19:00Z",
+     "p10": "2027-01-01T17:10Z",
+     "p90": "2027-01-01T21:21Z",
+     "in_range": "0"
+    },
     {
      "ship": "CT ROTTERDAM",
      "arrived": "2027-01-02T05:49Z",
@@ -133,69 +141,37 @@
      "p10": "2026-12-31T11:25Z",
      "p90": "2026-12-31T13:27Z",
      "in_range": "0"
-    },
-    {
-     "ship": "MSC DORADO VIII",
-     "arrived": "2027-01-01T11:36Z",
-     "announced": "2027-01-01T10:00Z",
-     "p10": "2027-01-01T08:55Z",
-     "p90": "2027-01-01T12:00Z",
-     "in_range": "1"
     }
    ]
   },
   "Singapore": {
-   "last": "2027-01-02T11:02Z",
-   "arrivals": 249,
-   "in_range": 0.237,
+   "last": "2027-01-02T12:01Z",
+   "arrivals": 251,
+   "in_range": 0.235,
    "loss_announced": 123.5,
-   "loss_forecast": 105.6,
+   "loss_forecast": 105.5,
    "median_miss": 122,
    "change": null,
    "local": {
-    "arrivals": 183,
+    "arrivals": 185,
     "starts_after": 30,
-    "in_range": 0.809,
-    "loss": 76.4,
-    "loss_forecast": 95.4,
+    "in_range": 0.805,
+    "loss": 76.2,
+    "loss_forecast": 95.5,
     "change": null
    },
    "dropped": {
-    "changed destination": 390,
+    "changed destination": 392,
     "not seen at a quay": 40,
     "more than 48 h off": 0
    },
-   "on_the_way": 151,
+   "on_the_way": 155,
    "next": [
     {
-     "ship": "NEW AMBITION",
-     "announced": "2027-01-02T11:15Z",
-     "low": "2027-01-02T10:40Z",
-     "high": "2027-01-02T12:42Z"
-    },
-    {
-     "ship": "LIU JIANG KOU",
-     "announced": "2027-01-02T11:30Z",
-     "low": "2027-01-02T10:55Z",
-     "high": "2027-01-02T12:57Z"
-    },
-    {
-     "ship": "GT PERSEPHONE",
-     "announced": "2027-01-02T11:30Z",
-     "low": "2027-01-02T11:04Z",
-     "high": "2027-01-02T12:45Z"
-    },
-    {
-     "ship": "KOMOREBI",
-     "announced": "2027-01-02T12:00Z",
-     "low": "2027-01-02T11:10Z",
-     "high": "2027-01-02T13:50Z"
-    },
-    {
-     "ship": "WINNING FAITH",
-     "announced": "2027-01-02T12:00Z",
-     "low": "2027-01-02T11:34Z",
-     "high": "2027-01-02T13:15Z"
+     "ship": "SEASPAN BENEFACTOR",
+     "announced": "2027-01-02T12:30Z",
+     "low": "2027-01-02T12:04Z",
+     "high": "2027-01-02T13:45Z"
     },
     {
      "ship": "BTS CALYPSO",
@@ -214,9 +190,49 @@
      "announced": "2027-01-02T13:00Z",
      "low": "2027-01-02T12:34Z",
      "high": "2027-01-02T14:15Z"
+    },
+    {
+     "ship": "CMA CGM ALHAMBRA",
+     "announced": "2027-01-02T13:30Z",
+     "low": "2027-01-02T13:04Z",
+     "high": "2027-01-02T14:45Z"
+    },
+    {
+     "ship": "BBG KINDNESS",
+     "announced": "2027-01-02T13:30Z",
+     "low": "2027-01-02T13:04Z",
+     "high": "2027-01-02T14:45Z"
+    },
+    {
+     "ship": "VICTORIA KOSAN",
+     "announced": "2027-01-02T13:45Z",
+     "low": "2027-01-02T13:10Z",
+     "high": "2027-01-02T15:12Z"
+    },
+    {
+     "ship": "STENSTRAUM",
+     "announced": "2027-01-02T13:45Z",
+     "low": "2027-01-02T13:19Z",
+     "high": "2027-01-02T15:00Z"
     }
    ],
    "latest": [
+    {
+     "ship": "PEARL LEGO",
+     "arrived": "2027-01-02T08:55Z",
+     "announced": "2027-01-02T03:00Z",
+     "p10": "2027-01-02T02:25Z",
+     "p90": "2027-01-02T04:27Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "EVER MEGA",
+     "arrived": "2027-01-02T10:36Z",
+     "announced": "2027-01-02T08:15Z",
+     "p10": "2027-01-02T07:49Z",
+     "p90": "2027-01-02T09:30Z",
+     "in_range": "0"
+    },
     {
      "ship": "KYVELI GS",
      "arrived": "2027-01-02T09:50Z",
@@ -264,22 +280,6 @@
      "p10": "2027-01-02T05:55Z",
      "p90": "2027-01-02T08:36Z",
      "in_range": "0"
-    },
-    {
-     "ship": "COSMOS LEADER",
-     "arrived": "2027-01-02T01:04Z",
-     "announced": "2027-01-01T23:30Z",
-     "p10": "2027-01-01T22:55Z",
-     "p90": "2027-01-02T00:57Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "INCEDA",
-     "arrived": "2027-01-01T23:29Z",
-     "announced": "2027-01-01T22:15Z",
-     "p10": "2027-01-01T21:40Z",
-     "p90": "2027-01-01T23:42Z",
-     "in_range": "1"
     }
    ]
   }
