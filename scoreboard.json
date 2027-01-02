@@ -1,24 +1,24 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2027-01-02T00:01Z",
- "runs": 143,
+ "updated": "2027-01-02T00:42Z",
+ "runs": 144,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2027-01-02T00:01Z",
-   "arrivals": 135,
-   "in_range": 0.23,
-   "loss_announced": 176.8,
-   "loss_forecast": 156.7,
+   "last": "2027-01-02T00:42Z",
+   "arrivals": 136,
+   "in_range": 0.235,
+   "loss_announced": 175.6,
+   "loss_forecast": 155.6,
    "median_miss": 157,
    "change": null,
    "local": {
-    "arrivals": 75,
+    "arrivals": 76,
     "starts_after": 30,
-    "in_range": 0.76,
-    "loss": 90.8,
-    "loss_forecast": 111.0,
+    "in_range": 0.763,
+    "loss": 90.3,
+    "loss_forecast": 109.7,
     "change": null
    },
    "dropped": {
@@ -26,7 +26,7 @@
     "not seen at a quay": 24,
     "more than 48 h off": 1
    },
-   "on_the_way": 52,
+   "on_the_way": 51,
    "next": [
     {
      "ship": "MANILA EXPRESS",
@@ -78,6 +78,14 @@
     }
    ],
    "latest": [
+    {
+     "ship": "BALTIC SHARK",
+     "arrived": "2027-01-01T23:06Z",
+     "announced": "2027-01-01T22:30Z",
+     "p10": "2027-01-01T20:40Z",
+     "p90": "2027-01-02T00:51Z",
+     "in_range": "1"
+    },
     {
      "ship": "ROCAMAR",
      "arrived": "2027-01-01T12:02Z",
@@ -133,46 +141,32 @@
      "p10": "2026-12-31T14:34Z",
      "p90": "2026-12-31T16:15Z",
      "in_range": "0"
-    },
-    {
-     "ship": "DANK SILVER",
-     "arrived": "2026-12-31T18:41Z",
-     "announced": "2026-12-31T06:00Z",
-     "p10": "2026-12-31T05:10Z",
-     "p90": "2026-12-31T07:50Z",
-     "in_range": "0"
     }
    ]
   },
   "Singapore": {
-   "last": "2027-01-02T00:01Z",
-   "arrivals": 237,
-   "in_range": 0.236,
-   "loss_announced": 116.0,
-   "loss_forecast": 98.0,
-   "median_miss": 121,
+   "last": "2027-01-02T00:42Z",
+   "arrivals": 240,
+   "in_range": 0.237,
+   "loss_announced": 121.7,
+   "loss_forecast": 103.7,
+   "median_miss": 122,
    "change": null,
    "local": {
-    "arrivals": 171,
+    "arrivals": 174,
     "starts_after": 30,
-    "in_range": 0.836,
-    "loss": 65.7,
-    "loss_forecast": 84.2,
+    "in_range": 0.828,
+    "loss": 73.3,
+    "loss_forecast": 92.2,
     "change": null
    },
    "dropped": {
-    "changed destination": 360,
+    "changed destination": 362,
     "not seen at a quay": 38,
     "more than 48 h off": 0
    },
-   "on_the_way": 158,
+   "on_the_way": 153,
    "next": [
-    {
-     "ship": "STAR VESTA",
-     "announced": "2027-01-02T00:15Z",
-     "low": "2027-01-01T23:40Z",
-     "high": "2027-01-02T01:42Z"
-    },
     {
      "ship": "EVER GOLDEN",
      "announced": "2027-01-02T00:45Z",
@@ -214,9 +208,39 @@
      "announced": "2027-01-02T02:00Z",
      "low": "2027-01-02T01:34Z",
      "high": "2027-01-02T03:15Z"
+    },
+    {
+     "ship": "MOUNT NEBLINA",
+     "announced": "2027-01-02T02:30Z",
+     "low": "2027-01-02T02:04Z",
+     "high": "2027-01-02T03:45Z"
     }
    ],
    "latest": [
+    {
+     "ship": "OOCL WASHINGTON",
+     "arrived": "2027-01-01T22:40Z",
+     "announced": "2027-01-01T03:00Z",
+     "p10": "2027-01-01T02:34Z",
+     "p90": "2027-01-01T04:15Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "COSCOSHIPPING MEXICO",
+     "arrived": "2027-01-01T16:04Z",
+     "announced": "2026-12-31T04:00Z",
+     "p10": "2026-12-31T03:10Z",
+     "p90": "2026-12-31T05:50Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "ZHONG GU SHAN DONG",
+     "arrived": "2027-01-01T21:00Z",
+     "announced": "2027-01-01T20:00Z",
+     "p10": "2027-01-01T19:34Z",
+     "p90": "2027-01-01T21:15Z",
+     "in_range": "1"
+    },
     {
      "ship": "KOTA NEKAD",
      "arrived": "2027-01-01T19:35Z",
@@ -255,30 +279,6 @@
      "announced": "2027-01-01T11:00Z",
      "p10": "2027-01-01T10:34Z",
      "p90": "2027-01-01T12:15Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "MARIA PRINCESS",
-     "arrived": "2027-01-01T12:10Z",
-     "announced": "2027-01-01T10:15Z",
-     "p10": "2027-01-01T09:49Z",
-     "p90": "2027-01-01T11:30Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "NORTHERN MAJESTIC",
-     "arrived": "2027-01-01T08:18Z",
-     "announced": "2027-01-01T05:00Z",
-     "p10": "2027-01-01T04:10Z",
-     "p90": "2027-01-01T06:50Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "CMA CGM PLATINUM",
-     "arrived": "2027-01-01T09:35Z",
-     "announced": "2027-01-01T07:45Z",
-     "p10": "2027-01-01T07:19Z",
-     "p90": "2027-01-01T09:00Z",
      "in_range": "0"
     }
    ]
