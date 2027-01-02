@@ -1,24 +1,24 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2027-01-02T07:01Z",
- "runs": 151,
+ "updated": "2027-01-02T07:43Z",
+ "runs": 152,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2027-01-02T07:01Z",
-   "arrivals": 137,
-   "in_range": 0.234,
-   "loss_announced": 179.8,
-   "loss_forecast": 159.7,
-   "median_miss": 157,
+   "last": "2027-01-02T07:43Z",
+   "arrivals": 138,
+   "in_range": 0.232,
+   "loss_announced": 180.0,
+   "loss_forecast": 159.9,
+   "median_miss": 158,
    "change": null,
    "local": {
-    "arrivals": 77,
+    "arrivals": 78,
     "starts_after": 30,
-    "in_range": 0.753,
-    "loss": 95.5,
-    "loss_forecast": 117.7,
+    "in_range": 0.756,
+    "loss": 95.4,
+    "loss_forecast": 118.5,
     "change": null
    },
    "dropped": {
@@ -26,14 +26,8 @@
     "not seen at a quay": 28,
     "more than 48 h off": 1
    },
-   "on_the_way": 49,
+   "on_the_way": 48,
    "next": [
-    {
-     "ship": "MANILA EXPRESS",
-     "announced": "2027-01-02T07:15Z",
-     "low": "2027-01-02T05:25Z",
-     "high": "2027-01-02T09:36Z"
-    },
     {
      "ship": "CMA CGM PANTHEON",
      "announced": "2027-01-02T08:00Z",
@@ -75,9 +69,23 @@
      "announced": "2027-01-03T08:00Z",
      "low": "2027-01-03T06:10Z",
      "high": "2027-01-03T10:21Z"
+    },
+    {
+     "ship": "CONTAINERSHIPSARCTIC",
+     "announced": "2027-01-03T10:30Z",
+     "low": "2027-01-03T07:35Z",
+     "high": "2027-01-03T13:25Z"
     }
    ],
    "latest": [
+    {
+     "ship": "ONE REASSURANCE",
+     "arrived": "2027-01-02T04:01Z",
+     "announced": "2027-01-01T21:00Z",
+     "p10": "2027-01-01T19:55Z",
+     "p90": "2027-01-01T23:00Z",
+     "in_range": "0"
+    },
     {
      "ship": "MARBURG",
      "arrived": "2027-01-01T23:58Z",
@@ -133,52 +141,32 @@
      "p10": "2027-01-01T03:55Z",
      "p90": "2027-01-01T07:00Z",
      "in_range": "1"
-    },
-    {
-     "ship": "AULTMORE",
-     "arrived": "2026-12-31T20:02Z",
-     "announced": "2026-12-31T18:00Z",
-     "p10": "2026-12-31T17:10Z",
-     "p90": "2026-12-31T19:50Z",
-     "in_range": "0"
     }
    ]
   },
   "Singapore": {
-   "last": "2027-01-02T07:01Z",
-   "arrivals": 246,
-   "in_range": 0.236,
-   "loss_announced": 122.7,
-   "loss_forecast": 104.6,
+   "last": "2027-01-02T07:43Z",
+   "arrivals": 247,
+   "in_range": 0.235,
+   "loss_announced": 123.3,
+   "loss_forecast": 105.3,
    "median_miss": 122,
    "change": null,
    "local": {
-    "arrivals": 180,
+    "arrivals": 181,
     "starts_after": 30,
-    "in_range": 0.817,
-    "loss": 75.0,
-    "loss_forecast": 94.0,
+    "in_range": 0.812,
+    "loss": 75.7,
+    "loss_forecast": 94.9,
     "change": null
    },
    "dropped": {
-    "changed destination": 377,
+    "changed destination": 379,
     "not seen at a quay": 40,
     "more than 48 h off": 0
    },
-   "on_the_way": 152,
+   "on_the_way": 153,
    "next": [
-    {
-     "ship": "VICTORIOUS ACE",
-     "announced": "2027-01-02T07:30Z",
-     "low": "2027-01-02T07:04Z",
-     "high": "2027-01-02T08:45Z"
-    },
-    {
-     "ship": "CAPE CRASSIER",
-     "announced": "2027-01-02T07:30Z",
-     "low": "2027-01-02T07:04Z",
-     "high": "2027-01-02T08:45Z"
-    },
     {
      "ship": "SRI PHUMRIANG",
      "announced": "2027-01-02T07:45Z",
@@ -214,9 +202,29 @@
      "announced": "2027-01-02T08:30Z",
      "low": "2027-01-02T08:04Z",
      "high": "2027-01-02T09:45Z"
+    },
+    {
+     "ship": "PRINCESS SANGO",
+     "announced": "2027-01-02T09:00Z",
+     "low": "2027-01-02T08:10Z",
+     "high": "2027-01-02T10:50Z"
+    },
+    {
+     "ship": "JUPITER LEADER",
+     "announced": "2027-01-02T09:00Z",
+     "low": "2027-01-02T08:25Z",
+     "high": "2027-01-02T10:27Z"
     }
    ],
    "latest": [
+    {
+     "ship": "PVT FORTUNE",
+     "arrived": "2027-01-02T06:40Z",
+     "announced": "2027-01-01T21:00Z",
+     "p10": "2027-01-01T20:10Z",
+     "p90": "2027-01-01T22:50Z",
+     "in_range": "0"
+    },
     {
      "ship": "EVER GOLDEN",
      "arrived": "2027-01-02T02:55Z",
@@ -271,14 +279,6 @@
      "announced": "2027-01-01T03:00Z",
      "p10": "2027-01-01T02:34Z",
      "p90": "2027-01-01T04:15Z",
-     "in_range": "0"
-    },
-    {
-     "ship": "COSCOSHIPPING MEXICO",
-     "arrived": "2027-01-01T16:04Z",
-     "announced": "2026-12-31T04:00Z",
-     "p10": "2026-12-31T03:10Z",
-     "p90": "2026-12-31T05:50Z",
      "in_range": "0"
     }
    ]
