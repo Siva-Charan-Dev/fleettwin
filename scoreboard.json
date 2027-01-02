@@ -1,12 +1,12 @@
 {
  "started": "2026-12-27T19:11Z",
- "updated": "2027-01-02T05:01Z",
- "runs": 149,
+ "updated": "2027-01-02T06:02Z",
+ "runs": 150,
  "missed_hours": 0,
  "credit": "Open Waters AIS (https://openwaters.io/ais/). Data: AISHub contributors (https://www.aishub.net).",
  "ports": {
   "Rotterdam": {
-   "last": "2027-01-02T05:01Z",
+   "last": "2027-01-02T06:02Z",
    "arrivals": 137,
    "in_range": 0.234,
    "loss_announced": 179.8,
@@ -145,52 +145,28 @@
    ]
   },
   "Singapore": {
-   "last": "2027-01-02T05:01Z",
-   "arrivals": 244,
-   "in_range": 0.238,
-   "loss_announced": 122.6,
+   "last": "2027-01-02T06:02Z",
+   "arrivals": 246,
+   "in_range": 0.236,
+   "loss_announced": 122.7,
    "loss_forecast": 104.6,
    "median_miss": 122,
    "change": null,
    "local": {
-    "arrivals": 178,
+    "arrivals": 180,
     "starts_after": 30,
-    "in_range": 0.82,
-    "loss": 74.8,
-    "loss_forecast": 93.8,
+    "in_range": 0.817,
+    "loss": 75.0,
+    "loss_forecast": 94.0,
     "change": null
    },
    "dropped": {
-    "changed destination": 373,
+    "changed destination": 376,
     "not seen at a quay": 40,
     "more than 48 h off": 0
    },
-   "on_the_way": 148,
+   "on_the_way": 149,
    "next": [
-    {
-     "ship": "SEA TAURUS",
-     "announced": "2027-01-02T05:45Z",
-     "low": "2027-01-02T05:19Z",
-     "high": "2027-01-02T07:00Z"
-    },
-    {
-     "ship": "EAGLE KUCHING",
-     "announced": "2027-01-02T06:00Z",
-     "low": "2027-01-02T04:55Z",
-     "high": "2027-01-02T08:00Z"
-    },
-    {
-     "ship": "SPRING SPLENDOR",
-     "announced": "2027-01-02T06:00Z",
-     "low": "2027-01-02T05:25Z",
-     "high": "2027-01-02T07:27Z"
-    },
-    {
-     "ship": "PYXIS MARINE",
-     "announced": "2027-01-02T06:00Z",
-     "low": "2027-01-02T05:34Z",
-     "high": "2027-01-02T07:15Z"
-    },
     {
      "ship": "EM NATASHA",
      "announced": "2027-01-02T07:00Z",
@@ -214,9 +190,49 @@
      "announced": "2027-01-02T07:00Z",
      "low": "2027-01-02T06:34Z",
      "high": "2027-01-02T08:15Z"
+    },
+    {
+     "ship": "VICTORIOUS ACE",
+     "announced": "2027-01-02T07:30Z",
+     "low": "2027-01-02T07:04Z",
+     "high": "2027-01-02T08:45Z"
+    },
+    {
+     "ship": "SRI PHUMRIANG",
+     "announced": "2027-01-02T07:45Z",
+     "low": "2027-01-02T06:55Z",
+     "high": "2027-01-02T09:36Z"
+    },
+    {
+     "ship": "NEW TREASURE",
+     "announced": "2027-01-02T07:45Z",
+     "low": "2027-01-02T07:19Z",
+     "high": "2027-01-02T09:00Z"
+    },
+    {
+     "ship": "MSC DON GIOVANNI",
+     "announced": "2027-01-02T08:00Z",
+     "low": "2027-01-02T07:34Z",
+     "high": "2027-01-02T09:15Z"
     }
    ],
    "latest": [
+    {
+     "ship": "EVER GOLDEN",
+     "arrived": "2027-01-02T02:55Z",
+     "announced": "2027-01-02T00:45Z",
+     "p10": "2027-01-02T00:19Z",
+     "p90": "2027-01-02T02:00Z",
+     "in_range": "0"
+    },
+    {
+     "ship": "NURA KARA",
+     "arrived": "2027-01-02T03:00Z",
+     "announced": "2027-01-02T09:30Z",
+     "p10": "2027-01-02T07:40Z",
+     "p90": "2027-01-02T11:51Z",
+     "in_range": "0"
+    },
     {
      "ship": "ANGEL NO.3",
      "arrived": "2027-01-02T00:19Z",
@@ -264,22 +280,6 @@
      "p10": "2026-12-31T03:10Z",
      "p90": "2026-12-31T05:50Z",
      "in_range": "0"
-    },
-    {
-     "ship": "ZHONG GU SHAN DONG",
-     "arrived": "2027-01-01T21:00Z",
-     "announced": "2027-01-01T20:00Z",
-     "p10": "2027-01-01T19:34Z",
-     "p90": "2027-01-01T21:15Z",
-     "in_range": "1"
-    },
-    {
-     "ship": "KOTA NEKAD",
-     "arrived": "2027-01-01T19:35Z",
-     "announced": "2027-01-01T19:00Z",
-     "p10": "2027-01-01T18:34Z",
-     "p90": "2027-01-01T20:15Z",
-     "in_range": "1"
     }
    ]
   }
